@@ -1,0 +1,1557 @@
+{
+  "notice": "Source attribution for product images. Rights remain with their respective owners. Permission for commercial reuse has not been independently verified; confirm before commercial use.",
+  "images": [
+    {
+      "path": "images/bags/balenciaga-hourglass-small-croc.jpg",
+      "brand": "Balenciaga",
+      "model": "Hourglass Small Croc",
+      "source_page": "https://modesens.com/product/balenciaga-women-hourglass-small-croco-embossed-bag-white-67465681/",
+      "source_image": "https://media.neimanmarcus.com/f_auto%2Cq_auto%2Cb_auto%2Cc_pad/w_1200%2Ch_1500/01/nm_4541682_100030_m",
+      "sha256": "6473d5ec2678975d690cf207c3856e46a4095cd8ed89978747e10b5591a9c1a1"
+    },
+    {
+      "path": "images/bags/balenciaga-le-cagole-xs-shoulder.jpg",
+      "brand": "Balenciaga",
+      "model": "Le Cagole XS Shoulder",
+      "source_page": "https://www.fashionphile.com/products/balenciaga-agneau-arena-le-cagole-shoulder-bag-xs-optic-white-1776054",
+      "source_image": "https://www.fashionphile.com/cdn/shop/files/a83ca1c0317a1ed3a2f681c61743dc07.jpg?v=1765911927",
+      "sha256": "d692c091423410f4acee2ec222a8e768f11c0d02807962254af0ad2266b2ca0a"
+    },
+    {
+      "path": "images/bags/balenciaga-rodeo-medium-smooth-calf.jpg",
+      "brand": "Balenciaga",
+      "model": "Rodeo Medium Smooth Calf",
+      "source_page": "https://www.luxity.vn/products/tui-nu-balenciaga-rodeo-medium-handbag-smooth-black-7897722aa4u1000",
+      "source_image": "https://product.hstatic.net/200000456445/product/7897722aa4u1000_a04832262f4e4a0fafb6e4603892f08c.png",
+      "sha256": "d030ce40bb22d722e5707c03cd835c87770fc0ec20310484f1a203d31d8774e5"
+    },
+    {
+      "path": "images/bags/bottega-veneta-andiamo-small-intrecciato.jpg",
+      "brand": "Bottega Veneta",
+      "model": "Andiamo Small Intrecciato",
+      "source_page": "https://sands-uae.com/en-ae/products/bottega-veneta-small-andiamo",
+      "source_image": "https://sands-uae.com/cdn/shop/files/bottega-veneta-small-andiamo-black-brass-front.jpg?v=1740652596&width=1500",
+      "sha256": "8eb2d779ccc234a2c036397e834748da28c5f2a482a45579b2c881ba1ee21346"
+    },
+    {
+      "path": "images/bags/bottega-veneta-mini-jodie-intrecciato.jpg",
+      "brand": "Bottega Veneta",
+      "model": "Mini Jodie Intrecciato",
+      "source_page": "https://www.fashionphile.com/p/bottega-veneta-nappa-intrecciato-mini-jodie-black-1328402",
+      "source_image": "https://prod-images.fashionphile.com/main/2f2670164f22f1ee9297a1877ff26259/f85f4cb60f71024b4d5a479dda7877e8.jpg",
+      "sha256": "651eed3cb74cefbb16ccc0b67d8a11ac93ae0df06d39c01e4e6ea7d3534d04fa"
+    },
+    {
+      "path": "images/bags/bottega-veneta-sardine-top-handle.jpg",
+      "brand": "Bottega Veneta",
+      "model": "Sardine Top Handle",
+      "source_page": "https://www.cosmopolitan.com.hk/fashion/bottega-veneta-bag-recommendations",
+      "source_image": "https://api.cosmopolitan.com.hk/var/site/storage/images/_aliases/img_768w/7/6/9/5/7105967-4-chi-HK/sardine%20bag1.jpeg",
+      "sha256": "b808da70ccfefe8599612f7d90b22b033126e499b264ca098b8cca23804cbac0"
+    },
+    {
+      "path": "images/bags/celine-16-small-natural-calf.jpg",
+      "brand": "Celine",
+      "model": "16 Small Natural Calf",
+      "source_page": "https://www.celine.com/en-qa/celine-shop-women/handbags/16/small-16-bag-in-satinated-calfskin-188003BEY.03ND.html",
+      "source_image": "https://www.celine.com/on/demandware.static/-/Sites-masterCatalog/default/dwb2775e5b/images/large/188003BEY.03ND_1_SUM19_V2.jpg",
+      "sha256": "eacf9032ac04d6577d56c6fd6e4a1b46548f9ee074b38a2da47aff79b57d8584"
+    },
+    {
+      "path": "images/bags/celine-classique-triomphe-calf.jpg",
+      "brand": "Celine",
+      "model": "Classique Triomphe Calf",
+      "source_page": "https://www.celine.com/en-nz/women/handbags/triomphe/classique-triomphe-bag-in-shiny-calfskin-187363BF4.38NO.html",
+      "source_image": "https://www.celine.com/on/demandware.static/-/Sites-masterCatalog/default/dw36f0bdd8/images/large/187363BF4.38NO_1_SS24_W_V5.jpg",
+      "sha256": "ddc33fd44059121d8ae500bd8fd1e65ace36b47d02f3b6e5ab5aae30e7a3ca18"
+    },
+    {
+      "path": "images/bags/celine-nino-medium-supple.jpg",
+      "brand": "Celine",
+      "model": "Nino Medium Supple",
+      "source_page": "https://www.celine.com/en-hk/women/handbags/nino/medium-nino-bag-in-supple-grained-calfskin-117523FXK.03CP.html",
+      "source_image": "https://www.celine.com/on/demandware.static/-/Sites-masterCatalog/default/dw055019b6/images/large/117523FXK.03CP_1_FW24_W_V3.jpg",
+      "sha256": "41c3af2d9d22152bd6607b2199ce7a3fcedf6e81d7d2c78e40ee30e80d393bc3"
+    },
+    {
+      "path": "images/bags/chanel-chanel-22-small-calfskin.jpg",
+      "brand": "Chanel",
+      "model": "Chanel 22 Small Calfskin",
+      "source_page": "https://www.chanel.cn/cn/fashion/p/AS3260B1905994305/chanel-22-small-handbag-shiny-calfskin-gold-tone-metal/",
+      "source_image": "https://www.chanel.cn/images/as/f_auto%2Cq_auto%3Agood%2Cdpr_1.1/w_3200/-83612773.jpg",
+      "sha256": "7dcfc7bb713bf76cc55116d0d55dbae0492f1871011170067e36aa2b73b09f00"
+    },
+    {
+      "path": "images/bags/chanel-mini-rectangular-flap.jpg",
+      "brand": "Chanel",
+      "model": "Mini Rectangular Flap",
+      "source_page": "https://www.fashionphile.com/p/chanel-lambskin-quilted-mini-rectangular-flap-black-815755",
+      "source_image": "https://www.fashionphile.com/cdn/shop/files/28c795f336b5c195b2aea331f39776f0.jpg",
+      "sha256": "488eb5ad41fb8d847d8906644d0a795f8bc3f1c3aef0dee663d7dc996c474f03"
+    },
+    {
+      "path": "images/bags/dior-lady-d-joy-micro-latte.jpg",
+      "brand": "Dior",
+      "model": "Lady D-Joy Micro Latte",
+      "source_page": "https://www.dior.com/en_ph/fashion/products/S0910ONGE_M030",
+      "source_image": "https://assets.christiandior.com/is/image/diorprod/S0910ONGEM030_E01-1?%24default_GHC%24=&bfc=on&crop=474%2C836%2C1021%2C954&qlt=85",
+      "sha256": "3b6f4f90edf8de4051ef2818717c5fa4faab981c758d4001541581735a8aac1e"
+    },
+    {
+      "path": "images/bags/dior-saddle-bag-grained-calf.jpg",
+      "brand": "Dior",
+      "model": "Saddle Bag Grained Calf",
+      "source_page": "https://www.dior.com/en_ca/fashion/products/M0455CBAA_M711",
+      "source_image": "https://assets.christiandior.com/is/image/diorprod/M0455CBAAM711_E01-2?%24default_GH%24=&crop=406%2C60%2C1188%2C1880&extend=0%2C0%2C0%2C250&hei=2000&scale=0.875&wid=1850",
+      "sha256": "4761033df71a98d1fab8a48806489a10201781ae3c5e3d9bd27d49ce2c36d9be"
+    },
+    {
+      "path": "images/bags/fendi-baguette-classic-nappa.jpg",
+      "brand": "Fendi",
+      "model": "Baguette Classic Nappa",
+      "source_page": "https://modaselle.com/products/fendi-rosa-bourbon-nappa-ff-1974-embossed-baguette-ha09710",
+      "source_image": "https://modaselle.com/cdn/shop/files/0L0A4020_49a8ea60-724a-4815-88f3-8d8ea9875279.jpg?v=1736037387&width=3776",
+      "sha256": "61b57a3aa14775356e9dae8234507e6cfa3d2fe556934575ca3196f0e4a1a14d"
+    },
+    {
+      "path": "images/bags/goyard-anjou-mini-reversible.jpg",
+      "brand": "Goyard",
+      "model": "Anjou Mini Reversible",
+      "source_page": "https://www.goyard.com/hk_en/sac-anjou-mini.html",
+      "source_image": "https://www.goyard.com/media/catalog/product/A/N/ANJOUSMINCG01TY01P_1_trois_quarts_d608.jpg?auto=webp&fit=cover&format=pjpg&height=1600&width=1280",
+      "sha256": "234ebe680e91c0589f277acb214527c05a1d3cbb42ddae18413393c3a6b599ac"
+    },
+    {
+      "path": "images/bags/goyard-saigon-souple-mini.jpg",
+      "brand": "Goyard",
+      "model": "Saïgon Souple Mini",
+      "source_page": "https://www.goyard.com/us_en/sac-saigon-mini-souple.html",
+      "source_image": "https://www.goyard.com/media/catalog/product/S/A/SAIGONMINTY01CL03P_1_trois_quarts_3496.jpg?auto=webp&fit=cover&format=pjpg&height=2000&width=1600",
+      "sha256": "8f426d27a9fbb9c8b6c490cafe7e7d6c6deebd7c24e6ba3b0dae440e37806586"
+    },
+    {
+      "path": "images/bags/goyard-saint-louis-pm-tote.jpg",
+      "brand": "Goyard",
+      "model": "Saint Louis PM Tote",
+      "source_page": "https://bagista.co.uk/products/goyard-saint-louis-pm-black-tan-goyardine-palladium-hardware",
+      "source_image": "https://bagista.co.uk/cdn/shop/files/SOR5296-GOYARD-STLOUISPM-BLACK_TANGOYARDINESHW_3g705.jpg?v=1719931169&width=1445",
+      "sha256": "0b12b562a00c937f2e707dcd00261d4485a99b31281982839928f41791393704"
+    },
+    {
+      "path": "images/bags/gucci-jackie-1961-small-rosso.jpg",
+      "brand": "Gucci",
+      "model": "Jackie 1961 Small Rosso",
+      "source_page": "https://kream.co.kr/products/148381",
+      "source_image": "https://kream-phinf.pstatic.net/MjAyMzA3MTRfMTM0/MDAxNjg5MzM3OTk4NTY2.l_R6XF0Dpx6GTHTGextre_wjuywU1y1iv6oKlQ4CeEkg.-dFYFffpe6kuSLW-j_iKzyCAOH8ysHuws7-qluChSXEg.JPEG/a_9aceedb760c7447dbc80834ad8c4875f.jpg?type=l",
+      "sha256": "65f36d5c58a236448a11769b58200a2a7230753155f3efa0775b386db8eb0710"
+    },
+    {
+      "path": "images/bags/hermes-constance-18-box-noir.jpg",
+      "brand": "Hermès",
+      "model": "Constance 18 Box Noir",
+      "source_page": "https://luxsecondchance.com/products/hermes-hermes-constance-18-black-box-calf-gold-hardware",
+      "source_image": "https://luxsecondchance.com/cdn/shop/files/SOR7351HERMESCONSTANCE18-BLACKBOXCALFGHW_BSTAMP_RARE_UNUSED__2420copy.jpg?v=1762885413",
+      "sha256": "cf62561bc3b027a6baaab48df10d84919b251a75ae37a64a281534f2db938481"
+    },
+    {
+      "path": "images/bags/hermes-mini-kelly-ii-epsom-craie.jpg",
+      "brand": "Hermès",
+      "model": "Mini Kelly II Epsom Craie",
+      "source_page": "https://www.fashionphile.com/products/hermes-epsom-mini-kelly-sellier-20-craie-1773443",
+      "source_image": "https://www.fashionphile.com/cdn/shop/files/0612e4f47949e334402bfc3884fd5b9b.jpg?v=1765354880",
+      "sha256": "6b25aa56daf78e4d820bd212fb10b0578568ee5d09cd6174829784140e70cb6a"
+    },
+    {
+      "path": "images/bags/loewe-flamenco-clutch-medium.jpg",
+      "brand": "Loewe",
+      "model": "Flamenco Clutch Medium",
+      "source_page": "https://www.mytheresa.com/us/en/women/loewe-flamenco-medium-leather-clutch-beige-p01000957",
+      "source_image": "https://www.mytheresa.com/image/1094/1238/100/43/P01000957.jpg",
+      "sha256": "345126dd14cabb890608da086ff2970ba02f3964d658c2e59cd7becbd08642e5"
+    },
+    {
+      "path": "images/bags/loewe-puzzle-small-classic-calf.jpg",
+      "brand": "Loewe",
+      "model": "Puzzle Small Classic Calf",
+      "source_page": "https://www.loewe.com/usa/en/women/bags/puzzle/puzzle-small-bag/322.30OS21-6968.html",
+      "source_image": "https://www.loewe.com/on/demandware.static/-/Sites-Loewe_master/default/dw35144fd3/images/322.30OS21/322.30OS21_6968_3F.jpg",
+      "sha256": "34ffbad801004660b84048cd095c3972501a6a85c09b1845a9f29ae69dbc2b35"
+    },
+    {
+      "path": "images/bags/loewe-squeeze-small-lambskin.jpg",
+      "brand": "Loewe",
+      "model": "Squeeze Small Lambskin",
+      "source_page": "https://www.loewe.com/int/en/women/bags/squeeze/small-squeeze-bag-in-mellow-nappa-lambskin/A914NCHX01-3606.html",
+      "source_image": "https://www.loewe.com/dw/image/v2/BBPC_PRD/on/demandware.static/-/Sites-Loewe_master/default/dw6b68ff51/images_rd/A914NCHX01/A914NCHX01-3606/A914NCHX01_3606_1F.jpg?q=100&sw=750",
+      "sha256": "d51aaf08349e369e99bbf7aae53e834879e7b674cf7d06c576aa9fa4141597d1"
+    },
+    {
+      "path": "images/bags/loro-piana-bale-small-supple.jpg",
+      "brand": "Loro Piana",
+      "model": "Bale Small Supple",
+      "source_page": "https://www.lyst.co.uk/bags/loro-piana-bale-small-leather-tote-bag-1/",
+      "source_image": "https://cdna.lystit.com/1040/1300/n/photos/mytheresa/02ae55e9/885x1000/loro-piana-beige-Bale-Small-Leather-Tote-Bag.jpeg",
+      "sha256": "0aa50cbebcdbaa69dc1be3e5d462cf7f60e1c28cfa39437f02dc7155b729431b"
+    },
+    {
+      "path": "images/bags/loro-piana-extra-pocket-l19-calf.jpg",
+      "brand": "Loro Piana",
+      "model": "Extra Pocket L19 Calf",
+      "source_page": "https://www.crepslocker.com/products/loro-piana-extra-pocket-l19-whisper-white-sun-gold-shoulder-bag",
+      "source_image": "https://www.crepslocker.com/cdn/shop/files/loro-piana-extra-pocket-l19-whisper-white-sun-gold-shoulder-bag-fan4045_108u-front.webp?v=1774948550",
+      "sha256": "406ef7d8f968cb3475f8f0f08f39400e41e90a1c005cd0562e136f9676d8f2a9"
+    },
+    {
+      "path": "images/bags/loro-piana-loom-bag-l32-grained.jpg",
+      "brand": "Loro Piana",
+      "model": "Loom Bag L32 Grained",
+      "source_page": "https://it.loropiana.com/en/woman/leather-goods/top-handle-and-totes/loom-bag-l32-FAN9610_D0Q9.html",
+      "source_image": "https://media.loropiana.com/HYBRIS/FAN/FAN9610/3AF4B7AE-BDF8-4A78-A1CB-3CC97094AB82/FAN9610_D0Q9_MEDIUM.jpg",
+      "sha256": "85cd642cb3ceb1a249087890d370f5300108570aa5f80bd6bd08a084f6d8fa98"
+    },
+    {
+      "path": "images/bags/louis-vuitton-alma-bb-monogram.jpg",
+      "brand": "Louis Vuitton",
+      "model": "Alma BB Monogram",
+      "source_page": "https://es.louisvuitton.com/esp-es/productos/bolso-alma-bb-monogram-nvprod5190086v/M46990",
+      "source_image": "https://es.louisvuitton.com/images/is/image/lv/1/PP_VP_L/louis-vuitton-bolso-alma-bb--M46990_PM1_Back%20view.jpg",
+      "sha256": "0afc736766e7c87f42f0bf56f2a831eca7069b3f8aa9da2c14ef001281ca26ef"
+    },
+    {
+      "path": "images/bags/louis-vuitton-side-trunk-mm-monogram.jpg",
+      "brand": "Louis Vuitton",
+      "model": "Side Trunk MM Monogram",
+      "source_page": "https://th.louisvuitton.com/tha-th/products/side-trunk-monogram-nvprod4060061v/M46358",
+      "source_image": "https://th.louisvuitton.com/images/is/image/lv/1/PP_VP_L/louis-vuitton-side-trunk-mm--M46358_PM2_Front%20view.jpg",
+      "sha256": "b742e3a933765a5debc165e43d0f0013f2c3b6e04cfe185304a749d4d1788e9a"
+    },
+    {
+      "path": "images/bags/miu-miu-arcadie-matelasse-small.jpg",
+      "brand": "Miu Miu",
+      "model": "Arcadie Matelassé Small",
+      "source_page": "https://www.miumiu.com/au/en/p/arcadie-matelasse-nappa-leather-bag/5BB142_AN88_F098L_V_OON",
+      "source_image": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5BB/5BB142/AN88F098L/5BB142_AN88_F098L_V_OON_SLF.jpg",
+      "sha256": "674cdfbc68abf1174fe9c5d15d3f52d3a086c660df5cbe7c795e953199134266"
+    },
+    {
+      "path": "images/bags/miu-miu-aventure-nappa-tote.jpg",
+      "brand": "Miu Miu",
+      "model": "Aventure Nappa Tote",
+      "source_page": "https://www.miumiu.com/gb/en/p/aventure-nappa-leather-bag/5BG310_2BBL_F0NBL_V_OOO",
+      "source_image": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5BG/5BG310/2BBLF0NBL/5BG310_2BBL_F0NBL_V_OOO_SLF.jpg",
+      "sha256": "ec8eb97ae828e1e62e1b183ebeb2abf1347dd3d768f7d470e09a08fd8205ccbe"
+    },
+    {
+      "path": "images/bags/miu-miu-wander-matelasse-hobo.jpg",
+      "brand": "Miu Miu",
+      "model": "Wander Matelassé Hobo",
+      "source_page": "https://www.miumiu.com/us/en/p/wander-matelasse-nappa-leather-hobo-bag/5BC153_AN88_F0002_V_OOO",
+      "source_image": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5BC/5BC153/AN88F0002/5BC153_AN88_F0002_V_OOO_SLF.jpg",
+      "sha256": "72d403237f8bdfeb175b626f8f3bc91787262b8f27016e4cf93d6754b34c63fe"
+    },
+    {
+      "path": "images/bags/prada-cleo-brushed-leather.jpg",
+      "brand": "Prada",
+      "model": "Cleo Brushed Leather",
+      "source_page": "https://www.prada.com/us/en/products.prada_cleo_brushed_leather_shoulder_bag.1BC499_ZO6_F0002_V_OOO.html",
+      "source_image": "https://www.prada.com/content/dam/pradanux_products/1/1BC/1BC499/ZO6F0002/1BC499_ZO6_F0002_V_OOO_SLF.png",
+      "sha256": "7b44739a6de4736aa8bcdf07804fb9f24ec1deae2c9ef465d6145bf05149421e"
+    },
+    {
+      "path": "images/bags/prada-galleria-saffiano-small.jpg",
+      "brand": "Prada",
+      "model": "Galleria Saffiano Small",
+      "source_page": "https://www.prada.com/ca/en/p/small-prada-galleria-saffiano-leather-bag/1BA896_NZV_F0002_V_EOO",
+      "source_image": "https://www.prada.com/content/dam/pradabkg_products/1/1BA/1BA896/NZVF0002/1BA896_NZV_F0002_V_EOO_SLF.jpg/_jcr_content/renditions/cq5dam.web.hebebed.2400.2400.jpg",
+      "sha256": "5cee9b0edf2d087ec8d2f921042012b504538419e879273eda6e14517caf9fec"
+    },
+    {
+      "path": "images/bags/prada-re-edition-2005-re-nylon.jpg",
+      "brand": "Prada",
+      "model": "Re-Edition 2005 Re-Nylon",
+      "source_page": "https://www.prada.com/us/en/p/prada-re-edition-2005-re-nylon-and-saffiano-leather-bag-with-charm/1BH204_R064_F0002_V_WRK",
+      "source_image": "https://www.prada.com/content/dam/pradabkg_products/1/1BH/1BH204/R064F0002/1BH204_R064_F0002_V_WRK_SLR.jpg/_jcr_content/renditions/cq5dam.web.hebebed.600.600.jpg",
+      "sha256": "decd5adf58db839cb5e35bcc9be0425d9354c81710a645c75ab41a59a51cb262"
+    },
+    {
+      "path": "images/bags/saint-laurent-le-5-a-7-supple-small.jpg",
+      "brand": "Saint Laurent",
+      "model": "Le 5 à 7 Supple Small",
+      "source_page": "https://www.ysl.com/en-us/pr/le-5-a-7-supple-small-in-grained-leather-713938AAAUQ1000.html",
+      "source_image": "https://saint-laurent.dam.kering.com/m/7e2373284ad7683c/eCom-713938AAAUQ1000_D.jpg?v=2",
+      "sha256": "cc3a9f1b729216c4009e9b21a6e03f78ff3b497bbffb5bc42579631e8e8dd176"
+    },
+    {
+      "path": "images/bags/saint-laurent-loulou-small-matelasse.jpg",
+      "brand": "Saint Laurent",
+      "model": "Loulou Small Matelassé",
+      "source_page": "https://viamanzoni.com/es/products/loulou-small-in-matelass-lambskin-nero-801437aaeax1000",
+      "source_image": "https://viamanzoni.com/cdn/shop/files/801437AAEAX_1000_2_e7bca34e-396c-4fe0-8122-0d48dd336a43.jpg?v=1772231603&width=2000",
+      "sha256": "4e4892986cdf3e516ba25b95aa1c6bed9571e322e2d5105fb0e60ffe29c76957"
+    },
+    {
+      "path": "images/bags/saint-laurent-sac-de-jour-baby.jpg",
+      "brand": "Saint Laurent",
+      "model": "Sac de Jour Baby",
+      "source_page": "https://www.ysl.com/en-au/pr/sac-de-jour-in-smooth-leather-baby-42186302G9W9207.html",
+      "source_image": "https://saint-laurent.dam.kering.com/m/6401e4ae19a57a21/eCom-42186302G9W9207_A.jpg?v=1",
+      "sha256": "b8ae452a6fbf21ea2a3a32c861cecb3ce9faf5eaac43521c99c8f3777f5317a5"
+    },
+    {
+      "path": "images/bags/valentino-loco-small-vlogo.jpg",
+      "brand": "Valentino",
+      "model": "Locò Small VLogo",
+      "source_page": "https://www.valentino.com/en-us/product-valentino-garavani-loc%C3%B2-small-shoulder-bag-in-calfskin-WB0K53ZXL_I16",
+      "source_image": "https://valentino-cdn.thron.com/delivery/public/thumbnail/valentino/369224c4-b110-45ea-8525-70fe30125706/ihqstx/std/500x0/null?format=auto&quality=80&size=35",
+      "sha256": "a4d77209543f4f35c3a9cde0ee8ae4616f60511df69ddd308af5a7861fe368e9"
+    },
+    {
+      "path": "images/bags/valentino-rockstud23-shoulder.jpg",
+      "brand": "Valentino",
+      "model": "Rockstud23 Shoulder",
+      "source_page": "https://www.reversible.com/shopping/women/item/valentino-rockstud23-smooth-calfskin-shoulder-bag-356744178",
+      "source_image": "https://image-raw.reversible.com/raw_images/5898387534d91ef014b91331ab001c9ce21278a3ab4ea7e73752bf5a2dd679da",
+      "sha256": "5227f8b2ca6799fbee77f561d3b8db251d879c5e761a280954457d341bba99eb"
+    },
+    {
+      "path": "images/bags/valentino-vain-shoulder-calfskin.jpg",
+      "brand": "Valentino",
+      "model": "Vain Shoulder Calfskin",
+      "source_page": "https://clothbase.com/items/c47a7ee2_valentino-garavani-black-leather-vain-shoulder-bag_valentino-garavani",
+      "source_image": "https://cdn.clothbase.com/uploads/c1247371-6f38-4794-aac5-f34f31b1aabf/57c4f2837ee63fec83fed5f659149481.jpg",
+      "sha256": "f386d838e74bfbe0ccd421c23f5946d3b8cd22626e3e09fbb6ff44b6111f2aa7"
+    },
+    {
+      "path": "images/makeup/chanel-beauty-les-4-ombres-couture.jpg",
+      "brand": "Chanel Beauty",
+      "model": "Les 4 Ombres Couture",
+      "source_page": "https://www.chanel.cn/cn/makeup/p/164308/les-4-ombres-multi-effect-quadra-eyeshadow/",
+      "source_image": "https://www.chanel.cn/images/t_one/t_makeup/q_auto%3Agood%2Cf_auto%2Cfl_lossy%2Cdpr_1.1/w_1920/les-4-ombres-multi-effect-quadra-eyeshadow-308-clair-obscur-0-07oz--packshot-default-164308-8814057095198.jpg",
+      "sha256": "8b79b62364b8cae25d1f1437806b8aeea60765ce5daa07f17bcb211659cb211c"
+    },
+    {
+      "path": "images/makeup/chanel-beauty-les-beiges-bronzing-cream.jpg",
+      "brand": "Chanel Beauty",
+      "model": "Les Beiges Bronzing Cream",
+      "source_page": "https://www.walmart.com/ip/Chanel-Les-Beiges-Healthy-Glow-Bronzing-Cream-390-Soleil-Tan-Bronze-1-oz/3966123886",
+      "source_image": "https://i5.walmartimages.com/seo/Chanel-Les-Beiges-Healthy-Glow-Bronzing-Cream-390-Soleil-Tan-Bronze-1-oz_0c976115-47f8-4d99-a8ea-437a56a2374e.c3cc11dd7373ef1f41d894edd8631227.jpeg",
+      "sha256": "cfc188a19d489570d1efa4c39ac2c9f0465916098e01d8dd55fd0d60349470e7"
+    },
+    {
+      "path": "images/makeup/charlotte-tilbury-airbrush-flawless-finish.jpg",
+      "brand": "Charlotte Tilbury",
+      "model": "Airbrush Flawless Finish",
+      "source_page": "https://www.strawberrynet.com/en-IN/charlotte-tilbury-airbrush-flawless-finish-powder-01-fair-8g-0-28oz/360441",
+      "source_image": "https://a.cdnsbn.com/images/products/xl/36044190663-1.jpg",
+      "sha256": "212ac90cdc4598135800b468a3e77a9c196ecef02739bc66c774dace844675eb"
+    },
+    {
+      "path": "images/makeup/charlotte-tilbury-hollywood-flawless-filter.jpg",
+      "brand": "Charlotte Tilbury",
+      "model": "Hollywood Flawless Filter",
+      "source_page": "https://bluemercury.com/pages/shop-best-foundations-for-radiant-spring-makeup?srsltid=AfmBOoormV_izvWLpg3HHRcD3ovWIrLuPRDxjZEA8nOqzxXNwGwiSed5",
+      "source_image": "https://cdn.shopify.com/s/files/1/0283/0185/2747/files/variant_images-size-4Medium-5060332329526-1.jpg?height=1000&v=1764789341&width=1000",
+      "sha256": "4551679244f7644c917f3fa13e952dc594b27b88e0351ef4e84f335af83913f7"
+    },
+    {
+      "path": "images/makeup/dior-beauty-backstage-glow-face-palette.jpg",
+      "brand": "Dior Beauty",
+      "model": "Backstage Glow Face Palette",
+      "source_page": "https://www.cosmeticsnow.ph/iteminfo/christian-dior-backstage-glow-face-palette-no001-universal-10g",
+      "source_image": "https://d3pllp7nz3wmw5.cloudfront.net/product_images/33958480102-1_XL.jpg",
+      "sha256": "33d6a3893c933ff276821db1ae258dfde9a97000958cdc3b1e1a164870084210"
+    },
+    {
+      "path": "images/makeup/dior-beauty-dior-addict-lip-glow-oil.jpg",
+      "brand": "Dior Beauty",
+      "model": "Dior Addict Lip Glow Oil",
+      "source_page": "https://www.strawberrynet.com/en-US/christian-dior-dior-addict-lip-glow-oil-001-pink-6ml-0-2oz/247411",
+      "source_image": "https://a.cdnsbn.com/images/products/xl/24741180102-1.jpg",
+      "sha256": "0145dafe4f6d27dc3bed17028d121e8763e3e0597656c8a0d845da7bf9fee05c"
+    },
+    {
+      "path": "images/makeup/fenty-beauty-diamond-bomb-veil.jpg",
+      "brand": "Fenty Beauty",
+      "model": "Diamond Bomb Veil",
+      "source_page": "https://www.sephora.fr/marques/de-a-a-z/fenty-beauty-fenty/?%3Bpage=2&scgid=C342",
+      "source_image": "https://media.sephora.eu/content/dam/gdam/europe/digital/pim/published/F/FENTY_BEAUTY/P1000215452/127080-media_principal-0.jpg",
+      "sha256": "eac8003c0d07bedb54f4c7e1c98b4880ffb1ab4cc0d12386f01f66b93d709382"
+    },
+    {
+      "path": "images/makeup/fenty-beauty-pro-filt-r-soft-matte.jpg",
+      "brand": "Fenty Beauty",
+      "model": "Pro Filt'r Soft Matte",
+      "source_page": "https://www.spacenk.com/ie/makeup/complexion/foundation/pro-filtr-soft-matte-longwear-foundation-MUK200060802.html",
+      "source_image": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwf47ff1cd/products/FENTY/UK200060922_FENTY_2.jpg",
+      "sha256": "fbe7e088ce80150e268fb199fbfb61b47ac45b4b4b58ce4fc58d0bccf9c6d862"
+    },
+    {
+      "path": "images/makeup/giorgio-armani-beauty-lip-maestro-satin.jpg",
+      "brand": "Giorgio Armani Beauty",
+      "model": "Lip Maestro Satin",
+      "source_page": "https://www.armanibeauty.co.uk/makeup/lips/lipstick/lip-maestro-satin/ww-00716-arm.html",
+      "source_image": "https://www.armanibeauty.co.uk/dw/image/v2/AAQP_PRD/on/demandware.static/-/Sites-gac-master-catalog/default/dw222e1312/products/ww-00716-arm/GA_2023_ww-00716-arm_Lip-Maestro-Satin-04.jpg",
+      "sha256": "ccdde65125d11df826ee49fcfde8dd9503ef2121c75a82e1467f3827ecac6dd4"
+    },
+    {
+      "path": "images/makeup/giorgio-armani-beauty-luminous-silk-cheek-tint.jpg",
+      "brand": "Giorgio Armani Beauty",
+      "model": "Luminous Silk Cheek Tint",
+      "source_page": "https://www.armanibeauty.es/",
+      "source_image": "https://www.armanibeauty.es/dw/image/v2/AAQP_PRD/on/demandware.static/-/Sites-gac-master-catalog/default/dwbd752e2d/products/ww-00852-arm/3614274190861_ls_cheektint_41_main.png?sfrm=png&sw=1139",
+      "sha256": "41dd436a42b1818ebcf83ba4da211db841d7b368b07dce1274f7783d27e6e06a"
+    },
+    {
+      "path": "images/makeup/giorgio-armani-beauty-luminous-silk-foundation.jpg",
+      "brand": "Giorgio Armani Beauty",
+      "model": "Luminous Silk Foundation",
+      "source_page": "https://www.armanibeauty.be/",
+      "source_image": "https://www.armanibeauty.be/dw/image/v2/AAQP_PRD/on/demandware.static/-/Sites-gac-master-catalog/default/dw7007f82c/products/2025/ww-01019-arm/GA_Luminous_Silk_Foundation_3.8_LB42800_3614272941625_RVB_3000.png?sfrm=png&sw=1139",
+      "sha256": "de5701f5b535f718ae928fb346d4b2b17eef5af6e6460b61b9ff80540431a53f"
+    },
+    {
+      "path": "images/makeup/givenchy-beauty-prisme-libre-loose-powder.jpg",
+      "brand": "Givenchy Beauty",
+      "model": "Prisme Libre Loose Powder",
+      "source_page": "https://www.parfumdreams.ie/GIVENCHY/Make-up/Complexion/Prisme-Libre-4-Color-Loose-Powder/index_46256.aspx",
+      "source_image": "https://cdn2.parfumdreams.de/image/product/46256-214780-25-25.webp",
+      "sha256": "9507d782459621df27a5138270f6eb478ff5123e8d35cc6c660f680bc096f9a1"
+    },
+    {
+      "path": "images/makeup/givenchy-beauty-rose-perfecto-lip-balm.jpg",
+      "brand": "Givenchy Beauty",
+      "model": "Rose Perfecto Lip Balm",
+      "source_page": "https://freshbeautyco.com.au/products/265723-givenchy-rose-perfecto-beautifying-lip-balm-rose-perfecto-beautifying-lip-balm-001-pink-irresistible-bespoke-pink",
+      "source_image": "https://freshbeautyco.com.au/cdn/shop/products/26572384202-1_40420b77-8890-4277-a792-561f0474802b_800x.jpg?v=1629576495",
+      "sha256": "1f73657117dcca7bbfadc6e07d8d83cd18522d5930ac835e955e70b8b38e084e"
+    },
+    {
+      "path": "images/makeup/guerlain-rouge-g-velvet-jewel-case.jpg",
+      "brand": "Guerlain",
+      "model": "Rouge G Velvet & Jewel Case",
+      "source_page": "https://www.norimakeup.com/products/rouge-g-velvet-the-lipstick-shade-guerlain-paris",
+      "source_image": "https://www.norimakeup.com/cdn/shop/files/combo-vo-son-son-guerlain-rouge-g-refill-velvet-159-le-beige-amande-mau-nau-67bd825dafb05-25022025154205.webp?v=1760561167&width=1946",
+      "sha256": "8abae211ea4ac12c80e562d0e627dcb8b733b03a6646f4d45613c179370759b6"
+    },
+    {
+      "path": "images/makeup/guerlain-terracotta-le-teint.jpg",
+      "brand": "Guerlain",
+      "model": "Terracotta Le Teint",
+      "source_page": "https://beaute-printemps.placedestendances.com/de/de/guerlain-terracotta-le-teint-fond-de-teint-perfection-naturelle-fraicheur-bonne-mine-naturlich-perfektionierende-foundation-mit-glow-effekt-2-5n-neutral-neutre-6619216",
+      "source_image": "https://media-cdn.placedestendances.com/image/22/6/4120226.jpg",
+      "sha256": "d64d5f577f66c0003ae4924feade09de01136a5e262baf80ab0c87173e8d8abb"
+    },
+    {
+      "path": "images/makeup/hermes-beauty-plein-air-complexion-balm.jpg",
+      "brand": "Hermès Beauty",
+      "model": "Plein Air Complexion Balm",
+      "source_page": "https://www.hermes.com/ie/en/product/complexion-balm-70santal-V60227BVW70/",
+      "source_image": "https://assets.hermes.com/is/image/hermesproduct/complexion-balm-70santal--60227BVW70-worn-1-0-0-1000-1000_g.jpg",
+      "sha256": "bfc7a766d2a324b72bd14cb9e56e24c59cf8ba5bf5b70aa718a8f4d5e2d45cdb"
+    },
+    {
+      "path": "images/makeup/hermes-beauty-rose-hermes-silky-blush.jpg",
+      "brand": "Hermès Beauty",
+      "model": "Rose Hermès Silky Blush",
+      "source_page": "https://www.adorebeauty.com.au/p/hermes/hermes-rose-hermes-silky-blush-powder.html",
+      "source_image": "https://www.adorebeauty.com.au/pim_media/000/530/919/HERM%C3%88S_Rose_Herm%C3%A8s__Silky_Blush_Powder.png?fmt=webp&h=386&w=386",
+      "sha256": "f2241f9b0865f11ec2bc80f5bc38b52299a0b2442754c323fc4f836f7cede0ec"
+    },
+    {
+      "path": "images/makeup/hermes-beauty-rouge-hermes-satin.jpg",
+      "brand": "Hermès Beauty",
+      "model": "Rouge Hermès Satin",
+      "source_page": "https://www.hermes.com/es/es/product/labial-satinado-beige-sienne-V60001SV086/",
+      "source_image": "https://assets.hermes.com/is/image/hermesproduct/labial-satinado-beige-sienne--60001SV086-worn-1-0-0-1000-1000_g.jpg",
+      "sha256": "bc65ba1185e17055eb63a4f0d0a91ec37664bb014254b34b8214c5d5b5b027a4"
+    },
+    {
+      "path": "images/makeup/hourglass-ambient-lighting-edit-2026.jpg",
+      "brand": "Hourglass",
+      "model": "Ambient Lighting Edit 2026",
+      "source_page": "https://rozetka.com.ua/ua/600232039/p600232039/",
+      "source_image": "https://content2.rozetka.com.ua/goods/images/big/667933353.jpg",
+      "sha256": "2897aedc3f93f4f65c206455976305c9e99c814141c245a63abb5279d8f873e6"
+    },
+    {
+      "path": "images/makeup/hourglass-phantom-volumizing-balm.jpg",
+      "brand": "Hourglass",
+      "model": "Phantom Volumizing Balm",
+      "source_page": "https://www.hourglasscosmetics.com/products/phantom-volumizing-glossy-balm",
+      "source_image": "https://www.hourglasscosmetics.com/cdn/shop/files/SPRING25_HG-COM_PPAGE-ASSETS_GLOSSY-BALM_PACKSHOT_ROUSE_4000px.png?crop=center&height=1024&v=1754690411&width=1024",
+      "sha256": "822edc6885414cfe4ee62e666a71e8c50fc6f3064086dc0263b4965326504803"
+    },
+    {
+      "path": "images/makeup/hourglass-vanish-airbrush-concealer.jpg",
+      "brand": "Hourglass",
+      "model": "Vanish Airbrush Concealer",
+      "source_page": "https://www.hourglasscosmetics.com/products/vanish-airbrush-concealer?srsltid=AfmBOor5s6I498EEwvefmfj0plDyaVVkfZEE75k_7suqHzcM30y_ONHI",
+      "source_image": "https://www.hourglasscosmetics.com/cdn/shop/files/2000x2000-72dpi_VAC_ECOMM-Pacshot_0000s_0013_Summer2025_PPage_VAC_ECOMM-Pacshot_0018_2000x2000-300dpi_Birch.png?v=1766014435&width=480",
+      "sha256": "2714e5ab4ab45a87acedc157b61cfcd673989ee43f8d047d8a7d954c6ebfcb3a"
+    },
+    {
+      "path": "images/makeup/la-mer-the-lip-volumizer-shine.jpg",
+      "brand": "La Mer",
+      "model": "The Lip Volumizer Shine",
+      "source_page": "https://www.ifchic.com/en/la-mer/6598121-the-lip-volumizer-sheer-pink-sheer-pink.html",
+      "source_image": "https://www.ifchic.com/p/3/1/5/0/3/5/3/3150353-new_thickbox.jpg",
+      "sha256": "c1737ee66698d0cfc634fe2d45685adfa6118ea8eefa4c8e22b047a443fbafeb"
+    },
+    {
+      "path": "images/makeup/la-mer-the-luminous-lifting-cushion.jpg",
+      "brand": "La Mer",
+      "model": "The Luminous Lifting Cushion",
+      "source_page": "https://bocosmetics.vn/phan-nuoc-la-mer-the-luminous-lifting-cushion-foundation-spf20",
+      "source_image": "https://bizweb.dktcdn.net/100/514/727/products/la-mer-the-luminous-lifting-cushion-foundation-01-pink-porcelain-fullbox.jpg?v=1734132766033",
+      "sha256": "a78690e026880307aeb265142fd846895450295af4b3a4b15d10a298aa1d49d4"
+    },
+    {
+      "path": "images/makeup/la-mer-the-soft-fluid-foundation.jpg",
+      "brand": "La Mer",
+      "model": "The Soft Fluid Foundation",
+      "source_page": "https://www.sweetcare.com/us/la-mer-soft-fluid-foundation-make-up-spf20-p-007856am?st=04",
+      "source_image": "https://static.sweetcare.com/img/prd/max/v-638793778068056565/la-mer-007856am_04.jpg",
+      "sha256": "3e1b87c0033deac868e6acc7b70d8403436c486b160cb97dce647155c2bfbd8a"
+    },
+    {
+      "path": "images/makeup/pat-mcgrath-labs-mattetrance-lipstick.jpg",
+      "brand": "Pat McGrath Labs",
+      "model": "MatteTrance Lipstick",
+      "source_page": "https://www.sephora.com/product/mattetrance-lipstick-P421813",
+      "source_image": "https://www.sephora.com/productimages/sku/s2049344-main-zoom.jpg?imwidth=630",
+      "sha256": "93f09c9e860f566b7f8fbb356f7bcd403dde8593e83786326aca8b0267b06185"
+    },
+    {
+      "path": "images/makeup/pat-mcgrath-labs-mothership-xi-palette.jpg",
+      "brand": "Pat McGrath Labs",
+      "model": "Mothership XI Palette",
+      "source_page": "https://www.uhlala.mx/products/mothership-xi-eyeshadow-palette-sunlit-seduction-pat-mcgrath-labs-paleta-de-sombras",
+      "source_image": "https://www.uhlala.mx/cdn/shop/files/PATMcGRATHLABSMothershipXIEyeshadowPalette-SunlitSeduction.webp?v=1753127522&width=1280",
+      "sha256": "16772a460708bc5c37b3fac88255ab0cb64f46645983486626986075d7a33f6b"
+    },
+    {
+      "path": "images/makeup/pat-mcgrath-labs-skin-fetish-highlighter.jpg",
+      "brand": "Pat McGrath Labs",
+      "model": "Skin Fetish Highlighter",
+      "source_page": "https://www.ulta.com/p/skin-fetish-divine-glow-highlighter-pimprod2040425?pr_rd_page=2",
+      "source_image": "https://media.ulta.com/i/ulta/2613838?fmt=auto&h=1080&w=1080",
+      "sha256": "75621634427bbd891c6ea5dd45c352da391b35068400a1b4050373d00b9aaf1c"
+    },
+    {
+      "path": "images/makeup/rare-beauty-positive-light-highlighter.jpg",
+      "brand": "Rare Beauty",
+      "model": "Positive Light Highlighter",
+      "source_page": "https://www.stora.mn/shop/SEP503711-2629483",
+      "source_image": "https://sephora.com/productimages/sku/s2629483-main-zoom.jpg",
+      "sha256": "635e887663226be6c0861ad6e945771ea95930b51a16d7388ad78bee272c0889"
+    },
+    {
+      "path": "images/makeup/rare-beauty-soft-pinch-liquid-blush.jpg",
+      "brand": "Rare Beauty",
+      "model": "Soft Pinch Liquid Blush",
+      "source_page": "https://www.kohls.com/product/prd-5077757/rare-beauty-by-selena-gomez-soft-pinch-liquid-blush.jsp",
+      "source_image": "https://media.kohlsimg.com/is/image/kohls/b74ac1d15ef4112b853572bc1ed4c7c71049e7de",
+      "sha256": "b3520cd8701184a9a9bd929ecb776c14d07a2128129f78e9acf1851964b0c4b2"
+    },
+    {
+      "path": "images/makeup/rare-beauty-soft-pinch-luminous-blush.jpg",
+      "brand": "Rare Beauty",
+      "model": "Soft Pinch Luminous Blush",
+      "source_page": "https://www.cosmopolitan.com/style-beauty/beauty/a60288697/rare-beauty-soft-pinch-luminous-powder-blush/",
+      "source_image": "https://vader-prod.s3.amazonaws.com/1711368492-hope-6601691981d65.png",
+      "sha256": "ebd7e6e4d2392194aa53f50fa9669b3d90d1a48e71e8538b1cded0ccb93a0724"
+    },
+    {
+      "path": "images/makeup/tom-ford-beauty-eye-color-quad-honeymoon.jpg",
+      "brand": "Tom Ford Beauty",
+      "model": "Eye Color Quad Honeymoon",
+      "source_page": "https://www.joybuy.fr/dp/tom-ford-eye-color-quad-palette/10160431",
+      "source_image": "https://images3.joy-sourcing.com/product/s1248x1248_jfsintlpro-000-da/t1/4294967296/1835008/1016143227146240/422549/686d0097E38db262d/b853b8a46c93f496.png.webp",
+      "sha256": "ff5de4c0b381ee8a15c6fda976232228270404d6856b67f02dc919828248f553"
+    },
+    {
+      "path": "images/makeup/tom-ford-beauty-lip-color-satin-matte.jpg",
+      "brand": "Tom Ford Beauty",
+      "model": "Lip Color Satin Matte",
+      "source_page": "https://24h.pchome.com.tw/prod/DDBH32-A900G4WBT",
+      "source_image": "https://img.pchome.com.tw/cs/items/DDBH32A900G4WBT/000001_1678850858.jpg",
+      "sha256": "e4477d2e0baa3ef4f752d093a4b85e7ca9a4a01380689b2468994f19dfa419ae"
+    },
+    {
+      "path": "images/makeup/tom-ford-beauty-shade-illuminate-soft.jpg",
+      "brand": "Tom Ford Beauty",
+      "model": "Shade & Illuminate Soft",
+      "source_page": "https://www.tomfordbeauty.co.uk/product/shade-and-illuminate-soft-radiance-foundation-spf-50",
+      "source_image": "https://sdcdn.io/tf/tf_sku_T73C32_2000x2000_0.png",
+      "sha256": "d9d93b45455a333cd05b1a4d1933d28a0712ace6075e5ddcbbcc4402eb8144ae"
+    },
+    {
+      "path": "images/makeup/valentino-beauty-eye2cheek-dual-blush.jpg",
+      "brand": "Valentino Beauty",
+      "model": "Eye2Cheek Dual Blush",
+      "source_page": "https://www.ebay.com/itm/304931397376",
+      "source_image": "https://i.ebayimg.com/images/g/urkAAOSwi3lkWxhE/s-l1200.jpg",
+      "sha256": "7bed127864a0beffe67daae1b9a8845f25a92dd239bde66b90d4fb50c5514507"
+    },
+    {
+      "path": "images/makeup/valentino-beauty-rosso-valentino-matte.jpg",
+      "brand": "Valentino Beauty",
+      "model": "Rosso Valentino Matte",
+      "source_page": "https://smartcloset.me/product/10002ld4791/valentino-rosso-valentino-refillable-lipstick-in-108a-matte",
+      "source_image": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/32996899_fpx.tif?fmt=jpeg&qlt=100&wid=1200",
+      "sha256": "d1f18e782f779e0404257ff92d08383620d29bf1142f602ab97fef170242e17a"
+    },
+    {
+      "path": "images/makeup/yves-saint-laurent-beauty-rouge-pur-couture-satin.jpg",
+      "brand": "Yves Saint Laurent Beauty",
+      "model": "Rouge Pur Couture Satin",
+      "source_page": "https://www.yslbeauty.ca/en_CA/makeup/lip-makeup/lipstick/rouge-pur-couture/WW-51083YSL.html",
+      "source_image": "https://www.yslbeauty.ca/dw/image/v2/AATL_PRD/on/demandware.static/-/Sites-ysl-master-catalog/default/dwdef8c0c1/images/PACKSHOTS/MAKEUP/LIPS/WW-51083YSL_new_rouge_pur_couture/3614273945370_new-rouge-pur-couture_main.jpg?q=85&sfrm=png&sh=768&sm=cut&sw=768",
+      "sha256": "bc5bb919f00da1262c0d326b784223e425f8e49a8fc8d87814943be1ce41e1f3"
+    },
+    {
+      "path": "images/makeup/yves-saint-laurent-beauty-touche-eclat-glow-pact.jpg",
+      "brand": "Yves Saint Laurent Beauty",
+      "model": "Touche Éclat Glow-Pact",
+      "source_page": "https://giangphung.com/cushion-ysl-vo-hong-br20-cool-ivory",
+      "source_image": "https://bizweb.dktcdn.net/100/479/101/products/135-1760385419976.png?v=1773301115087",
+      "sha256": "b351b475b23c85993c7dbd9c6577d6a5d7369ed483532f46d59d470feed07d7e"
+    },
+    {
+      "path": "images/makeup/yves-saint-laurent-beauty-ysl-loveshine-lip-oil-stick.jpg",
+      "brand": "Yves Saint Laurent Beauty",
+      "model": "YSL Loveshine Lip Oil Stick",
+      "source_page": "https://www.yslbeautyth.com/en_TH/makeup/lips/lipstick/ysl-loveshine/3614274132809.html?bvstate=pg%3A31%2Fct%3Ar&srsltid=AfmBOoqgAgpW_JitAFq-LLnbh_NekKcq8c6QwylKo3o_1K5iw0yCqEGH",
+      "source_image": "https://www.yslbeautyth.com/dw/image/v2/BFZM_PRD/on/demandware.static/-/Sites-ysl-master-catalog/default/dw50cf00ea/images/makeup-lips/WW-51209YSL/3614274132625-44-Nude-Lavalliere-IMAGE1.png",
+      "sha256": "2dd410d2059a0a4061b94ff1c3a23ba81064ab51dceecf21a9d3d7be977f451d"
+    },
+    {
+      "path": "images/perfumes/amouage-guidance-46-extrait.jpg",
+      "brand": "Amouage",
+      "model": "Guidance 46 Extrait",
+      "source_page": "https://www.douglas.de/de/p/5011534080",
+      "source_image": "https://media.douglas.de/medias/hD1fXw1197291-0-global.jpg?context=bWFzdGVyfGltYWdlc3w5OTE1OHxpbWFnZS9qcGVnfGFEUmhMMmc0T0M4Mk9EYzFNVEE1TnpneU16STJNaTlvUkRGbVdIY3hNVGszTWpreFh6QmZaMnh2WW1Gc0xtcHdad3xhYzU5MmRjZjA3ZGNlY2Y2MzNkNzJlYjI0NmYwYjI0ZjJiYTZkMDIzZjA5YTA1MjMwODliODhjNmY2YmM5YjIx&grid=true",
+      "sha256": "35b91d26cc2d1189456b8addbbdb600396b89a4f3df45b8d7b3c39f920c232e2"
+    },
+    {
+      "path": "images/perfumes/amouage-guidance-eau-de-parfum.jpg",
+      "brand": "Amouage",
+      "model": "Guidance Eau de Parfum",
+      "source_page": "https://www.kainos.lt/moteriski-kvepalai/amouage-guidance-edp-100ml-v3692577",
+      "source_image": "https://kainos-img.dgn.lt/photos2_25_304103251/amouage-guidance-edp-100ml.jpg",
+      "sha256": "9d8e81c1a50d81e6d9014de0cb45ceacba1f30ae73061d72dc960a3bac87c9e4"
+    },
+    {
+      "path": "images/perfumes/amouage-reflection-woman-100ml.jpg",
+      "brand": "Amouage",
+      "model": "Reflection Woman 100ml",
+      "source_page": "https://samawa.ae/products/amouage-reflection-perfume-for-women-edp-100ml",
+      "source_image": "https://samawa.ae/cdn/shop/files/AmouageReflection_2023_WEdp100ml_1200x1200.jpg?v=1699721513",
+      "sha256": "83c81a566a46a497dd65e348be51d738b29db40e40913788420f80f74b845fd6"
+    },
+    {
+      "path": "images/perfumes/chanel-les-exclusifs-comete-eau-de-parfum-200ml.jpg",
+      "brand": "Chanel Les Exclusifs",
+      "model": "Comète Eau de Parfum 200ml",
+      "source_page": "https://www.chanel.com/lu-fr/parfums/p/122560/comete-les-exclusifs-de-chanel-eau-de-parfum/",
+      "source_image": "https://www.chanel.com/images/t_one/t_fragrance/q_auto%3Agood%2Cf_auto%2Cfl_lossy%2Cdpr_1.1/w_1920/comete-les-exclusifs-de-chanel-eau-de-parfum-spray-6-8fl-oz--packshot-default-122560-9564846719006.jpg",
+      "sha256": "73b246d9521920dc605d9c8ed31f4dd2647ad4da43a588e058a56822d618b029"
+    },
+    {
+      "path": "images/perfumes/chanel-les-exclusifs-coromandel-200ml.jpg",
+      "brand": "Chanel Les Exclusifs",
+      "model": "Coromandel 200ml",
+      "source_page": "https://perfumedubai.com/products/coromandel-les-exclusifs-de-chanel-edp-200ml",
+      "source_image": "https://perfumedubai.com/cdn/shop/files/coromandel-chanel-for-women-edp-200ml-02_41643dbd-00e4-4a2f-b6c4-db28c2674166_460x%402x.jpg?v=1728925848",
+      "sha256": "9eb28091f388ae7370cd31bc1bfccf7ec57a848e57c75050370ec19a356a12aa"
+    },
+    {
+      "path": "images/perfumes/chanel-les-exclusifs-sycomore-200ml.jpg",
+      "brand": "Chanel Les Exclusifs",
+      "model": "Sycomore 200ml",
+      "source_page": "https://www.chanel.com/sk/fragrance/p/122300/sycomore-les-exclusifs-de-chanel-eau-de-parfum/",
+      "source_image": "https://www.chanel.com/images/t_one/w_0.51%2Ch_0.51%2Cc_crop/q_auto%3Agood%2Cf_auto%2Cfl_lossy%2Cdpr_1.1/w_620/sycomore-les-exclusifs-de-chanel-eau-de-parfum-6-8fl-oz--packshot-default-122300-9564851011614.jpg",
+      "sha256": "85b3de8a5d330e09fecf9a6590284b98218b4ceb6f145cad9e64e675116594e5"
+    },
+    {
+      "path": "images/perfumes/clive-christian-blonde-amber-50ml.jpg",
+      "brand": "Clive Christian",
+      "model": "Blonde Amber 50ml",
+      "source_page": "https://valenciaperfumes.com/products/blonde-amber-by-clive-christian",
+      "source_image": "https://valenciaperfumes.com/cdn/shop/files/IMG-6322.png?v=1775154233",
+      "sha256": "ad8c8d6f281900aae0c6a726b0b0556c3e951968930545d1ae67738b4ce92039"
+    },
+    {
+      "path": "images/perfumes/clive-christian-no-1-feminine-50ml.jpg",
+      "brand": "Clive Christian",
+      "model": "No. 1 Feminine 50ml",
+      "source_page": "https://www.perfumenz.co.nz/products/no-1-feminine-by-clive-christian-50ml-parfum",
+      "source_image": "https://www.perfumenz.co.nz/cdn/shop/files/clive-christian-no_1024x1024.png?v=1737490195",
+      "sha256": "9d2d70a51148e5b355660e2be3afe3bb4fd2944356bf4dc2cc050348dcf0b951"
+    },
+    {
+      "path": "images/perfumes/clive-christian-town-country-50ml.jpg",
+      "brand": "Clive Christian",
+      "model": "Town & Country 50ml",
+      "source_page": "https://www.scentsangel.com/products/clive-christian-town-and-country-parfum",
+      "source_image": "https://www.scentsangel.com/cdn/shop/files/Untitleddesign_11_17a8097c-65d2-4652-acd1-e7b40c84bfa7_1100x.jpg?v=1779722599",
+      "sha256": "e4968c020b5e828e3c890630885fed19dab0fa8db93374fac2247934ad6767ef"
+    },
+    {
+      "path": "images/perfumes/creed-aventus-for-her-75ml.jpg",
+      "brand": "Creed",
+      "model": "Aventus For Her 75ml",
+      "source_page": "https://www.agoratopia.gr/en/creed/aventus-for-her-eau-de-parfum-75ml",
+      "source_image": "https://www.agoratopia.gr/en/api/files/aventus-for-her-75ml%20%281%29.webp",
+      "sha256": "6414e7f99277ac13f5090afbfdee0f21186a8bfbf370ebb685b6cf4d54cfe97f"
+    },
+    {
+      "path": "images/perfumes/creed-carmina-eau-de-parfum.jpg",
+      "brand": "Creed",
+      "model": "Carmina Eau de Parfum",
+      "source_page": "https://www.adorebeauty.com.au/p/creed/creed-carmina-75ml.html",
+      "source_image": "https://www.adorebeauty.com.au/pim_media/000/442/882/Carmina-Bottle-75ml_PNG.png?fmt=webp&h=386&w=386",
+      "sha256": "24ad2dbc8197ca6d6d476394bb85d0f93cd17eaba6e4920875c467cbf9415f55"
+    },
+    {
+      "path": "images/perfumes/creed-queen-of-silk-75ml.jpg",
+      "brand": "Creed",
+      "model": "Queen of Silk 75ml",
+      "source_page": "https://www.notino.gr/creed/queen-of-silk-eau-de-parfum-gia-gynakes/",
+      "source_image": "https://cdn.notinoimg.com/detail_main_mq/creed/3508440251848_02-o/creed-queen-of-silk-eau-de-parfum___241217.jpg",
+      "sha256": "304f85113248aa071c0e021544803c309b923e2ab08daafdb83a2c288b47183f"
+    },
+    {
+      "path": "images/perfumes/frederic-malle-musc-ravageur-100ml.jpg",
+      "brand": "Frederic Malle",
+      "model": "Musc Ravageur 100ml",
+      "source_page": "https://www.grelaparfum.it/18-frederic-malle-musc-ravageur-edp-profumi.html",
+      "source_image": "https://www.grelaparfum.it/14007-large_default/musc-ravageur-edp.jpg",
+      "sha256": "cd715bccb41354cac2e6bfad09083f4541d30bc9241af738ed217a0d113afb48"
+    },
+    {
+      "path": "images/perfumes/frederic-malle-portrait-of-a-lady-100ml.jpg",
+      "brand": "Frederic Malle",
+      "model": "Portrait of a Lady 100ml",
+      "source_page": "https://mybeauty.boutique/products/fra-c-da-c-ric-malle-portrait-of-a-lady-eau-de-parfum-100ml-spray",
+      "source_image": "https://mybeauty.boutique/cdn/shop/files/71Lp9W0S3DL.jpg?v=1767982791&width=3840",
+      "sha256": "c0afff6d6ec85b307493f1fd37878477e90996794a6746b0591c1dabb6a0982e"
+    },
+    {
+      "path": "images/perfumes/frederic-malle-promise-100ml.jpg",
+      "brand": "Frederic Malle",
+      "model": "Promise 100ml",
+      "source_page": "https://www.fragrancenet.com/fragrances/frederic-malle/frederic-malle-promise-by-dominique-ropion/eau-de-parfum",
+      "source_image": "https://cdn.fragrancenet.com/images/photos/1600x1600/335241.jpg",
+      "sha256": "68340ac533c2a465d1b9cd38e98cf62001cab448018f5e81be63c6d5e1f48343"
+    },
+    {
+      "path": "images/perfumes/guerlain-l-art-la-matiere-angelique-noire-100ml.jpg",
+      "brand": "Guerlain L'Art & La Matière",
+      "model": "Angélique Noire 100ml",
+      "source_page": "https://www.almaycasa.com/products/guerlain-angelique-noire-edp",
+      "source_image": "https://www.almaycasa.com/cdn/shop/files/GUERLAINAngeliqueNoire200mlEDP02.jpg?v=1763589564&width=1080",
+      "sha256": "3bdcf0d5531677deeb4032bcffda474db9f31be987b910162e75f3c46ea6ca45"
+    },
+    {
+      "path": "images/perfumes/guerlain-l-art-la-matiere-oud-nude-100ml.jpg",
+      "brand": "Guerlain L'Art & La Matière",
+      "model": "Oud Nude 100ml",
+      "source_page": "https://luxillat.com/products/guerlain-lart-and-la-matiere-oud-nude-edp-100ml",
+      "source_image": "https://luxillat.com/cdn/shop/files/guerlain-lart-and-la-matiere-oud-nude-edp-100ml.png?v=1746772234",
+      "sha256": "377130f238cfe881e1f96f2bea9faf0c587b1da56ccef05703c8b83ed09c9105"
+    },
+    {
+      "path": "images/perfumes/guerlain-l-art-la-matiere-spiritueuse-double-vanille.jpg",
+      "brand": "Guerlain L'Art & La Matière",
+      "model": "Spiritueuse Double Vanille",
+      "source_page": "https://fragmetics.com/products/spiritueuse-double-vanille-edp-unisex-by-guerlain-100-ml-1",
+      "source_image": "https://fragmetics.com/cdn/shop/files/Spiritueuse_Double_Vanille_EDP_Unisex_by_Guerlain_100_ml-1.jpg?v=1756417679",
+      "sha256": "7a806b048d4de2ad025d32ef6fb481882295c9fb84cfd3b16b37ae725dc01b62"
+    },
+    {
+      "path": "images/perfumes/initio-atomic-rose-90ml.jpg",
+      "brand": "Initio",
+      "model": "Atomic Rose 90ml",
+      "source_page": "https://www.theperfumetics.com/products/atomic-rose",
+      "source_image": "https://www.theperfumetics.com/cdn/shop/products/packshot_AtomicRose_2048x.png?v=1613646784",
+      "sha256": "debbfdb068470c5fe3e2cde73df590834087ad244b913c48e178fc2adaf6e44a"
+    },
+    {
+      "path": "images/perfumes/initio-musk-therapy-90ml.jpg",
+      "brand": "Initio",
+      "model": "Musk Therapy 90ml",
+      "source_page": "https://www.perfumenz.co.nz/products/musk-therapy-by-initio-parfums-90ml-edp",
+      "source_image": "https://www.perfumenz.co.nz/cdn/shop/products/initio-musk-therapy_700x700.png?v=1638407696",
+      "sha256": "498847f30a7b07bb30c4a0077d8af253cad91ac74316daea73cfbdd4a91f4a50"
+    },
+    {
+      "path": "images/perfumes/kilian-paris-angels-share-50ml.jpg",
+      "brand": "Kilian Paris",
+      "model": "Angels' Share 50ml",
+      "source_page": "https://www.brasty.nl/kilian-angels-share-eau-de-parfum-unisex-50-ml",
+      "source_image": "https://cdn.brastygroup.eu/images/w1400/3700550216094-3.webp?v=1763706545",
+      "sha256": "e40d1bdfd9826eb0413344327110ede02a0ac610040f988f3b54e558cd3550ad"
+    },
+    {
+      "path": "images/perfumes/kilian-paris-good-girl-gone-bad-50ml.jpg",
+      "brand": "Kilian Paris",
+      "model": "Good Girl Gone Bad 50ml",
+      "source_page": "https://www.adorebeauty.com.au/p/kilian-paris/kilian-paris-good-girl-gone-bad-50ml.html",
+      "source_image": "https://www.adorebeauty.com.au/pim_media/000/570/398/Kilian_Paris_Good_Girl_Gone_Bad_50ml_01.png?fmt=webp&h=386&w=386",
+      "sha256": "53dfc0bf5c0beef18446d1b23db586a00cbc9ee0c0f783fe5cd6152e51e65d04"
+    },
+    {
+      "path": "images/perfumes/louis-vuitton-perfumes-attrape-reves-100ml.jpg",
+      "brand": "Louis Vuitton Perfumes",
+      "model": "Attrape-Rêves 100ml",
+      "source_page": "https://samawa.ae/products/louis-vuitton-attrape-reves-eau-de-parfum-for-women-oriental-floral-perfume-100ml",
+      "source_image": "https://samawa.ae/cdn/shop/files/louis-vuitton-attrape-reves-parfum-nvprod5650060v-front-with-box_f1f5c2b0-5730-4c0d-8224-e9a054951e8d.jpg?v=1761498743",
+      "sha256": "6e233b256467617c60d959d5c8512020201c86550ce9fd6f873cacc9f53d9619"
+    },
+    {
+      "path": "images/perfumes/louis-vuitton-perfumes-ombre-nomade-100ml.jpg",
+      "brand": "Louis Vuitton Perfumes",
+      "model": "Ombre Nomade 100ml",
+      "source_page": "https://pinoyfragrance.com/products/louis-vuitton-lv-ombre-nomade-edp-100ml",
+      "source_image": "https://pinoyfragrance.com/cdn/shop/files/Louis-Vuitton-Ombre-Nomade-Eau-De-Parfum-100ml-Crepslocker-Box_grande.webp?v=1744549396",
+      "sha256": "7cf88ec6e19ea3f8c9a885625f0143cd9f2668e51c383371075989eecae0e376"
+    },
+    {
+      "path": "images/perfumes/louis-vuitton-perfumes-symphony-extrait-100ml.jpg",
+      "brand": "Louis Vuitton Perfumes",
+      "model": "Symphony Extrait 100ml",
+      "source_page": "https://in.louisvuitton.com/eng-in/products/symphony-nvprod3230006v/LP0249",
+      "source_image": "https://in.louisvuitton.com/images/is/image/lv/1/PP_VP_L/louis-vuitton-symphony--LP0249_PM1_Side%20view.png?hei=1440&wid=1440",
+      "sha256": "bf39f9b12fd6233fcacfd607c46bd604ce57fbb2018c80d3b3b1beb634c015db"
+    },
+    {
+      "path": "images/perfumes/maison-francis-kurkdjian-gentle-fluidity-gold-70ml.jpg",
+      "brand": "Maison Francis Kurkdjian",
+      "model": "Gentle Fluidity Gold 70ml",
+      "source_page": "https://klinq.com/en/maison-francis-kurkdjian-gentle-fluidity-gold-edp.html",
+      "source_image": "https://klinq.com/media/catalog/product/cache/69d587003ad52e8191cfcd3162eb54e5/3/7/3700559607664-1_bnpassenjb22vker.jpg",
+      "sha256": "7f9cce77296cb8feb612c70ec2270a15f5e943fe4000c07fa040919f10a5afea"
+    },
+    {
+      "path": "images/perfumes/maison-francis-kurkdjian-oud-satin-mood-extrait.jpg",
+      "brand": "Maison Francis Kurkdjian",
+      "model": "Oud Satin Mood Extrait",
+      "source_page": "https://www.ludwigbeck.de/maison-francis-kurkdjian-oud-satin-mood-extrait-de-parfum-101943872.html",
+      "source_image": "https://cdn.ludwigbeck.de/products/101943872/101943872-1.jpg?height=1400&vh=da15e7&width=1400",
+      "sha256": "8a857d62d6b718d8718b79f19c9a232f3e18ba5179996f24eb0e67b15830a95d"
+    },
+    {
+      "path": "images/perfumes/parfums-de-marly-delina-exclusif-75ml.jpg",
+      "brand": "Parfums de Marly",
+      "model": "Delina Exclusif 75ml",
+      "source_page": "https://www.ludwigbeck.de/parfums-de-marly-delina-exclusif-eau-de-parfum-102281023.html",
+      "source_image": "https://cdn.ludwigbeck.de/products/102281023/102281023-2.jpg?height=1400&vh=1192290886&width=1400",
+      "sha256": "1b5681f7e834076b432c56d4bebbc1a353e3e9e71584e3e6b055c8546c141153"
+    },
+    {
+      "path": "images/perfumes/parfums-de-marly-oriana-eau-de-parfum-75ml.jpg",
+      "brand": "Parfums de Marly",
+      "model": "Oriana Eau de Parfum 75ml",
+      "source_page": "https://www.fragranzy.com/products/parfums-de-marly-oriana-eau-de-parfum",
+      "source_image": "https://www.fragranzy.com/cdn/shop/files/3700578503251.jpg?v=1760491367",
+      "sha256": "c5d79e7cacde4dff2102e23a9fd861244908a350d99035aa021dfe8c4b0ebd90"
+    },
+    {
+      "path": "images/perfumes/parfums-de-marly-valaya-eau-de-parfum-75ml.jpg",
+      "brand": "Parfums de Marly",
+      "model": "Valaya Eau de Parfum 75ml",
+      "source_page": "https://www.kicks.se/parfums-de-marly-valaya-edp-75-ml",
+      "source_image": "https://images.matas.dk/trs/wNaN/encode/808531_1_20240305093614.jpg",
+      "sha256": "22ae7630a80c86c93cee586cf727041bce06ae1e232d84f40f6f3e254fc2d03f"
+    },
+    {
+      "path": "images/perfumes/roja-parfums-aoud-parfum-100ml.jpg",
+      "brand": "Roja Parfums",
+      "model": "Aoud Parfum 100ml",
+      "source_page": "https://rojalondon.com/products/aoud-100ml",
+      "source_image": "https://rojalondon.com/cdn/shop/files/aoud-parfum-roja-parfums-606643.jpg?crop=center&height=2048&v=1756741980&width=2048",
+      "sha256": "0929e365c2daaaacdfde58b14db37cb81e4caafb346e5642e3857f6a450b5597"
+    },
+    {
+      "path": "images/perfumes/roja-parfums-diaghilev-parfum-100ml.jpg",
+      "brand": "Roja Parfums",
+      "model": "Diaghilev Parfum 100ml",
+      "source_page": "https://www.parfuemerie-heudorf-shop.de/roja-parfums-diaghilev-parfum-100ml.html",
+      "source_image": "https://www.parfuemerie-heudorf-shop.de/media/1b/cc/7b/1703851260/Roja%20Diaghilev.jpg?ts=1703851260",
+      "sha256": "2f20f51e7e2536953fd551ac6049538322a2f851ad7062f6e0458b4c54d55f0c"
+    },
+    {
+      "path": "images/perfumes/roja-parfums-elixir-pour-femme-100ml.jpg",
+      "brand": "Roja Parfums",
+      "model": "Elixir Pour Femme 100ml",
+      "source_page": "https://vuahanghieu.com/nuoc-hoa-nu-roja-parfums-elixir-pour-femme-essence-100ml-ph025852",
+      "source_image": "https://cdn.vuahanghieu.com/unsafe/0x900/left/top/smart/filters%3Aquality%2890%29/https%3A/admin.vuahanghieu.com/upload/product/2023/06/nuoc-hoa-nu-roja-parfums-elixir-pour-femme-essence-100ml-64802801c2cb7-07062023134729.png",
+      "sha256": "1a2e625e1890acada5933db8a90f043555abc5ebf226fab4fcace6d32f316292"
+    },
+    {
+      "path": "images/perfumes/sospiro-dolce-melodia-100ml.jpg",
+      "brand": "Sospiro",
+      "model": "Dolce Melodia 100ml",
+      "source_page": "https://sospirointernational.com/products/dolce-melodia",
+      "source_image": "https://sospirointernational.com/cdn/shop/products/CLIO_DOLCEMELODIA_2.jpg?v=1673532318",
+      "sha256": "63e48b58c7fa9d338f764435ca26f5e05d6b0604206b21394e93cb0cee176a2a"
+    },
+    {
+      "path": "images/perfumes/sospiro-erba-pura-magica-100ml.jpg",
+      "brand": "Sospiro",
+      "model": "Erba Pura Magica 100ml",
+      "source_page": "https://www.perfumenz.co.nz/products/erba-pura-magica-by-sospiro-100ml-edp",
+      "source_image": "https://www.perfumenz.co.nz/cdn/shop/files/sospiro-erba-pura-magica_1024x1024.png?v=1732074413",
+      "sha256": "8b74c5c353a2e85419d09038f3730fa7125d305d027e1b74733948042b2145e6"
+    },
+    {
+      "path": "images/perfumes/sospiro-vibrato-eau-de-parfum.jpg",
+      "brand": "Sospiro",
+      "model": "Vibrato Eau de Parfum",
+      "source_page": "https://www.intenseoud.com/en-gb/products/vibrato-eau-de-parfum-100ml-3-4-oz-by-sospiro",
+      "source_image": "https://www.intenseoud.com/cdn/shop/files/1_b51d7514-6ed0-4d40-8ec5-329fdd87d48e.jpg?v=1755798972",
+      "sha256": "672e9f0e13c6e49e2534678bf0f4deded28fe3c4fd697dd6817b953910cb7717"
+    },
+    {
+      "path": "images/perfumes/tom-ford-lost-cherry-50ml.jpg",
+      "brand": "Tom Ford",
+      "model": "Lost Cherry 50ml",
+      "source_page": "https://www.agoratopia.com/tom-ford/lost-cherry-eau-de-parfum-50ml",
+      "source_image": "https://www.agoratopia.com/api/files/lost_cherry_eau_de_parfum_50ml_1_Mx4MRE2s3c.webp",
+      "sha256": "682c3d681f677f8952a5ea6438cd652d6ff030916f3ad415656de772979b1f6b"
+    },
+    {
+      "path": "images/perfumes/tom-ford-oud-wood-100ml.jpg",
+      "brand": "Tom Ford",
+      "model": "Oud Wood 100ml",
+      "source_page": "https://www.tomfordbeauty.co.uk/product/oud-wood-eau-de-parfum",
+      "source_image": "https://sdcdn.io/tf/tf_sku_T1XG01_2000x2000_0.png",
+      "sha256": "cbd2c400b8ea8add1310dcc16c55fa47020f5243b393e81d333247b17e230828"
+    },
+    {
+      "path": "images/perfumes/tom-ford-vanilla-sex-50ml.jpg",
+      "brand": "Tom Ford",
+      "model": "Vanilla Sex 50ml",
+      "source_page": "https://www.tomfordbeauty.co.uk/product/vanilla-sex-eau-de-parfum",
+      "source_image": "https://sdcdn.io/tf/tf_sku_TCFC01_2000x2000_0.png",
+      "sha256": "568af0266c3cbab242bb294ef6a6528686eab6b478b8d476bbf3b840619e987d"
+    },
+    {
+      "path": "images/perfumes/xerjoff-erba-pura-100ml.jpg",
+      "brand": "Xerjoff",
+      "model": "Erba Pura 100ml",
+      "source_page": "https://www.perfumenz.co.nz/products/erba-pura-by-xerjoff-100ml-edp",
+      "source_image": "https://www.perfumenz.co.nz/cdn/shop/files/xerjoff-erba-pura-100ml---2_1400x1400.png?v=1723419260",
+      "sha256": "8c993fbbd096349d1db3400bc86930a88b48ebdb600c2d9daa6977ae758b9fa8"
+    },
+    {
+      "path": "images/perfumes/xerjoff-naxos-xj-1861-100ml.jpg",
+      "brand": "Xerjoff",
+      "model": "Naxos XJ 1861 100ml",
+      "source_page": "https://www.scentsangel.com/products/xerjoff-naxos",
+      "source_image": "https://www.scentsangel.com/cdn/shop/files/NAXOS_XERJOFF_1680x.png?v=1728246155",
+      "sha256": "7704489cc7b2214a4d696a62a6d6fbf9f62364eb79d67259d0bcde58bdf7089c"
+    },
+    {
+      "path": "images/shoes/amina-muaddi-begum-95mm-slingback.jpg",
+      "brand": "Amina Muaddi",
+      "model": "Begum 95mm Slingback",
+      "source_page": "https://www.aminamuaddi.com/en-us/products/begum-glass-sling-transparent-pvc-cc",
+      "source_image": "https://cdn.shopify.com/s/files/1/0564/9196/6542/files/CAO_BEGUM_GLASS_SLING_PVC_TRANSPARENT-2_2048x.jpg",
+      "sha256": "bf189c30388bcb98a47d6c7c47d1a0acbcb191a915f586aceb3ed5e9d1669a97"
+    },
+    {
+      "path": "images/shoes/amina-muaddi-gilda-95mm-crystal-sandal.jpg",
+      "brand": "Amina Muaddi",
+      "model": "Gilda 95mm Crystal Sandal",
+      "source_page": "https://www.aminamuaddi.com/products/gilda-sandal-95-ivory-satin-and-white-crystals",
+      "source_image": "https://www.aminamuaddi.com/cdn/shop/files/GILDA_SANDAL_SATIN_WHITE-2.jpg?v=1771254838&width=1280",
+      "sha256": "512fd761a124d20590b8ad095cce31a9677dd64304e348a38f87a0587e6db21a"
+    },
+    {
+      "path": "images/shoes/amina-muaddi-lupita-95mm-glass-mule.jpg",
+      "brand": "Amina Muaddi",
+      "model": "Lupita 95mm Glass Mule",
+      "source_page": "https://www.harrods.com/en-gb/p/amina-muaddi-glass-lupita-mules-95-000000000006565869",
+      "source_image": "https://hrd-live.cdn.scayle.cloud/images/a97b1b887d6d747b06edb7aa31942f3e.jpg?bg=ffffff&brightness=1&height=1230&quality=75&width=922",
+      "sha256": "f117887320020e9f7b48c7290b8f3a36b49a670b5f4e7a868d235189dd2ec71e"
+    },
+    {
+      "path": "images/shoes/bottega-veneta-stretch-mule-90mm.jpg",
+      "brand": "Bottega Veneta",
+      "model": "Stretch Mule 90mm",
+      "source_page": "https://www.levelshoes.com/bottega-veneta-stretch-padded-mules-black-leather-women-high-heels-zzqtym.html",
+      "source_image": "https://assets.levelshoes.com/cdn-cgi/image/width%3D720%2Cheight%3D1008%2Cquality%3D85%2Cformat%3Dwebp/media/catalog/product/5/9/592015vbrr01000_4.jpg?ts=20240731105013",
+      "sha256": "250ce01ec22cdd7731a7157283278ee5f8fb13fb841e98b025a906b1057bb9df"
+    },
+    {
+      "path": "images/shoes/chanel-classic-ballet-flat.jpg",
+      "brand": "Chanel",
+      "model": "Classic Ballet Flat",
+      "source_page": "https://www.chanel.com/jp/fashion/p/G02819X01000C0204/ballet-flats-lambskin/",
+      "source_image": "https://www.chanel.com/images/t_zoomfshacc/f_auto/ballet-flats-beige-black-lambskin-lambskin-packshot-artistique-vue2-g02819x01000c0204-9543237763102.jpg",
+      "sha256": "920c5f4dce98e1c68f3f382d0e9085638b8e75dcb4b6a26948656bdd72c90dbe"
+    },
+    {
+      "path": "images/shoes/chanel-mary-jane-grosgrain.jpg",
+      "brand": "Chanel",
+      "model": "Mary Jane Grosgrain",
+      "source_page": "https://www.fashionphile.com/products/chanel-shiny-lambskin-grosgrain-pearl-mary-jane-flats-37-black-1902900",
+      "source_image": "https://www.fashionphile.com/cdn/shop/files/c7bff61b705217e1611209ffaf7b8eb5.jpg?v=1781551939&width=1946",
+      "sha256": "763180ece4c4887cd095fab7caeb991bb977bb52d8b67133e4f74ac477ff9dac"
+    },
+    {
+      "path": "images/shoes/chanel-two-tone-slingback-65mm.jpg",
+      "brand": "Chanel",
+      "model": "Two-Tone Slingback 65mm",
+      "source_page": "https://www.chanel.com/us/fashion/p/G31318Y50006C8378/slingbacks-goatskin-grosgrain/",
+      "source_image": "https://www.chanel.com/images/f_auto%2Cq_auto%3Agood%2Cdpr_1.1/w_3200/-9543237697566.jpg",
+      "sha256": "6f9ca3750bd79ac153bf70cf4ea9edd57d02d2ab95f092ec7532b15212c1876d"
+    },
+    {
+      "path": "images/shoes/christian-louboutin-hot-chick-100mm-scalloped.jpg",
+      "brand": "Christian Louboutin",
+      "model": "Hot Chick 100mm Scalloped",
+      "source_page": "https://us.christianlouboutin.com/us_en/hot-chick-black-1190911bk01.html",
+      "source_image": "https://us.christianlouboutin.com/media/catalog/product/1/1/1190911bk01-1190911bk01-additional_1-ecommerce-christianlouboutin-hotchick-1190911_bk01_3_1200x1200.jpg",
+      "sha256": "dd0b9c05ec8c80d279bd1d710fd4be33bda30dca6b1b6be61fba14eaf43e4bdb"
+    },
+    {
+      "path": "images/shoes/christian-louboutin-kate-85mm-nude-patent.jpg",
+      "brand": "Christian Louboutin",
+      "model": "Kate 85mm Nude Patent",
+      "source_page": "https://jp.christianlouboutin.com/jp_ja/kate-blush-3140498PK1A.html",
+      "source_image": "https://bynder.christianlouboutin.com/asset/0877bae5-2d9f-4b07-ac9d-74019228bed2/CLAS_KATE_85_PATENT.jpg",
+      "sha256": "13193c7963718c63bd983e0285fd9b9c87c99098c05b2100085daf5cf18f05ee"
+    },
+    {
+      "path": "images/shoes/dior-dior-tribales-pearl-pump.jpg",
+      "brand": "Dior",
+      "model": "Dior Tribales Pearl Pump",
+      "source_page": "https://www.dior.com/en_ca/fashion/products/KCV215VNI_S900",
+      "source_image": "https://assets.christiandior.com/is/image/diorprod/LOOK_F_24_3_LOOK_610_E17?%24lookDefault_GH-GHC%24=&bfc=on&crop=568%2C0%2C1864%2C2000&qlt=85",
+      "sha256": "9e221180f189cf84e5b8c90496fac8a3a7999e5b06a3f940b782dfc3b516a298"
+    },
+    {
+      "path": "images/shoes/dior-dway-embroidered-slide.jpg",
+      "brand": "Dior",
+      "model": "Dway Embroidered Slide",
+      "source_page": "https://www.dior.com/en_fi/fashion/products/KCQ166DLC_S17X",
+      "source_image": "https://assets.christiandior.com/is/image/diorprod/KCQ166DLCS17X_E06?%24default_GHC%24=&bfc=on&crop=280%2C115%2C1302%2C1539&hei=2000&qlt=85&scale=0.875&wid=1850",
+      "sha256": "db6bac890b5a62b17ea54d00f2dd62e59b9feaf8c68d2fe3347570b3ef573eee"
+    },
+    {
+      "path": "images/shoes/dior-j-adior-slingback-65mm.jpg",
+      "brand": "Dior",
+      "model": "J'Adior Slingback 65mm",
+      "source_page": "https://blankroom.co/products/jadior-slingback-pump-kcc200tfl_s900",
+      "source_image": "https://blankroom.co/cdn/shop/files/jadior-slingback-black-pump-fabric-KCC200TFL-S900.png?v=1739691213",
+      "sha256": "bfb3dc6cecfe121d38eaaa53a724177fe9c0ed3108097b105eb8eb7ecf69286a"
+    },
+    {
+      "path": "images/shoes/gianvito-rossi-gianvito-105mm-patent.jpg",
+      "brand": "Gianvito Rossi",
+      "model": "Gianvito 105mm Patent",
+      "source_page": "https://ufonomore.com/recently-added/gianvito-rossi-gianvito-pump-in-nude-leather",
+      "source_image": "https://images.squarespace-cdn.com/content/v1/580cf7ce6b8f5b3576a3da9f/1567255847097-JTFUZW7ZH21OC9ABEM35/Capture%2Bd%E2%80%99%C3%A9cran%2B2016-02-26%2B%C3%A0%2B13.34.01.png",
+      "sha256": "567ee7d23ea7eb8092d8ca19d7193ef404e4f063f7f53a599cc013a0fbec30cd"
+    },
+    {
+      "path": "images/shoes/gianvito-rossi-portofino-105mm-sandal.jpg",
+      "brand": "Gianvito Rossi",
+      "model": "Portofino 105mm Sandal",
+      "source_page": "https://www.mytheresa.com/gb/en/women/gianvito-rossi-portofino-105-leather-sandals-white-p00451361",
+      "source_image": "https://www.mytheresa.com/image/1094/1238/100/4d/P00451361_d1.jpg",
+      "sha256": "21067bc16f2d0ee88ab28e4243359d387d544d07a5f975ffa223263b4fecab7c"
+    },
+    {
+      "path": "images/shoes/gianvito-rossi-ribbon-85mm-slingback.jpg",
+      "brand": "Gianvito Rossi",
+      "model": "Ribbon 85mm Slingback",
+      "source_page": "https://www.harrods.com/en-us/p/gianvito-rossi-leather-ribbon-slingback-pumps-85-000000000007615683",
+      "source_image": "https://hrd-live.cdn.scayle.cloud/images/c5fffae3ec42bfdad387de47303fab4c.jpg?quality=75",
+      "sha256": "3f4b2e51e28cddfbf126a3b5f3bac9f78f64aa201e73cc0055f6b2cd02b8c9c0"
+    },
+    {
+      "path": "images/shoes/gucci-jordaan-leather-loafer.jpg",
+      "brand": "Gucci",
+      "model": "Jordaan Leather Loafer",
+      "source_page": "https://www.thebuybuystation.co/index.php?product_id=106&route=product%2Fproduct",
+      "source_image": "https://www.thebuybuystation.co/image/catalog/085/2.jpg",
+      "sha256": "a7c41fa500dc17606e622f5f30084ecd047e72123b11333162d1198a0053afd2"
+    },
+    {
+      "path": "images/shoes/hermes-chypre-sandal-suede.jpg",
+      "brand": "Hermès",
+      "model": "Chypre Sandal Suede",
+      "source_page": "https://www.hermes.com/de/de/product/sandalen-chypre-H222856ZHE5395/",
+      "source_image": "https://assets.hermes.com/is/image/hermesproduct/sandalen-chypre--222856ZHE5-front-wm-1-0-0-1000-1000_g.jpg",
+      "sha256": "17577b62393f03eaa1d16c35d9fc7113940a9a772c22b58d780f690a0f324be4"
+    },
+    {
+      "path": "images/shoes/hermes-oz-mule-kelly-buckle.jpg",
+      "brand": "Hermès",
+      "model": "Oz Mule Kelly Buckle",
+      "source_page": "https://www.hermes.com/uk/en/product/oz-mule-H212100Zv02340/",
+      "source_image": "https://assets.hermes.com/is/image/hermesproduct/oz-mule--212100Z%2002-front-wm-1-0-0-800-800_g.jpg",
+      "sha256": "8751268779a3767d64748582483bf9db71ab2b5e0af6a45be889416efd6f3a83"
+    },
+    {
+      "path": "images/shoes/jimmy-choo-aveline-100mm-bow-sandal.jpg",
+      "brand": "Jimmy Choo",
+      "model": "Aveline 100mm Bow Sandal",
+      "source_page": "https://www.reversible.com/au/shopping/women/item/jimmy-choo-aveline-100black-sandals-with-asymmetric-grosgrain-mesh-fascinator-bows-710046356",
+      "source_image": "https://image-raw.reversible.com/raw_images/3c6b8aa58d39a72a15a2409bcf56f7c92805031466675836c36daaed97da9e85",
+      "sha256": "ef5612662d8496324759657b75d09a44d10ee0cf0a91014dd7ad3b2d8b7bf072"
+    },
+    {
+      "path": "images/shoes/jimmy-choo-bing-100mm-patent-mule.jpg",
+      "brand": "Jimmy Choo",
+      "model": "Bing 100mm Patent Mule",
+      "source_page": "https://us.jimmychoo.com/en/women/shoes/bing-100/black-patent-leather-mules-with-crystal-strap-BING100PAT010003.html",
+      "source_image": "https://media.jimmychoo.com/image/upload/q_auto%3Abest%2Cf_auto%2Cdpr_2.0%2Cw_900%2Ch_900%2Cc_fit/USPROD_PRODUCT/images/original/BING100PAT_010003_SIDE_vg01.jpg",
+      "sha256": "7ba6b48de473c3f152cf9d6e5ab71228a5cf4c3caafbc457af12888cc18c6bd5"
+    },
+    {
+      "path": "images/shoes/jimmy-choo-saeda-100mm-crystal.jpg",
+      "brand": "Jimmy Choo",
+      "model": "Saeda 100mm Crystal",
+      "source_page": "https://row.jimmychoo.com/en/women/shoes/saeda-100/ivory-satin-pumps-with-crystal-embellishment--SAEDA100BBD000784.html",
+      "source_image": "https://media.jimmychoo.com/image/upload/c_fit%2Cdpr_2.0%2Cf_auto%2Ch_520%2Cq_auto%3Abest%2Cw_520/ROWPROD_PRODUCT/images/original/SAEDA100BBD_000784_SIDE_vg290.jpg",
+      "sha256": "38f82a606360a8cb9c41424cb21150a966481df6537335d9a8a32ace4d94a73a"
+    },
+    {
+      "path": "images/shoes/loro-piana-rebecca-ballet-flat.jpg",
+      "brand": "Loro Piana",
+      "model": "Rebecca Ballet Flat",
+      "source_page": "https://sa.loropiana.com/en/shoes/woman/rebecca/rebecca-ballet-flat-FAN6073_8000.html",
+      "source_image": "https://media.loropiana.com/HYBRIS/FAN/FAN6073/EE3D1232-ED6C-41F1-A143-511C1CA7E863/FAN6073_8000_MEDIUM.jpg",
+      "sha256": "0ca73eefb4d16c5fd07256d7f021bd9277e8cca0228d492cb9425930c741a21a"
+    },
+    {
+      "path": "images/shoes/loro-piana-summer-charms-walk.jpg",
+      "brand": "Loro Piana",
+      "model": "Summer Charms Walk",
+      "source_page": "https://brazuque.com.br/products/loafer-loro-piana-summer-charms",
+      "source_image": "https://cdn.shopify.com/s/files/1/0824/6525/9803/files/loro_piana18.png?v=1738876297",
+      "sha256": "73b7c3495274dba6fdc0fdabe5ab779acf2f6c10bb4268e0d7215ddab364303c"
+    },
+    {
+      "path": "images/shoes/loro-piana-summer-walk-suede-loafer.jpg",
+      "brand": "Loro Piana",
+      "model": "Summer Walk Suede Loafer",
+      "source_page": "https://ii.loropiana.com/en/shoes/man/white-sole/summer-walk-loafer-FAE8124_515Z.html",
+      "source_image": "https://media.loropiana.com/HYBRIS/FAE/FAE8124/69CEB62C-5145-4651-9DF3-C1A7D9865A2F/FAE8124_515Z_MEDIUM.jpg",
+      "sha256": "0723bcbd3544ce25b6667bd13670ac1329bf5802b5043ee9008c13beb49c601f"
+    },
+    {
+      "path": "images/shoes/mach-mach-crystal-heart-slingback.jpg",
+      "brand": "Mach & Mach",
+      "model": "Crystal Heart Slingback",
+      "source_page": "https://www.neimanmarcus.com/p/mach-mach-triple-heart-crystal-slingback-pumps-prod261990075",
+      "source_image": "https://media.neimanmarcus.com/f_auto%2Cq_auto%3Alow%2Car_4%3A5%2Cc_fill%2Cdpr_2.0%2Cw_790/01/nm_4568187_100491_d",
+      "sha256": "08bfa3580a3d5f7cd233b4c740b1729735cb00a4f39498782e62a5b714838351"
+    },
+    {
+      "path": "images/shoes/mach-mach-double-bow-110mm-satin.jpg",
+      "brand": "Mach & Mach",
+      "model": "Double Bow 110mm Satin",
+      "source_page": "https://machandmach.com/products/double-bow-satin-pumps-white?variant=45959736295672",
+      "source_image": "https://machandmach.com/cdn/shop/files/FW20-0237_03_5ad028f0-94ee-4bf8-b0b5-4a16406eb561.jpg?v=1733314682&width=1500",
+      "sha256": "513eba1ca4467bd1038c847a391fdd9632d1d6e0f0b74e12069eaaf767a92cf0"
+    },
+    {
+      "path": "images/shoes/manolo-blahnik-lurum-90mm-crystal-mule.jpg",
+      "brand": "Manolo Blahnik",
+      "model": "Lurum 90mm Crystal Mule",
+      "source_page": "https://www.mytheresa.com/gb/en/women/manolo-blahnik-lurum-90-embellished-satin-mules-black-p00825103",
+      "source_image": "https://www.mytheresa.com/media/1094/1238/100/bd/P00825103.jpg",
+      "sha256": "f4d8a0de03077ab2150e3888b90bd011eebc1b20f80f2f4d05b0ab1381ed6050"
+    },
+    {
+      "path": "images/shoes/miu-miu-patent-slingback-buckle.jpg",
+      "brand": "Miu Miu",
+      "model": "Patent Slingback Buckle",
+      "source_page": "https://www.mytheresa.com/de/de/damen/miu-miu-slingback-pumps-aus-lackleder-schwarz-p00828863",
+      "source_image": "https://img.mytheresa.com/1094/1238/100/jpeg/catalog/product/f7/P00828863_d3.jpg",
+      "sha256": "9e71c9ac55a10d00c205b262311dc0b8fe61dd2cbc70aaa042b28c0894d4337f"
+    },
+    {
+      "path": "images/shoes/miu-miu-penny-leather-loafer.jpg",
+      "brand": "Miu Miu",
+      "model": "Penny Leather Loafer",
+      "source_page": "https://www.miumiu.com/us/en/p/vintage-effect-leather-penny-loafers/5D773D_3G48_F0192_F_020",
+      "source_image": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5D7/5D773D/3G48F0192/5D773D_3G48_F0192_F_020_SLT.jpg/_jcr_content/renditions/cq5dam.web.hE7E3DA.2400.2400.jpg",
+      "sha256": "72dc8811c1e2014c803ebbe9a489db2e2514bdaaff035485e9e7de6f5f78fb05"
+    },
+    {
+      "path": "images/shoes/miu-miu-satin-ballerina-ribbon.jpg",
+      "brand": "Miu Miu",
+      "model": "Satin Ballerina Ribbon",
+      "source_page": "https://shop-us.doverstreetmarket.com/products/miu-miu-ballerina-bianco-5f794d-qu6-f0009-aw23",
+      "source_image": "https://shop-us.doverstreetmarket.com/cdn/shop/files/MIU_MIU_11000000351329_6719_5d819b3c-addc-43e4-8243-1dcbba4aad19.jpg?v=1740506599&width=2000",
+      "sha256": "71a0164315796813e335369a01eed5f6d410a59b64eb671627c098881b16b6dd"
+    },
+    {
+      "path": "images/shoes/prada-monolith-brushed-loafer.jpg",
+      "brand": "Prada",
+      "model": "Monolith Brushed Loafer",
+      "source_page": "https://www.prada.com/us/en/p/brushed-leather-monolith-loafers/1D649M_B4L_F0002_F_G055",
+      "source_image": "https://www.prada.com/content/dam/pradabkg_products/1/1D6/1D649M/B4LF0002/1D649M_B4L_F0002_F_G055_SLT.jpg/_jcr_content/renditions/cq5dam.web.hebebed.1800.1800.jpg",
+      "sha256": "acd283b83ebb874e53ea1b0112097006c9c619274a58ebfd7bf3d9df2ee65d41"
+    },
+    {
+      "path": "images/shoes/prada-slingback-brushed-65mm.jpg",
+      "brand": "Prada",
+      "model": "Slingback Brushed 65mm",
+      "source_page": "https://fashionforth.id/products/1I885M055F0002",
+      "source_image": "https://image.leathersmell.com/r_1I885M055F0002_2.jpg",
+      "sha256": "bb49d87aab102a42ed4b46ab8aef1e66e8a035f60386f2a5b246565651fa49b5"
+    },
+    {
+      "path": "images/shoes/prada-triangle-kitten-heel-55mm.jpg",
+      "brand": "Prada",
+      "model": "Triangle Kitten Heel 55mm",
+      "source_page": "https://www.endource.com/product/prada-brushed-leather-pumps/5ti84rhjpohk",
+      "source_image": "https://cdn.endource.com/image/direct/35215d533984c97167410fd50e05eb87bb75ccaf/default.jpg?class=1600&optimizer=image",
+      "sha256": "f2276c93671b3dd9aa5a06e8a116ebeecb3f58910eec98ffaec695801ed2c85d"
+    },
+    {
+      "path": "images/shoes/roger-vivier-flower-strass-buckle-pump.jpg",
+      "brand": "Roger Vivier",
+      "model": "Flower Strass Buckle Pump",
+      "source_page": "https://m.chariot-london.com/product/%EB%A1%9C%EC%A0%80%EB%B9%84%EB%B9%84%EC%97%90-%ED%94%8C%EB%9D%BC%EC%9B%8C-%EC%8A%A4%ED%8A%B8%EB%9D%BC%EC%8A%A4-%EB%B2%84%ED%81%B4-%ED%8E%8C%ED%94%84%EC%8A%A4/5319/",
+      "source_image": "https://m.chariot-london.com/web/product/big/202206/800e170bfc0b89d14d2a9005c60db009.jpg",
+      "sha256": "c978fc7333410a1bf332018c07f26b22321e86c5955b79f8c41794280af59568"
+    },
+    {
+      "path": "images/shoes/roger-vivier-i-love-vivier-85mm.jpg",
+      "brand": "Roger Vivier",
+      "model": "I Love Vivier 85mm",
+      "source_page": "https://www.harrods.com/__trashed-7/p/roger-vivier-suede-i-love-vivier-pumps-85-000000000007671003",
+      "source_image": "https://hrd-live.cdn.scayle.cloud/images/852dcd4e8e381068207ee6f74aebd819.jpg?bg=ffffff&brightness=1&height=1230&quality=75&width=922",
+      "sha256": "639a5c6da0ec454b27cc4ed9551297b272eebd2bc2cd30b5c07767e1da00f8c1"
+    },
+    {
+      "path": "images/shoes/valentino-rockstud-caged-100mm.jpg",
+      "brand": "Valentino",
+      "model": "Rockstud Caged 100mm",
+      "source_page": "https://www.flannels.com/valentino-garavani-rockstud-ankle-strap-pumps-233086",
+      "source_image": "https://cdn.media.amplience.net/i/frasersdev/23308603_o_a3?%24h-ttl%24=&fmt=auto&h=992&sm=scaleFit&upscale=true&w=992",
+      "sha256": "3304b7d4c9f0dbb3ff96e512ca15b690e8f959ea1da9db1d4387eb83d44b7a50"
+    },
+    {
+      "path": "images/shoes/valentino-vlogo-signature-slingback.jpg",
+      "brand": "Valentino",
+      "model": "VLogo Signature Slingback",
+      "source_page": "https://symbol.ua/uk/store/bezevye-kozanye-slingbeki-vlogo-signature-valentino-4w0s0iy1eey-bezevyj",
+      "source_image": "https://media3.symbol.ua/aio-images/cd/62/cd6202b105c9094ca3eb838942c02d1f/7d29d458-c2a4-4009-9bdf-86bc4434cde8.jpg",
+      "sha256": "016199ae210c7e8b3e088087177dc70440a2d08fd4cc0fd142e5395780c420d3"
+    },
+    {
+      "path": "images/watches/audemars-piguet-royal-oak-34mm-frosted.jpg",
+      "brand": "Audemars Piguet",
+      "model": "Royal Oak 34mm Frosted",
+      "source_page": "https://tektaswatchesandjewellery.com.tr/products/158",
+      "source_image": "https://tektaswatchesandjewellery.com.tr/storage/images/1gWfwligiiwQZ9uueqPW6G6Ru0ahbn7DSyXgdOvy.png",
+      "sha256": "41d28ceba022a5a8a75dd23f2be34dc89ebf7c0aaaa6e5c2e7dd89ecc82f1dca"
+    },
+    {
+      "path": "images/watches/audemars-piguet-royal-oak-37mm-steel.jpg",
+      "brand": "Audemars Piguet",
+      "model": "Royal Oak 37mm Steel",
+      "source_page": "https://emwa.com.mx/relojeria/audemars-piguet/15550st_oo_1356st_07/",
+      "source_image": "https://emwa.com.mx/wp-content/uploads/2023/09/RO_15550ST-OO-1356ST-03_SDT.webp",
+      "sha256": "be661c341f794b42ffdaf009b5864455068ff18c4bda33f1388b53d3532d45aa"
+    },
+    {
+      "path": "images/watches/audemars-piguet-royal-oak-mini-23mm.jpg",
+      "brand": "Audemars Piguet",
+      "model": "Royal Oak Mini 23mm",
+      "source_page": "https://tigerriverwatches.com/products/audemars-piguet-royal-oak-mini-frosted-yellow-gold-quartz-67630ba",
+      "source_image": "https://tigerriverwatches.com/cdn/shop/files/Audemars_Piguet_Royal_Oak_Mini_Frosted_Gold_Quartz_67630BA.webp?v=1768957793&width=2000",
+      "sha256": "0e2883a5456553f85726cbbe1af61429cbe77153a309ef22e9434a2a5ecbf4cd"
+    },
+    {
+      "path": "images/watches/breguet-reine-de-naples-8918.jpg",
+      "brand": "Breguet",
+      "model": "Reine de Naples 8918",
+      "source_page": "https://www.hassin.co.jp/products/breguet_reine-de-naples_reine-de-naples-8918_8918bb-28-964-d00d",
+      "source_image": "https://www.hassin.co.jp/cdn/shop/files/8918BB_28_964_D00D_580.jpg?v=1765706443&width=580",
+      "sha256": "207251880c12a91bd85ab57390316d4fd638a3f30654f14a430a2a6a99712953"
+    },
+    {
+      "path": "images/watches/bvlgari-bvlgari-bvlgari-lady-33mm.jpg",
+      "brand": "Bvlgari",
+      "model": "Bvlgari Bvlgari Lady 33mm",
+      "source_page": "https://www.lepage.fr/en/23938-bulgari-bvlgari-bvlgari-lady-quartz-watch-silver-dial-steel-bracelet-33-mm-103575.html",
+      "source_image": "https://www.lepage.fr/90676/bulgari-bvlgari-bvlgari-lady-quartz-watch-silver-dial-steel-bracelet-33-mm.jpg",
+      "sha256": "be04942fbd4d2ce2b20274cf3ff8dd804285f5991ce4a017739c61920b84eb4c"
+    },
+    {
+      "path": "images/watches/bvlgari-serpenti-seduttori-gold.jpg",
+      "brand": "Bvlgari",
+      "model": "Serpenti Seduttori Gold",
+      "source_page": "https://www.neimanmarcus.com/p/bvlgari-serpenti-seduttori-33mm-watch-w-bracelet-gold-prod226360535",
+      "source_image": "https://media.neimanmarcus.com/f_auto%2Cq_auto%3Alow%2Car_4%3A5%2Cc_fill%2Cdpr_2.0%2Cw_456/01/nm_3149093_100000_m",
+      "sha256": "835db1cd0e9619c092459c89bf501d705ebc9be1b35970969c0f225338187802"
+    },
+    {
+      "path": "images/watches/bvlgari-serpenti-tubogas-spiral.jpg",
+      "brand": "Bvlgari",
+      "model": "Serpenti Tubogas Spiral",
+      "source_page": "https://www.goldsmiths.co.uk/Bvlgari-Serpenti-103708/p/18970221",
+      "source_image": "https://content.thewosgroup.com/productimage/18970221/18970221_1.jpg?impolicy=hero&imwidth=600",
+      "sha256": "4f68152360aa670dbb8dafdf7accc7d1c2f3c061637aa0b71ebc9d3dc6bc89da"
+    },
+    {
+      "path": "images/watches/cartier-baignoire-bangle-gold.jpg",
+      "brand": "Cartier",
+      "model": "Baignoire Bangle Gold",
+      "source_page": "https://www.watchesofswitzerland.com/products/cartier-baignoire-wgba0050-17311554",
+      "source_image": "https://www.watchesofswitzerland.com/cdn/shop/files/17311554_2.jpg?v=1743888640&width=1920",
+      "sha256": "142011a0c75de7a304326ba7b42f39cb8c99667f3d68a1f61000592ac9c33a74"
+    },
+    {
+      "path": "images/watches/cartier-panthere-de-cartier-small.jpg",
+      "brand": "Cartier",
+      "model": "Panthère de Cartier Small",
+      "source_page": "https://www.watches-of-switzerland.co.uk/Cartier-Panth%C3%A8re-De-Cartier-Watch-Small-Model..-Quartz-Movement..-Yellow-Gold-WGPN0008/p/17310914",
+      "source_image": "https://content.thewosgroup.com/productimage/17310914/17310914_1.jpg?impolicy=zoom",
+      "sha256": "29ed71e23674bb9dd1ca7b74274fb75993addea2833ac9acf38db6cdd81cead2"
+    },
+    {
+      "path": "images/watches/cartier-tank-louis-cartier-small.jpg",
+      "brand": "Cartier",
+      "model": "Tank Louis Cartier Small",
+      "source_page": "https://www.cartier.com/de-de/watches/collections/tank/tank-louis-cartier-CRWGTA0010",
+      "source_image": "https://www.cartier.com/dam/rcq/car/20/98/27/8/2098278.jpeg.transform.carprodcard.jpeg",
+      "sha256": "8e568a346420fbe102c3a8f7ca74d082302f9cb662950e424341c8eaba8735ea"
+    },
+    {
+      "path": "images/watches/chopard-alpine-eagle-36mm.jpg",
+      "brand": "Chopard",
+      "model": "Alpine Eagle 36mm",
+      "source_page": "https://www.lepage.fr/en/25399-chopard-alpine-eagle-36-automatic-ice-blue-dial-steel-bracelet-36-mm-298601-3012.html",
+      "source_image": "https://www.lepage.fr/104219-zoom_default/chopard-alpine-eagle-36-automatic-ice-blue-dial-steel-bracelet-36-mm.jpg",
+      "sha256": "cdd0e499e7cbe7d21826d56697322b08e3a901179dd270252318938dbd02f573"
+    },
+    {
+      "path": "images/watches/chopard-happy-diamonds-icons-26mm.jpg",
+      "brand": "Chopard",
+      "model": "Happy Diamonds Icons 26mm",
+      "source_page": "https://chpremier.com/products/chopard-happy-diamonds-icons-26mm-209415-5001",
+      "source_image": "https://chpremier.com/cdn/shop/products/chopard-happy-diamonds-icons-209415-5001-382795_1024x1024.jpg?v=1666067288",
+      "sha256": "f6eb193873509ff70021c6aa4eb5a0924fbac1e15f818da119a5c5481912f22a"
+    },
+    {
+      "path": "images/watches/chopard-happy-sport-33mm.jpg",
+      "brand": "Chopard",
+      "model": "Happy Sport 33mm",
+      "source_page": "https://chpremier.com/products/chopard-happy-sport-33mm-278608-6002?srsltid=AfmBOorfvlNu04CFXfj9f3Pi6byBJBqs1fLpaCv_4uWXTRnpoZsgdiDK",
+      "source_image": "https://chpremier.com/cdn/shop/products/chopard-happy-sport-278608-6002-898261_1024x1024.jpg?v=1676401388",
+      "sha256": "1500b68cb8c21ce831baded47d490593da667fd4f73dcff955f6a768dc644801"
+    },
+    {
+      "path": "images/watches/hermes-watches-cape-cod-double-tour.jpg",
+      "brand": "Hermès Watches",
+      "model": "Cape Cod Double Tour",
+      "source_page": "https://www.hermes.com/kr/ko/product/cape-cod-%EC%9B%8C%EC%B9%98-%EC%8A%A4%EB%AA%B0-%EB%AA%A8%EB%8D%B8-31mm-W040233WW00/",
+      "source_image": "https://assets.hermes.com/is/image/hermesproduct/cape-cod-%EC%9B%8C%EC%B9%98-%EC%8A%A4%EB%AA%B0-%EB%AA%A8%EB%8D%B8-31mm--040233WW00-front-1-300-0-1000-1000_g.jpg",
+      "sha256": "63939f8d75fef979cf179d0706b091b8d6c913a0cc1d6df3325df602c631fb10"
+    },
+    {
+      "path": "images/watches/hermes-watches-heure-h-small-25mm-gold.jpg",
+      "brand": "Hermès Watches",
+      "model": "Heure H Small 25mm Gold",
+      "source_page": "https://www.hermes.com/pt/en/product/heure-h-watch-small-model-25mm-W036732WW00/",
+      "source_image": "https://assets.hermes.com/is/image/hermesproduct/heure-h-watch-small-model-25mm--036732WW00-front-1-300-0-1000-1000_g.jpg",
+      "sha256": "ae8950dc5d8b006c47af2143c1132fb4fc32533118a253e48e57187347e960f7"
+    },
+    {
+      "path": "images/watches/hermes-watches-nantucket-mini-diamonds.jpg",
+      "brand": "Hermès Watches",
+      "model": "Nantucket Mini Diamonds",
+      "source_page": "https://baycrews.jp/item/detail/hirob/watch/24003890271630",
+      "source_image": "https://images.baycrews.jp/itemimages/i/24/003/890/24003890271630_dt_N_001_org.jpg?resize=780%3A936",
+      "sha256": "4a30e0f846615cb84913404a5cb52fe4d7eee944bd44be34953a1b3dff01b978"
+    },
+    {
+      "path": "images/watches/jaeger-lecoultre-rendez-vous-night-day.jpg",
+      "brand": "Jaeger-LeCoultre",
+      "model": "Rendez-Vous Night & Day",
+      "source_page": "https://colman.be/nl/watches/Jaeger-LeCoultre/Rendez-Vous/29117",
+      "source_image": "https://colman.be/uploads/images/products/big/09ed991bb98204b5f9abd5d227a077ad8ed51beb_eb498b5e-faee-4f07-972c-92ad46119bd4.png",
+      "sha256": "59e4ca461ab17c6f2a779e32395142fbe67ab38142bcd2fac4fc0f3e298e9a19"
+    },
+    {
+      "path": "images/watches/jaeger-lecoultre-reverso-classic-duetto.jpg",
+      "brand": "Jaeger-LeCoultre",
+      "model": "Reverso Classic Duetto",
+      "source_page": "https://kennedy.com.au/products/reverso-classic-duetto-q2578480",
+      "source_image": "https://kennedy.com.au/cdn/shop/files/Q2578480_fbeb1693-f742-4f0c-badf-81c42969894f.jpg?crop=center&height=1200&v=1747894268&width=1200",
+      "sha256": "9430c9c79dea29fa6c4807556a4df36a3819147b3aa4bbd9aea6ed3baac78c17"
+    },
+    {
+      "path": "images/watches/jaeger-lecoultre-reverso-one-cordonnet.jpg",
+      "brand": "Jaeger-LeCoultre",
+      "model": "Reverso One Cordonnet",
+      "source_page": "https://www.luxuo.com/style/watches/jaeger-lecoultre-reverso-one-turning-heads.html",
+      "source_image": "https://cdn.luxuo.com/2016/12/Reverso-One-Cordonnet-2.jpg",
+      "sha256": "9dd495d7aa4f33a0c8d3f40b9af8df332f64e3be99479b7e2c820903ec84fa01"
+    },
+    {
+      "path": "images/watches/omega-aqua-terra-shades-34mm.jpg",
+      "brand": "Omega",
+      "model": "Aqua Terra Shades 34mm",
+      "source_page": "https://www.lepage.fr/en/16573-omega-seamaster-aqua-terra-150m-ladies-co-axial-master-chronometer-watch-sandstone-dial-steel-bracelet-34-mm-22010342009001.html",
+      "source_image": "https://www.lepage.fr/46316/omega-seamaster-aqua-terra-150m-ladies-co-axial-master-chronometer-watch-sandstone-dial-steel-bracelet-34-mm.jpg",
+      "sha256": "a5c3a22284e4ad947342cc509cb865bf631c193fe9555f66f77143929defc85d"
+    },
+    {
+      "path": "images/watches/omega-de-ville-tresor-36mm.jpg",
+      "brand": "Omega",
+      "model": "De Ville Trésor 36mm",
+      "source_page": "https://www.goldsmiths.co.uk/Omega-De-Ville-Tresor-36mm-Ladies-Watch-O42858366002001/p/17331451",
+      "source_image": "https://content.thewosgroup.com/productimage/17331451/17331451_1.jpg?impolicy=zoom",
+      "sha256": "aa2cc3fa18de4f3264ad7632955083ad8380c3ff6cc75bd14b394c02e3460ef9"
+    },
+    {
+      "path": "images/watches/panerai-luminor-due-luna-38mm.jpg",
+      "brand": "Panerai",
+      "model": "Luminor Due Luna 38mm",
+      "source_page": "https://greenleafcrosby.com/products/panerai-luminor-due-luna-pam01301",
+      "source_image": "https://greenleafcrosby.com/cdn/shop/products/panerai-luminor-due-luna-38mm-pam01301-191370.jpg?v=1701629478",
+      "sha256": "857ff075e62f89ecbeaee7e173a8ef38f4fce30e19930be751e3a6aa3a5c70dd"
+    },
+    {
+      "path": "images/watches/panerai-luminor-due-piccolo-38mm.jpg",
+      "brand": "Panerai",
+      "model": "Luminor Due Piccolo 38mm",
+      "source_page": "https://www.berrysjewellers.co.uk/products/panerai-luminor-piccolo-due-38mm-silver-dial-watch-pam01248",
+      "source_image": "https://www.berrysjewellers.co.uk/cdn/shop/files/panerai-luminor-piccolo-due-38mm-silver-dial-automatic-leather-strap-watch-pam01248-72726996877694.png?v=1737377932&width=2048",
+      "sha256": "b7891927e9c34d3a25cb73e6c398008bb3804ca32a147b02b09ef2df753f4ee0"
+    },
+    {
+      "path": "images/watches/patek-philippe-nautilus-7118-1a-steel.jpg",
+      "brand": "Patek Philippe",
+      "model": "Nautilus 7118/1A Steel",
+      "source_page": "https://wristcheck.com/us/buy/patek-philippe/nautilus-ladies-stainless-steel-white-dial-35mm-7118-1a-010",
+      "source_image": "https://res.cloudinary.com/wc-photo/image/upload/v1722938381/product/3ac12dbd49b6f89dd1cb0945fdf2fb4b/54024eb885928aaa4d64252a0ec03cc1.png",
+      "sha256": "1ba39053d30f96eb9a4abc3be1965cf8476f2cac36b729e73cde5c2316a8a1a1"
+    },
+    {
+      "path": "images/watches/patek-philippe-twenty-4-automatic-36mm.jpg",
+      "brand": "Patek Philippe",
+      "model": "Twenty~4 Automatic 36mm",
+      "source_page": "https://www.hodinkee.com/articles/patek-philippe-twenty-4-automatic-introducing",
+      "source_image": "https://hodinkee-production.s3.amazonaws.com/uploads/images/1539212769029-yhj9e0msfo-48716618bba97d5f3f544d20c5f006c7/Patek_2.jpg",
+      "sha256": "25c9c1ce17af91e396f54113043c492379ef6f3aeef79824155459982edd5841"
+    },
+    {
+      "path": "images/watches/piaget-limelight-gala-32mm.jpg",
+      "brand": "Piaget",
+      "model": "Limelight Gala 32mm",
+      "source_page": "https://luxshopping.vn/dong-ho/piaget-limelight-gala-g0a47161-watch-32mm-92233.aspx",
+      "source_image": "https://cdn.luxshopping.vn/Thumnails/Uploads/News/piaget-limelight-gala-watch-32mm.jpg_980_980.webp",
+      "sha256": "a8541cada058c66a9a2517c482c742a13112c5e350ae29642ccab747a942a9f6"
+    },
+    {
+      "path": "images/watches/piaget-polo-date-36mm.jpg",
+      "brand": "Piaget",
+      "model": "Polo Date 36mm",
+      "source_page": "https://boutique.heathrow.com/en/polo-date-36mm/watches-of-switzerland_17800612.html",
+      "source_image": "https://boutique.heathrow.com/dw/image/v2/BDNX_PRD/on/demandware.static/-/Sites-boutique-master-catalog/default/dwcadf82db/images/hi-res/watches-of-switzerland/17800612detailImage01.jpg",
+      "sha256": "b62f2c8cb9c61f4916a655b65a2acc778b22b7efd0a76b75f81db4d1981972fa"
+    },
+    {
+      "path": "images/watches/piaget-possession-29mm-bezel.jpg",
+      "brand": "Piaget",
+      "model": "Possession 29mm Bezel",
+      "source_page": "https://www.goldsmiths.co.uk/Piaget-Possession-29mm-Ladies-Watch-G0A46062/p/17800599",
+      "source_image": "https://content.thewosgroup.com/productimage/17800599/17800599_2.jpg?impolicy=hero&imwidth=700",
+      "sha256": "275df459d6835135c942120507cd0642517834d826f0a334a7a3eb23b3b1b252"
+    },
+    {
+      "path": "images/watches/richard-mille-rm-037-automatic-gem-set.jpg",
+      "brand": "Richard Mille",
+      "model": "RM 037 Automatic Gem-Set",
+      "source_page": "https://www.bigmoewatches.com/models/rm-037",
+      "source_image": "https://assets-global.website-files.com/64c794410a6c56562470f505/656da7f980360a51c2623505_rm-037-rose-gold-diamond.png",
+      "sha256": "59ecbb9eb7fce005d207481f03afa6b1bf811217bdd894e0e84b0b3d28cba6cf"
+    },
+    {
+      "path": "images/watches/richard-mille-rm-07-04-automatic-sport.jpg",
+      "brand": "Richard Mille",
+      "model": "RM 07-04 Automatic Sport",
+      "source_page": "https://precious.jp/articles/-/39349",
+      "source_image": "https://precious.ismcdn.jp/mwimgs/7/4/1440mw/img_74bef9fbad161d2e23f4672da9875a67278709.jpg",
+      "sha256": "caf6967e4e54edf6aa3511a45745a46206fc647e36859f0adda421ead8048a6c"
+    },
+    {
+      "path": "images/watches/rolex-day-date-36-president.jpg",
+      "brand": "Rolex",
+      "model": "Day-Date 36 President",
+      "source_page": "https://casabanchero.com/rolex/watches/day-date/m128238-0045/",
+      "source_image": "https://casabanchero.com/rolex/img-rolex/watches-models/m128238-0045-gallery1-landscape.webp",
+      "sha256": "d0415a3dd32fe22e30f0a782d4fdd4ed34c0f16be0322fd8881df536defc7617"
+    },
+    {
+      "path": "images/watches/rolex-lady-datejust-28-diamonds.jpg",
+      "brand": "Rolex",
+      "model": "Lady-Datejust 28 Diamonds",
+      "source_page": "https://gothamtradingny.com/products/rolex-lady-datejust-diamond-paved-roman-numeral-dial-diamond-bezel-28mm-279135rbr-1",
+      "source_image": "https://gothamtradingny.com/cdn/shop/files/RolexLady-DatejustDiamond-PavedRomanNumeralDialDiamondBezel28mm279135RBRJubilee.png?v=1723667017&width=900",
+      "sha256": "9296fb2405cf3153268388e225c2417e4410e171bfae242d134df7ffbe1338ac"
+    },
+    {
+      "path": "images/watches/tiffany-co-atlas-2-hand-29mm.jpg",
+      "brand": "Tiffany & Co.",
+      "model": "Atlas 2-Hand 29mm",
+      "source_page": "https://www.fashionphile.com/products/tiffany-stainless-steel-18k-rose-gold-29mm-atlas-2-hand-quartz-watch-1688950",
+      "source_image": "https://www.fashionphile.com/cdn/shop/files/1e7b3c33eabf6dc7bdb0afe0a5ced6b4.jpg?v=1762123282",
+      "sha256": "d2f5e90da4af83a24df8fffb41b02739e4ff29fb8ec6c1a4245dc58cb292720d"
+    },
+    {
+      "path": "images/watches/tiffany-co-tiffany-east-west-mini.jpg",
+      "brand": "Tiffany & Co.",
+      "model": "Tiffany East West Mini",
+      "source_page": "https://www.international.tiffany.com/watches/shop/womens-watches/",
+      "source_image": "https://media.tiffany.com/is/image/Tiffany/EcomBrowseM/-tiffany-east-westmini-2-hand-22-mm-36668687_971254_ED.jpg?defaultImage=NoImageAvailableInternal",
+      "sha256": "da14d889981e7d45dfc2a9ae883511ced92f4850086cb59c12e6aa873ecd6a60"
+    },
+    {
+      "path": "images/watches/tiffany-co-tiffany-eternity-28mm.jpg",
+      "brand": "Tiffany & Co.",
+      "model": "Tiffany Eternity 28mm",
+      "source_page": "https://www.dunesmagazine.com/post/tiffany-co-introduces-new-diamond-watch-tiffany-eternity",
+      "source_image": "https://static.wixstatic.com/media/aa66d9_6a88063f02a5449baefff14bada62c37~mv2.jpg/v1/fill/w_1000%2Ch_784%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/aa66d9_6a88063f02a5449baefff14bada62c37~mv2.jpg",
+      "sha256": "33b3ebb3eaa514ab63c41c30eb05cacc8c6f396cfe27f0ebd29068b8c0eb05ce"
+    },
+    {
+      "path": "images/watches/vacheron-constantin-egerie-moon-phase-37mm.jpg",
+      "brand": "Vacheron Constantin",
+      "model": "Égérie Moon Phase 37mm",
+      "source_page": "https://burdeens.com/products/vacheron-constantin-egerie-moon-phase-watch-37mm-white-dial-8005f-120r-h002",
+      "source_image": "https://burdeens.com/cdn/shop/files/C00141560_19161419.jpg?crop=center&height=1200&v=1718050957&width=1200",
+      "sha256": "0a66059d9da6595afae7b1f718d73a63549596393ee921392d3b8bdfe3315914"
+    },
+    {
+      "path": "images/watches/vacheron-constantin-overseas-self-winding-34-5.jpg",
+      "brand": "Vacheron Constantin",
+      "model": "Overseas Self-Winding 34.5",
+      "source_page": "https://www.watchprosite.com/digest/vacheron-constantin-overseas-34-5mm-new-release-2/",
+      "source_image": "https://storage.googleapis.com/pubzapuscentral/watchprosite/vacheron/482/scaled/vacheron_8828836.jpg",
+      "sha256": "ad7e148449adcf51e8edb1faf3a118df4835ae91e635ecf79e0aa7465d39fee5"
+    },
+    {
+      "path": "images/watches/vacheron-constantin-patrimony-36mm-gold.jpg",
+      "brand": "Vacheron Constantin",
+      "model": "Patrimony 36mm Gold",
+      "source_page": "https://www.timeandwatches.com/2017/06/vacheron-constantin-patrimony-small.html",
+      "source_image": "https://1.bp.blogspot.com/-Z67Bb5RI-5c/WUBN6SCztMI/AAAAAAAAY4M/iJFbDAsp_ag2lPdKQ0NJX9Bx4I7G55kCgCLcB/s1600/Vacheron-Constantin-Patrimony-36mm-002.jpg",
+      "sha256": "a8d05dbe4c5aa165d0cce22fecb37d3625a1ea8125fbf5fb52318b6485979824"
+    }
+  ]
+}
