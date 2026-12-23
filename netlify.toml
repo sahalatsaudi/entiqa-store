@@ -1,0 +1,35 @@
+[build]
+  publish = "."
+
+# التخزين المؤقت طويل الأمد للصور لتحميل فائق السرعة على الجوال
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    X-Content-Type-Options = "nosniff"
+
+# تحديث فوري للصفحة الرئيسية مع أمان عالٍ
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# الصور الموجودة تُخدم مباشرة بـ 200 OK مع Caching؛ وأي صورة غير موجودة تعيد 404 فوري لتفعيل حماية onerror بدون تحميل index.html
+[[redirects]]
+  from = "/images/*"
+  to = "/images/:splat"
+  status = 404
+  force = false
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = false

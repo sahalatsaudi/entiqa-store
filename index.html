@@ -1,0 +1,2042 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>انتقاء | ENTIQA — تسوق شخصي فاخر 2026</title>
+    <meta name="description" content="انتقاء | ENTIQA — خدمة التسوق الشخصي الفاخر من أشهر البوتيكات العالمية في أوروبا. 80 براند عالمي عبر الحقائب، الميك أب، الشوزات، الساعات، والعطور بأصالة مضمونة 100%.">
+    <meta name="theme-color" content="#0B0B0B">
+
+    <!-- أيقونة المتجر SVG -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230B0B0B'/%3E%3Crect x='4' y='4' width='56' height='56' rx='6' fill='none' stroke='%23C5A059' stroke-width='2'/%3E%3Ctext x='32' y='42' text-anchor='middle' fill='%23DEC284' font-family='Georgia,serif' font-size='30'%3EE%3C/text%3E%3C/svg%3E">
+
+    <!-- خطوط عربية وإنجليزية فاخرة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Noto+Serif+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        matteBlack: '#0B0B0B',
+                        charcoal: '#141414',
+                        ivory: '#F7F5F0',
+                        pureWhite: '#FFFFFF',
+                        champagne: '#C5A059',
+                        champagneLight: '#DEC284',
+                    },
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                        editorial: ['"Noto Serif Display"', 'Georgia', 'serif'],
+                        modern: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #0B0B0B;
+            color: #F7F5F0;
+            font-family: 'Cairo', sans-serif;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        /* ملمس فخم ناعم لسطح الصفحة */
+        .editorial-surface {
+            background-image:
+                radial-gradient(circle at 50% 0%, rgba(197, 160, 89, 0.08) 0%, rgba(11, 11, 11, 0) 52%),
+                radial-gradient(circle at 100% 35%, rgba(222, 194, 132, 0.04) 0%, rgba(11, 11, 11, 0) 40%);
+        }
+        /* تأثير الانتقال الناعم لبطاقات الأقسام والمنتجات */
+        .dept-card, .model-card, .brand-card {
+            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.4s ease, background-color 0.35s ease;
+        }
+        .dept-card:hover {
+            transform: translateY(-7px);
+            border-color: rgba(197, 160, 89, 0.72);
+            box-shadow: 0 24px 50px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(197, 160, 89, 0.16);
+        }
+        .dept-card .dept-svg-wrap {
+            transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .dept-card:hover .dept-svg-wrap {
+            transform: scale(1.045) translateY(-3px);
+        }
+        .model-card:hover, .brand-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(197, 160, 89, 0.6);
+            box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6);
+        }
+        /* انتقال ظهور الصفحات */
+        @keyframes viewFadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .view-animate {
+            animation: viewFadeIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        /* درج سلة انتقاء */
+        #cartDrawer {
+            transform: translateX(-100%);
+            transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        #cartDrawer.drawer-open {
+            transform: translateX(0);
+        }
+        /* إشعار فاخر عائم */
+        #toastBanner {
+            transform: translate(-50%, 16px);
+            opacity: 0;
+            pointer-events: none;
+            transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.32s ease;
+        }
+        #toastBanner.toast-visible {
+            transform: translate(-50%, 0);
+            opacity: 1;
+        }
+        /* شريط تمرير أنيق */
+        ::-webkit-scrollbar { width: 7px; height: 7px; }
+        ::-webkit-scrollbar-track { background: #0B0B0B; }
+        ::-webkit-scrollbar-thumb { background: #2D2A24; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #C5A059; }
+    </style>
+</head>
+<body class="bg-matteBlack editorial-surface text-ivory min-h-screen flex flex-col selection:bg-champagne selection:text-matteBlack">
+
+    <!-- ======================= 1. الشريط العلوي (Header) ======================= -->
+    <header class="sticky top-0 z-40 bg-matteBlack/90 backdrop-blur-md border-b border-ivory/10">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-2 sm:gap-4">
+            <!-- يمين الشريط (بداية RTL): محول العملة -->
+            <div class="flex items-center gap-1.5 border border-ivory/15 rounded-sm p-1 bg-charcoal/90 shrink-0" role="group" aria-label="اختيار العملة">
+                <span class="hidden lg:inline text-[11px] text-ivory/50 px-2">العملة:</span>
+                <button type="button" id="btnSAR" onclick="setGlobalCurrency('SAR')"
+                        class="px-2.5 sm:px-3 py-1.5 text-[11px] font-medium rounded-sm bg-champagne text-matteBlack transition-all">
+                    ر.س SAR
+                </button>
+                <button type="button" id="btnUSD" onclick="setGlobalCurrency('USD')"
+                        class="px-2.5 sm:px-3 py-1.5 text-[11px] font-light rounded-sm text-ivory/75 hover:text-ivory transition-all">
+                    $ USD
+                </button>
+            </div>
+
+            <!-- المنتصف: الشعار -->
+            <button type="button" id="headerBrandLogo" onclick="showView('home')" class="text-center group focus:outline-none">
+                <div class="flex items-center justify-center gap-1.5 sm:gap-3">
+                    <span class="font-editorial text-lg sm:text-2xl tracking-[0.22em] text-champagneLight group-hover:text-pureWhite transition-colors">ENTIQA</span>
+                    <span class="text-champagne/50 font-light">|</span>
+                    <span class="text-lg sm:text-2xl font-semibold text-pureWhite group-hover:text-champagneLight transition-colors">انتقاء</span>
+                </div>
+                <span class="block font-modern text-[8px] sm:text-[10px] tracking-[0.22em] text-ivory/55 mt-0.5 uppercase">
+                    PERSONAL SHOPPER 2026 &nbsp;|&nbsp; تسوق شخصي فاخر
+                </span>
+            </button>
+
+            <!-- يسار الشريط (نهاية RTL): طلب خاص + قائمة انتقاء -->
+            <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                <button type="button" id="headerCustomBtn" onclick="openCustomUploadModal()" aria-label="طلب بصورة خاصة"
+                        class="inline-flex items-center gap-2 px-2.5 sm:px-3.5 py-2 rounded-sm border border-champagne/40 hover:border-champagne bg-charcoal/50 hover:bg-charcoal text-champagneLight text-xs font-light transition-all">
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5"></path>
+                    </svg>
+                    <span class="hidden md:inline">طلب بصورة خاصة</span>
+                </button>
+
+                <button type="button" id="headerCartBtn" onclick="openCartDrawer()" aria-label="فتح قائمة انتقاء"
+                        class="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-sm border border-champagne/55 bg-charcoal hover:border-champagneLight text-pureWhite text-xs font-medium transition-all">
+                    <svg class="w-4 h-4 text-champagneLight shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z"></path>
+                    </svg>
+                    <span class="hidden sm:inline">قائمة انتقاء</span>
+                    <span id="cartCountBadge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-champagne text-matteBlack font-modern text-[11px] font-semibold">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======================= 2. المحتوى الرئيسي ======================= -->
+    <main class="flex-1">
+
+        <!-- (أ) الصفحة الرئيسية (Home View) -->
+        <section id="viewHome" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 view-animate">
+
+            <!-- العنوان التحريري الرئيسي -->
+            <div class="text-center mb-10 sm:mb-12">
+                <span class="font-modern text-[10px] sm:text-[11px] tracking-[0.3em] text-champagneLight uppercase">CURATED DEPARTMENTS • 2026</span>
+                <h1 class="text-2xl sm:text-4xl font-light text-pureWhite mt-2.5 tracking-wide">اختاري القسم العالمي المفضل</h1>
+                <p class="text-xs sm:text-sm text-ivory/60 font-light mt-2 max-w-xl mx-auto leading-relaxed">
+                    ثمانون دار أزياء ومجوهرات وعطور عالمية منتقاة مباشرة من بوتيكات باريس وميلانو وجنيف
+                </p>
+                <div class="flex items-center justify-center gap-3 mt-5">
+                    <span class="w-10 h-px bg-champagne/40"></span>
+                    <span class="w-1.5 h-1.5 rotate-45 bg-champagne"></span>
+                    <span class="w-10 h-px bg-champagne/40"></span>
+                </div>
+            </div>
+
+            <!-- الأقسام الخمسة العمودية الفاخرة (توزيع متوازن ومتمركز في كل الشاشات) -->
+            <div id="departmentsGrid" class="flex flex-wrap justify-center gap-5 sm:gap-6 mb-16 sm:mb-20">
+                <!-- تُبنى تلقائياً عبر JavaScript -->
+            </div>
+
+            <!-- قسم اختيارات نوف الأكثر طلباً 2026 -->
+            <div class="border-t border-ivory/10 pt-14 mb-16 sm:mb-20">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                    <div>
+                        <span class="font-modern text-[10px] tracking-[0.26em] text-champagneLight uppercase">NOUF'S EDIT • 2026</span>
+                        <h2 class="text-2xl sm:text-3xl font-light text-pureWhite mt-1">اختيارات نوف الأكثر طلباً 2026</h2>
+                        <p class="text-xs sm:text-sm text-ivory/60 font-light mt-1">قطع أيقونية منتقاة بعناية من أشهر البوتيكات العالمية مع إمكانية العرض السريع والتخصيص</p>
+                    </div>
+                    <button type="button" onclick="openNoufModal()" class="self-start sm:self-auto px-4 py-2.5 rounded-sm border border-champagne/45 hover:border-champagne bg-charcoal/60 text-champagneLight text-xs font-light transition-all">
+                        استشارة سريعة مع نوف
+                    </button>
+                </div>
+
+                <div id="noufPicksGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <!-- تُبنى تلقائياً عبر JavaScript -->
+                </div>
+            </div>
+
+            <!-- بطاقة المساعدة الشخصية "نوف" (Personal Concierge) -->
+            <div class="mb-16 sm:mb-20 rounded-sm border border-champagne/35 bg-gradient-to-l from-charcoal via-[#191510] to-charcoal p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
+                <div class="pointer-events-none absolute -top-16 -left-16 w-48 h-48 rounded-full bg-champagne/5 blur-2xl"></div>
+                <div class="flex flex-col sm:flex-row items-center gap-5 text-center sm:text-right relative z-10">
+                    <div class="w-16 h-16 rounded-full border border-champagne/65 bg-matteBlack flex items-center justify-center shrink-0 shadow-lg shadow-black/50">
+                        <span class="font-editorial text-2xl text-champagneLight">ن</span>
+                    </div>
+                    <div>
+                        <span class="font-modern text-[10px] tracking-[0.25em] text-champagneLight uppercase">PERSONAL CONCIERGE</span>
+                        <h2 class="text-xl sm:text-2xl font-light text-pureWhite mt-1">أهلاً بك، أنا نوف — مساعدتك الشخصية في انتقاء</h2>
+                        <p class="text-xs sm:text-sm text-ivory/70 font-light mt-1.5 max-w-xl leading-relaxed">
+                            أساعدك في اختيار الهدية المثالية، التحقق من توفر أندر موديلات 2026 في أوروبا، أو استقبال صور طلباتك الخاصة وتنسيقها لك خطوة بخطوة حتى تصلك لباب بيتك.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex flex-wrap justify-center gap-3 shrink-0 relative z-10">
+                    <button type="button" onclick="openNoufModal()" class="px-5 py-3 rounded-sm bg-champagne hover:bg-champagneLight text-matteBlack text-xs sm:text-sm font-semibold transition-all">
+                        تحدثي مع نوف الآن
+                    </button>
+                    <button type="button" onclick="openCustomUploadModal()" class="px-5 py-3 rounded-sm border border-ivory/20 hover:border-champagne/65 bg-matteBlack/50 text-ivory text-xs sm:text-sm font-light transition-all">
+                        ارفعي صورة طلب خاص
+                    </button>
+                </div>
+            </div>
+
+            <!-- قسم ضمان الأصالة (لماذا انتقاء؟) -->
+            <div class="border-t border-ivory/10 pt-14">
+                <div class="text-center mb-10">
+                    <span class="font-modern text-[10px] tracking-[0.28em] text-champagneLight uppercase">THE ENTIQA PROMISE</span>
+                    <h2 class="text-2xl sm:text-3xl font-light text-pureWhite mt-2">ضمان الأصالة — لماذا انتقاء؟</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="p-7 rounded-sm border border-ivory/10 bg-charcoal/80 hover:border-champagne/40 transition-colors text-center">
+                        <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-champagne/45 bg-matteBlack flex items-center justify-center text-champagneLight">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-medium text-pureWhite mb-2">أصالة مضمونة 100%</h3>
+                        <p class="text-xs text-ivory/65 font-light leading-relaxed">جميع القطع تُقتنى مباشرة من البوتيكات الرسمية المعتمدة وتصلك بكامل ملحقاتها وفاتورتها الأصلية.</p>
+                    </div>
+                    <div class="p-7 rounded-sm border border-ivory/10 bg-charcoal/80 hover:border-champagne/40 transition-colors text-center">
+                        <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-champagne/45 bg-matteBlack flex items-center justify-center text-champagneLight">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-medium text-pureWhite mb-2">شحن دولي مؤمّن لباب المنزل</h3>
+                        <p class="text-xs text-ivory/65 font-light leading-relaxed">شحن سريع ومؤمّن بالكامل من عواصم الموضة الأوروبية مباشرة إلى عنوانك داخل المملكة والخليج.</p>
+                    </div>
+                    <div class="p-7 rounded-sm border border-ivory/10 bg-charcoal/80 hover:border-champagne/40 transition-colors text-center">
+                        <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-champagne/45 bg-matteBlack flex items-center justify-center text-champagneLight">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-medium text-pureWhite mb-2">تغليف هدايا فاخر</h3>
+                        <p class="text-xs text-ivory/65 font-light leading-relaxed">تجهيز الهدايا بتنسيق راقٍ من البوتيك مع بطاقة إهداء خاصة باسمك أو اسم من تحبين عند الطلب.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- (ب) صفحة براندات القسم (16 براند لكل قسم) -->
+        <section id="viewBrands" class="hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 view-animate">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 mb-8 border-b border-ivory/10">
+                <div>
+                    <button type="button" onclick="showView('home')" class="inline-flex items-center gap-2 text-xs text-champagneLight hover:text-pureWhite transition-colors mb-3">
+                        <span>→ العودة إلى الأقسام الرئيسية</span>
+                    </button>
+                    <div class="flex items-center gap-3 flex-wrap">
+                        <h2 id="brandsViewTitle" class="text-2xl sm:text-3xl font-light text-pureWhite">براندات القسم</h2>
+                        <span id="brandsCountPill" class="font-modern text-[10px] tracking-[0.2em] text-champagneLight border border-champagne/35 bg-charcoal px-2.5 py-1 rounded-sm uppercase">16 MAISON</span>
+                    </div>
+                    <p id="brandsViewSubtitle" class="text-xs text-ivory/55 mt-1">اختاري الدار العالمية لاستعراض أحدث موديلات 2026</p>
+                </div>
+                <div class="w-full md:w-80 relative">
+                    <svg class="w-4 h-4 text-ivory/40 absolute top-1/2 -translate-y-1/2 right-3.5 pointer-events-none" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"></path>
+                    </svg>
+                    <input type="text" id="brandSearchInput" oninput="renderBrandsGrid()" placeholder="ابحثي بالاسم بالإنجليزية أو العربية (مثل: Hermès أو هيرمز)..."
+                           class="w-full pr-10 pl-4 py-2.5 rounded-sm bg-charcoal border border-ivory/15 focus:border-champagne outline-none text-xs text-pureWhite placeholder:text-ivory/40 transition-colors">
+                </div>
+            </div>
+
+            <!-- شريط تنقل سريع بين الأقسام الخمسة -->
+            <div id="deptQuickTabs" class="flex items-center gap-2 overflow-x-auto pb-3 mb-6">
+                <!-- تُبنى تلقائياً عبر JavaScript -->
+            </div>
+
+            <div id="brandsGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
+                <!-- تُبنى تلقائياً عبر JavaScript -->
+            </div>
+        </section>
+
+        <!-- (ج) صفحة كتالوج موديلات البراند 2026 -->
+        <section id="viewModels" class="hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 view-animate">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 mb-8 border-b border-ivory/10">
+                <div>
+                    <div class="flex items-center gap-3 text-xs mb-3 flex-wrap">
+                        <button type="button" onclick="showView('home')" class="text-ivory/50 hover:text-champagneLight transition-colors">الأقسام</button>
+                        <span class="text-ivory/25">/</span>
+                        <button type="button" onclick="openDepartment(activeDeptKey)" class="text-champagneLight hover:text-pureWhite transition-colors">
+                            → العودة إلى براندات القسم
+                        </button>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div id="activeBrandLogoHeader" class="hidden w-16 h-14 rounded-sm border border-champagne/35 bg-matteBlack flex items-center justify-center p-2 shrink-0"></div>
+                        <div>
+                            <h2 id="modelsViewTitle" class="font-editorial text-2xl sm:text-3xl text-pureWhite tracking-wide">Brand</h2>
+                            <p id="modelsViewSubtitle" class="text-xs text-ivory/60 mt-0.5">مجموعة موديلات 2026 المنتقاة</p>
+                        </div>
+                    </div>
+                </div>
+                <button type="button" onclick="openCustomUploadModal(activeBrandName)"
+                        class="self-start md:self-auto px-5 py-2.5 rounded-sm border border-champagne/50 hover:border-champagne bg-charcoal text-champagneLight text-xs font-medium transition-all">
+                    اطلبي موديلاً آخر من هذه الدار — أرفقي صورة
+                </button>
+            </div>
+
+            <div id="modelsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- تُبنى تلقائياً عبر JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================= 3. التذييل (Footer) ======================= -->
+    <footer class="border-t border-ivory/10 bg-[#080808] py-10 mt-14">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="font-editorial tracking-[0.24em] text-champagneLight text-base">ENTIQA | انتقاء</p>
+            <p class="font-modern text-[10px] tracking-[0.22em] text-ivory/40 uppercase mt-1">LUXURY PERSONAL SHOPPING CONCIERGE • 2026</p>
+            <div class="flex items-center justify-center gap-4 mt-4 text-xs text-ivory/55">
+                <a href="https://wa.me/966559107494" target="_blank" rel="noopener noreferrer" class="hover:text-champagneLight transition-colors">
+                    واتساب البوتيك: <span class="font-modern" dir="ltr">0559107494</span>
+                </a>
+                <span class="text-ivory/20">•</span>
+                <button type="button" onclick="openCustomUploadModal()" class="hover:text-champagneLight transition-colors">طلب خاص بصورة</button>
+                <span class="text-ivory/20">•</span>
+                <button type="button" onclick="openNoufModal()" class="hover:text-champagneLight transition-colors">تواصلي مع نوف</button>
+            </div>
+            <p class="text-[11px] text-ivory/40 mt-4">جميع حقوق التصميم محفوظة © 2026 انتقاء | ENTIQA</p>
+        </div>
+    </footer>
+
+    <!-- إشعار فاخر عائم -->
+    <div id="toastBanner" role="status" aria-live="polite"
+         class="fixed bottom-20 left-1/2 z-[60] px-5 py-2.5 rounded-sm border border-champagne/60 bg-charcoal/95 text-champagneLight text-xs shadow-2xl shadow-black/80 whitespace-nowrap">
+    </div>
+
+    <!-- زر نوف العائم -->
+    <button type="button" id="floatingNoufBtn" onclick="openNoufModal()" aria-label="تحدثي مع نوف"
+            class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-champagne hover:bg-champagneLight text-matteBlack shadow-2xl shadow-black/80 border border-champagneLight/40 transition-all hover:scale-[1.03]">
+        <span class="w-7 h-7 rounded-full bg-matteBlack text-champagneLight flex items-center justify-center font-editorial text-sm">ن</span>
+        <span class="text-xs font-semibold">مساعدة نوف</span>
+    </button>
+
+    <!-- ======================= 4. درج سلة/قائمة انتقاء الخاصة ======================= -->
+    <div id="cartOverlay" class="fixed inset-0 z-50 hidden bg-matteBlack/80 backdrop-blur-sm" onclick="closeCartDrawer()"></div>
+    <aside id="cartDrawer" aria-label="قائمة انتقاء الخاصة" class="fixed top-0 left-0 z-50 h-full w-full max-w-md bg-charcoal border-r border-champagne/30 flex flex-col shadow-2xl">
+        <div class="p-5 border-b border-ivory/10 flex items-center justify-between">
+            <div>
+                <h3 class="text-base font-medium text-pureWhite">قائمة انتقاء الخاصة</h3>
+                <p class="text-[11px] text-ivory/50">تُحفظ اختياراتك تلقائياً في متصفحك</p>
+            </div>
+            <div class="flex items-center gap-2">
+                <button type="button" id="clearCartBtn" onclick="clearCart()" class="hidden text-[11px] text-ivory/45 hover:text-red-400 px-2 py-1 transition-colors">مسح الكل</button>
+                <button type="button" onclick="closeCartDrawer()" aria-label="إغلاق القائمة" class="w-8 h-8 rounded-full border border-ivory/15 text-ivory/70 hover:text-champagneLight hover:border-champagne/50 flex items-center justify-center transition-colors">✕</button>
+            </div>
+        </div>
+
+        <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+
+        <div class="p-5 border-t border-ivory/10 bg-matteBlack/80">
+            <div class="flex items-center justify-between mb-1">
+                <span class="text-xs text-ivory/70">الإجمالي التقديري:</span>
+                <span id="cartTotalDisplay" class="font-modern text-lg font-medium text-champagneLight">0 ر.س</span>
+            </div>
+            <p id="cartSecondaryNote" class="text-[11px] text-ivory/45 mb-4 text-left"></p>
+            <button type="button" id="submitCartBtn" onclick="submitCartOrder()" class="w-full py-3 rounded-sm bg-champagne hover:bg-champagneLight disabled:opacity-40 disabled:cursor-not-allowed text-matteBlack text-xs sm:text-sm font-semibold transition-all">
+                إرسال القائمة كاملة عبر الواتساب (0559107494)
+            </button>
+        </div>
+    </aside>
+
+    <!-- ======================= 5. نافذة طلب خاص بصورة ======================= -->
+    <div id="customUploadModal" onclick="if(event.target===this) closeCustomUploadModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-matteBlack/85 backdrop-blur-sm overflow-y-auto">
+        <div class="relative w-full max-w-lg bg-charcoal border border-champagne/40 rounded-sm p-6 shadow-2xl my-8">
+            <button type="button" onclick="closeCustomUploadModal()" aria-label="إغلاق" class="absolute top-4 left-4 w-8 h-8 rounded-full border border-ivory/15 text-ivory/60 hover:text-champagneLight flex items-center justify-center transition-colors">✕</button>
+            <span class="font-modern text-[10px] tracking-[0.2em] text-champagneLight uppercase">CUSTOM SOURCING</span>
+            <h3 class="text-xl text-pureWhite font-light mt-1 mb-4">اطلبي موديلاً آخر بصورة من جهازك</h3>
+
+            <label class="block border border-dashed border-champagne/45 hover:border-champagne rounded-sm p-6 text-center cursor-pointer bg-matteBlack/60 mb-4 transition-colors">
+                <input type="file" id="customImageInput" accept="image/*" onchange="handleCustomImageUpload(event)" class="hidden">
+                <svg id="customUploadIcon" class="w-7 h-7 mx-auto mb-2 text-champagneLight/80" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909M3.75 21h16.5A2.25 2.25 0 0022.5 18.75V5.25A2.25 2.25 0 0020.25 3H3.75A2.25 2.25 0 001.5 5.25v13.5A2.25 2.25 0 003.75 21z"></path>
+                </svg>
+                <span id="customUploadLabel" class="block text-xs text-champagneLight">اضغطي هنا لاختيار صورة المنتج</span>
+                <span class="block text-[10px] text-ivory/45 mt-1">JPG, PNG, WEBP — معاينة فورية آمنة على جهازك</span>
+                <img id="customImagePreview" alt="معاينة الصورة" class="hidden mx-auto mt-3 max-h-44 rounded-sm border border-champagne/30 object-contain">
+            </label>
+
+            <div class="space-y-3 mb-4">
+                <input type="text" id="customBrandInput" placeholder="اسم البراند والموديل (مثال: Hermès Kelly 25)" class="w-full px-3.5 py-2.5 rounded-sm bg-matteBlack border border-ivory/15 focus:border-champagne outline-none text-xs text-pureWhite placeholder:text-ivory/40">
+                <input type="text" id="customDetailsInput" placeholder="اللون / المقاس / ملاحظات إضافية" class="w-full px-3.5 py-2.5 rounded-sm bg-matteBlack border border-ivory/15 focus:border-champagne outline-none text-xs text-pureWhite placeholder:text-ivory/40">
+            </div>
+
+            <p id="customFormError" class="hidden text-[11px] text-red-400 mb-3"></p>
+
+            <button type="button" onclick="addCustomRequestToCart()" class="w-full py-3 rounded-sm bg-champagne hover:bg-champagneLight text-matteBlack text-xs sm:text-sm font-semibold transition-all">
+                إضافة الطلب الخاص لقائمة انتقاء
+            </button>
+        </div>
+    </div>
+
+    <!-- ======================= 6. نافذة مساعدة نوف ======================= -->
+    <div id="noufModal" onclick="if(event.target===this) closeNoufModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-matteBlack/85 backdrop-blur-sm">
+        <div class="relative w-full max-w-md bg-charcoal border border-champagne/45 rounded-sm p-6 shadow-2xl text-right">
+            <button type="button" onclick="closeNoufModal()" aria-label="إغلاق" class="absolute top-4 left-4 w-8 h-8 rounded-full border border-ivory/15 text-ivory/60 hover:text-champagneLight flex items-center justify-center transition-colors">✕</button>
+            <div class="flex items-center gap-3 mb-4">
+                <div class="w-11 h-11 rounded-full border border-champagne/60 bg-matteBlack flex items-center justify-center font-editorial text-lg text-champagneLight">ن</div>
+                <div>
+                    <h3 class="text-base font-medium text-pureWhite">نوف — مساعدتك الشخصية</h3>
+                    <p class="text-[11px] text-champagneLight">متواجدة الآن لخدمتك عبر الواتساب</p>
+                </div>
+            </div>
+            <p class="text-xs text-ivory/75 leading-relaxed mb-5">أهلاً بك في انتقاء! كيف أقدر أساعدك اليوم؟</p>
+            <div class="space-y-2.5">
+                <button type="button" onclick="sendNoufQuickMessage('أحتاج مساعدة في اختيار هدية فاخرة')" class="w-full text-right px-4 py-3 rounded-sm border border-ivory/15 hover:border-champagne bg-matteBlack text-xs text-ivory transition-all flex items-center justify-between">
+                    <span>مساعدة في اختيار هدية فاخرة</span>
+                    <span class="text-champagneLight">←</span>
+                </button>
+                <button type="button" onclick="sendNoufQuickMessage('أرغب بالاستفسار عن توفر موديل من مجموعة 2026')" class="w-full text-right px-4 py-3 rounded-sm border border-ivory/15 hover:border-champagne bg-matteBlack text-xs text-ivory transition-all flex items-center justify-between">
+                    <span>الاستفسار عن توفر موديل 2026</span>
+                    <span class="text-champagneLight">←</span>
+                </button>
+                <button type="button" onclick="closeNoufModal(); openCustomUploadModal();" class="w-full text-right px-4 py-3 rounded-sm border border-ivory/15 hover:border-champagne bg-matteBlack text-xs text-ivory transition-all flex items-center justify-between">
+                    <span>رفع صورة طلب خاص</span>
+                    <span class="text-champagneLight">←</span>
+                </button>
+                <a href="https://wa.me/966559107494?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%86%D9%88%D9%81%D8%8C%20%D8%A3%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%20%D9%85%D9%86%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%A1%20ENTIQA" target="_blank" rel="noopener noreferrer" class="block text-center w-full py-3 rounded-sm bg-champagne hover:bg-champagneLight text-matteBlack text-xs font-semibold transition-all mt-3">
+                    محادثة مباشرة عبر الواتساب (0559107494)
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================= 7. نافذة العرض السريع وتفاصيل القطعة (Quick View) ======================= -->
+    <div id="quickViewModal" onclick="if(event.target===this) closeQuickViewModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-matteBlack/85 backdrop-blur-sm overflow-y-auto">
+        <div class="relative w-full max-w-3xl bg-charcoal border border-champagne/45 rounded-sm overflow-hidden shadow-2xl my-8">
+            <button type="button" onclick="closeQuickViewModal()" aria-label="إغلاق" class="absolute top-4 left-4 z-10 w-8 h-8 rounded-full bg-matteBlack/85 border border-ivory/15 text-ivory/75 hover:text-champagneLight flex items-center justify-center transition-colors">✕</button>
+            <div class="grid grid-cols-1 md:grid-cols-2">
+                <div class="bg-matteBlack p-6 flex flex-col items-center justify-center border-b md:border-b-0 md:border-l border-ivory/10">
+                    <div id="qvArtworkContainer" class="w-full max-w-[280px] aspect-[4/3.4] rounded-sm overflow-hidden border border-champagne/30 relative"></div>
+                    <p id="qvDeliveryTime" class="mt-4 text-[11px] text-champagneLight border border-champagne/30 bg-charcoal px-3.5 py-1.5 rounded-sm text-center"></p>
+                </div>
+                <div class="p-6 flex flex-col justify-between text-right">
+                    <div>
+                        <span id="qvBrandDeptBadge" class="block font-modern text-[10px] tracking-widest text-champagneLight uppercase mb-1"></span>
+                        <h3 id="qvTitle" class="font-editorial text-2xl text-pureWhite mb-1 leading-snug"></h3>
+                        <p id="qvArabicName" class="text-xs text-ivory/70 mb-3"></p>
+                        <div class="flex items-baseline justify-between pb-3 mb-3 border-b border-ivory/10">
+                            <span id="qvPrimaryPrice" class="font-modern text-xl font-medium text-champagneLight"></span>
+                            <span id="qvSecondaryPrice" class="font-modern text-xs text-ivory/45"></span>
+                        </div>
+                        <p id="qvSpecsText" class="text-xs text-ivory/65 mb-4 leading-relaxed"></p>
+                        <div class="mb-3.5">
+                            <span class="block text-xs text-ivory/80 mb-1.5">المقاس / الإصدار:</span>
+                            <div id="qvSizesContainer" class="flex flex-wrap gap-2"></div>
+                        </div>
+                        <div class="mb-5">
+                            <span class="block text-xs text-ivory/80 mb-1.5">اللون / التنسيق المفضل:</span>
+                            <div id="qvColorsContainer" class="flex flex-wrap gap-2"></div>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <button type="button" onclick="addQuickViewItemToCart()" class="w-full py-3 rounded-sm bg-champagne hover:bg-champagneLight text-matteBlack text-xs sm:text-sm font-semibold transition-all">إضافة لقائمة انتقاء الخاصة</button>
+                        <button type="button" onclick="orderQuickViewItemNow()" class="w-full py-2.5 rounded-sm border border-champagne/50 hover:border-champagne text-champagneLight text-xs transition-all">طلب فوري عبر الواتساب (0559107494)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================= 8. نافذة تأكيد الطلب والواتساب ======================= -->
+    <div id="orderModal" onclick="if(event.target===this) closeOrderModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-matteBlack/85 backdrop-blur-sm overflow-y-auto">
+        <div class="relative w-full max-w-lg bg-charcoal border border-champagne/45 rounded-sm p-6 shadow-2xl my-8">
+            <button type="button" onclick="closeOrderModal()" aria-label="إغلاق" class="absolute top-4 left-4 w-8 h-8 rounded-full border border-ivory/15 text-ivory/60 hover:text-champagneLight flex items-center justify-center transition-colors">✕</button>
+            <span id="modalDeptBrandBadge" class="block font-modern text-[10px] tracking-widest text-champagneLight uppercase mb-1"></span>
+            <h3 id="modalOrderTitle" class="font-editorial text-xl text-pureWhite mb-3">تأكيد الطلب</h3>
+            <p class="text-[11px] text-ivory/55 mb-2">معاينة رسالة الطلب الجاهزة للإرسال عبر واتساب البوتيك (0559107494):</p>
+            <pre id="modalMessagePreview" class="bg-matteBlack border border-ivory/10 p-4 rounded-sm text-xs text-ivory/90 whitespace-pre-wrap font-sans leading-relaxed mb-4 max-h-64 overflow-y-auto"></pre>
+            <div class="flex flex-col sm:flex-row gap-2.5">
+                <a id="modalWhatsappLink" href="https://wa.me/966559107494" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-3 rounded-sm bg-champagne hover:bg-champagneLight text-matteBlack text-xs font-semibold transition-all">
+                    إرسال عبر الواتساب الآن
+                </a>
+                <button type="button" onclick="copyOrderText()" id="copyOrderBtnText" class="px-4 py-3 rounded-sm border border-ivory/20 hover:border-champagne text-xs text-ivory transition-all">
+                    نسخ نص الطلب
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================= 9. كود JavaScript المتكامل ======================= -->
+    <script>
+        const WHATSAPP_NUMBER = '966559107494';
+        const WHATSAPP_LOCAL = '0559107494';
+        const CART_STORAGE_KEY = 'entiqa_cart_items_2026';
+        const CURRENCY_STORAGE_KEY = 'entiqa_currency_2026';
+
+        /*
+         * نظام الصور المحلية المنظم داخل مجلد images/ (مسارات نسبية جاهزة للنشر على Netlify و Vercel)
+         * images/bags/ | images/makeup/ | images/shoes/ | images/watches/ | images/perfumes/
+         * أي صورة تُضاف لاحقاً بالاسم المطابق للبراند والموديل ستظهر تلقائياً بدون تعديل الكود،
+         * مع حماية تلقائية (onerror fallback) لإظهار بطاقة Editorial Vector الفاخرة عند عدم توفر الصورة.
+         */
+        function slugifyImagePart(text) {
+            return String(text || '')
+                .normalize('NFD')
+                .replace(/[\u0300-\u036f]/g, '')
+                .toLowerCase()
+                .replace(/&/g, ' ')
+                .replace(/[^a-z0-9]+/g, '-')
+                .replace(/^-+|-+$/g, '');
+        }
+
+        function getProductImagePath(deptKey, brandName, modelName) {
+            const safeDept = DEPARTMENTS_DATA[deptKey] ? deptKey : 'bags';
+            return `images/${safeDept}/${slugifyImagePart(brandName)}-${slugifyImagePart(modelName)}.jpg`;
+        }
+
+        let globalCurrency = 'SAR';
+        let activeDeptKey = 'bags';
+        let activeBrandName = 'Hermès';
+        let cartItems = [];
+        let uploadedImageDataUrl = null;
+        let currentOrderMessage = '';
+        let activeQuickViewItem = null;
+        let qvSelectedSize = '';
+        let qvSelectedColor = '';
+        let toastTimer = null;
+
+        /* 1. بيانات الأقسام الخمسة و 80 براند عالمي (16 براند لكل قسم) */
+        const DEPARTMENTS_DATA = {
+            bags: {
+                key: 'bags', arabic: 'الحقائب', english: 'BAGS', tagline: '16 دار أزياء عالمية',
+                brands: ['Hermès','Chanel','Louis Vuitton','Dior','Gucci','Prada','Saint Laurent','Bottega Veneta','Celine','Fendi','Loewe','Goyard','Balenciaga','Miu Miu','Valentino','Loro Piana']
+            },
+            makeup: {
+                key: 'makeup', arabic: 'الميك أب', english: 'MAKEUP', tagline: '16 دار تجميل فاخرة',
+                brands: ['Dior Beauty','Chanel Beauty','Yves Saint Laurent Beauty','Tom Ford Beauty','Charlotte Tilbury','Gucci Beauty','Giorgio Armani Beauty','Guerlain','Hourglass','La Mer','Givenchy Beauty','Hermès Beauty','Valentino Beauty','Pat McGrath Labs','Rare Beauty','Fenty Beauty']
+            },
+            shoes: {
+                key: 'shoes', arabic: 'الشوزات', english: 'SHOES', tagline: '16 دار أحذية راقية',
+                brands: ['Christian Louboutin','Manolo Blahnik','Jimmy Choo','Amina Muaddi','Mach & Mach','Roger Vivier','Gianvito Rossi','Bottega Veneta','Prada','Miu Miu','Chanel','Dior','Hermès','Loro Piana','Gucci','Valentino']
+            },
+            watches: {
+                key: 'watches', arabic: 'الساعات', english: 'WATCHES', tagline: '16 دار ساعات عالمية',
+                brands: ['Rolex','Patek Philippe','Audemars Piguet','Cartier','Van Cleef & Arpels','Bvlgari','Omega','Chopard','Piaget','Breguet','Jaeger-LeCoultre','Vacheron Constantin','Richard Mille','Tiffany & Co.','Hermès Watches','Panerai']
+            },
+            perfumes: {
+                key: 'perfumes', arabic: 'العطور', english: 'PERFUMES', tagline: '16 دار عطور نيش وبوتيك',
+                brands: ['Creed','Roja Parfums','Tom Ford','Maison Francis Kurkdjian','Parfums de Marly','Xerjoff','Kilian Paris','Dior Privée','Chanel Les Exclusifs',"Guerlain L'Art & La Matière",'Amouage','Initio','Clive Christian','Louis Vuitton Perfumes','Sospiro','Frederic Malle']
+            }
+        };
+
+        /* دعم البحث باللغة العربية عن أشهر أسماء البراندات */
+        const ARABIC_BRAND_ALIASES = {
+            'Hermès': 'هيرمز هرمز ايرميس',
+            'Chanel': 'شانيل',
+            'Louis Vuitton': 'لويس فيتون لوي فويتون',
+            'Dior': 'ديور',
+            'Gucci': 'قوتشي غوتشي جوتشي',
+            'Prada': 'برادا',
+            'Saint Laurent': 'سان لوران ايف سان لوران',
+            'Bottega Veneta': 'بوتيغا بوتيجا فينيتا',
+            'Celine': 'سيلين',
+            'Fendi': 'فندي فيندي',
+            'Loewe': 'لويفي لووي',
+            'Goyard': 'قويارد غويارد جويارد',
+            'Balenciaga': 'بالنسياغا بالنسياجا',
+            'Miu Miu': 'ميو ميو',
+            'Valentino': 'فالنتينو',
+            'Loro Piana': 'لورو بيانا',
+            'Dior Beauty': 'ديور بيوتي ميك اب',
+            'Chanel Beauty': 'شانيل بيوتي',
+            'Yves Saint Laurent Beauty': 'ايف سان لوران بيوتي',
+            'Tom Ford Beauty': 'توم فورد بيوتي',
+            'Charlotte Tilbury': 'شارلوت تلبوري تيلبوري',
+            'Gucci Beauty': 'قوتشي بيوتي',
+            'Giorgio Armani Beauty': 'جورجيو ارماني',
+            'Guerlain': 'غيرلان جيرلان',
+            'Hourglass': 'اورجلاس اورقلاس',
+            'La Mer': 'لامير لا مير',
+            'Givenchy Beauty': 'جيفنشي',
+            'Hermès Beauty': 'هيرمز بيوتي',
+            'Valentino Beauty': 'فالنتينو بيوتي',
+            'Pat McGrath Labs': 'بات ماكغراث',
+            'Rare Beauty': 'رير بيوتي',
+            'Fenty Beauty': 'فنتي بيوتي',
+            'Christian Louboutin': 'لوبوتان كريستيان لوبوتان',
+            'Manolo Blahnik': 'مانولو بلانيك بلانك',
+            'Jimmy Choo': 'جيمي شو',
+            'Amina Muaddi': 'امينة معادي امينه',
+            'Mach & Mach': 'ماك اند ماك ماش',
+            'Roger Vivier': 'روجيه فيفييه روجر فيفيير',
+            'Gianvito Rossi': 'جانفيتو روسي',
+            'Rolex': 'رولكس روليكس',
+            'Patek Philippe': 'باتيك فيليب باتك',
+            'Audemars Piguet': 'اوديمار بيغيه اوديمار بيجيه',
+            'Cartier': 'كارتير كارتييه',
+            'Van Cleef & Arpels': 'فان كليف اند اربلز',
+            'Bvlgari': 'بولغاري بولقاري بولغري',
+            'Omega': 'اوميغا اوميجا',
+            'Chopard': 'شوبارد',
+            'Piaget': 'بياجيه بياجيت',
+            'Breguet': 'بريغيه بريجيه',
+            'Jaeger-LeCoultre': 'جيجر لوكولتر',
+            'Vacheron Constantin': 'فاشرون كونستانتين',
+            'Richard Mille': 'ريتشارد ميل',
+            'Tiffany & Co.': 'تيفاني اند كو',
+            'Hermès Watches': 'ساعات هيرمز',
+            'Panerai': 'بانيراي',
+            'Creed': 'كريد',
+            'Roja Parfums': 'روجا بارفيومز',
+            'Tom Ford': 'توم فورد',
+            'Maison Francis Kurkdjian': 'ميزون فرانسيس كوركدجيان باكارات',
+            'Parfums de Marly': 'بارفيومز دي مارلي ديلينا',
+            'Xerjoff': 'زيرجوف اكسيرجوف',
+            'Kilian Paris': 'كيليان كيليان باريس',
+            'Dior Privée': 'ديور بريفيه برايف',
+            'Chanel Les Exclusifs': 'شانيل الحصرية اكسكلوسيف',
+            "Guerlain L'Art & La Matière": 'غيرلان ارت اند ماتيير',
+            'Amouage': 'امواج امواغ',
+            'Initio': 'انشيو انيشيو',
+            'Clive Christian': 'كلايف كريستيان',
+            'Louis Vuitton Perfumes': 'عطور لويس فيتون',
+            'Sospiro': 'سوسبيرو',
+            'Frederic Malle': 'فريدريك مال'
+        };
+
+        /* 2. اختيارات نوف الأكثر طلباً 2026 */
+        const NOUF_PICKS_2026 = [
+            { deptKey: 'bags', brandName: 'Hermès', id: 'np-1', name: 'Birkin 25 Togo Gold', ar: 'بيركن 25 جلد توقو — لون جملي', specs: 'GHW • إصدار 2026 من بوتيك باريس', priceSAR: 89500, priceUSD: 23867, shape: 'birkin', palette: ['#7B5230','#3A2413'], image: 'images/bags/hermes-birkin-25-togo-gold.jpg' },
+            { deptKey: 'watches', brandName: 'Rolex', id: 'np-2', name: 'Datejust 36 Two-Tone', ar: 'رولكس ديت جست 36 ذهبي وستانلس', specs: 'Fluted Bezel • Jubilee • ضمان دولي', priceSAR: 56000, priceUSD: 14933, shape: 'watch-round', palette: ['#8A6F3B','#191713'], image: 'images/watches/rolex-datejust-36-two-tone.jpg' },
+            { deptKey: 'bags', brandName: 'Dior', id: 'np-3', name: 'Lady Dior Small Noir', ar: 'ليدي ديور سمول أسود مطفي', specs: 'Lambskin • Cannage • حلية ذهبية', priceSAR: 26500, priceUSD: 7067, shape: 'lady', palette: ['#282420','#0E0D0C'], image: 'images/bags/dior-lady-dior-small-noir.jpg' },
+            { deptKey: 'perfumes', brandName: 'Maison Francis Kurkdjian', id: 'np-4', name: 'Baccarat Rouge 540 Extrait', ar: 'باكارات روج 540 إكستريت فاخر', specs: '70ml • Extrait de Parfum', priceSAR: 1950, priceUSD: 520, shape: 'perfume-square', palette: ['#8C1D24','#3B0B0F'], image: 'images/perfumes/maison-francis-kurkdjian-baccarat-rouge-540-extrait.jpg' }
+        ];
+
+        /* 3. كتالوج موديلات 2026 الحقيقية لجميع الـ 80 براند */
+        const BRAND_CATALOGS_2026 = {
+            bags: {
+                'Hermès': [
+                    { name: 'Birkin 25 Togo Gold', ar: 'بيركن 25 جلد توقو جملي بهاردوير ذهبي', specs: 'Togo Leather • GHW • بوتيك باريس', priceSAR: 89500, shape: 'birkin', palette: ['#7B5230','#2D1C10'] },
+                    { name: 'Kelly 25 Sellier Noir', ar: 'كيلي 25 سيلييه أسود فاخر', specs: 'Epsom Leather • GHW • إصدار 2026', priceSAR: 94000, shape: 'kelly', palette: ['#2A2520','#0E0D0C'] },
+                    { name: 'Mini Kelly II Epsom Craie', ar: 'ميني كيلي عاجي جلد إبسوم', specs: '20cm • GHW • نادر بالطلب الخاص', priceSAR: 112000, shape: 'kelly', palette: ['#807462','#28241E'] },
+                    { name: 'Constance 18 Box Noir', ar: 'كونستانس 18 بقفل H الذهبي', specs: 'Box Calfskin • Gold Buckle', priceSAR: 58500, shape: 'flap', palette: ['#3A2E24','#14110E'] }
+                ],
+                'Chanel': [
+                    { name: 'Classic Flap Medium Caviar', ar: 'شانيل كلاسيك فلاب ميديم جلد كافيار', specs: 'Black Caviar • Gold Hardware', priceSAR: 44500, shape: 'flap', palette: ['#242220','#0E0E0E'] },
+                    { name: 'Chanel 22 Small Calfskin', ar: 'شانيل 22 سمول جلد لامع بسلسلة ذهبية', specs: 'Shiny Calfskin • 2026 Cruise', priceSAR: 25800, shape: 'tote', palette: ['#3E3328','#141210'] },
+                    { name: 'Mini Rectangular Flap', ar: 'ميني شانيل ريكتانغولار جلد لامب سكين', specs: 'Lambskin • Light Gold Hardware', priceSAR: 23900, shape: 'flap', palette: ['#5C3F37','#1B1311'] }
+                ],
+                'Louis Vuitton': [
+                    { name: 'Capucines Mini Taurillon', ar: 'كابوسين ميني جلد توريلون فاخر', specs: 'Full-grain Leather • Gold LV', priceSAR: 26900, shape: 'kelly', palette: ['#4A3525','#15110D'] },
+                    { name: 'Alma BB Monogram', ar: 'ألما بي بي كلاسيك مونوغرام', specs: 'Monogram Canvas • Natural Cowhide', priceSAR: 8900, shape: 'lady', palette: ['#6E4D32','#24170E'] },
+                    { name: 'Side Trunk MM Monogram', ar: 'سايد ترانك إم إم بتفاصيل معدنية ذهبية', specs: 'S-Lock • إصدار 2026', priceSAR: 16800, shape: 'flap', palette: ['#5B412A','#1A130D'] }
+                ],
+                'Dior': [
+                    { name: 'Lady Dior Small Noir', ar: 'ليدي ديور سمول أسود مطفي بنقشة كاناج', specs: 'Lambskin • Cannage • Pale Gold Charms', priceSAR: 26500, shape: 'lady', palette: ['#262320','#0E0D0C'] },
+                    { name: 'Saddle Bag Grained Calf', ar: 'ديور سادل الأيقونية جلد محبب', specs: 'Antique Gold CD • 2026', priceSAR: 19200, shape: 'hobo', palette: ['#5C4636','#1C1510'] },
+                    { name: 'Lady D-Joy Micro Latte', ar: 'ليدي دي جوي مايكرو لون لاتيه', specs: 'Cannage Lambskin • 2 Straps', priceSAR: 18500, shape: 'lady', palette: ['#7B6D5B','#27221B'] }
+                ],
+                'Gucci': [
+                    { name: 'Jackie 1961 Small Rosso', ar: 'جاكي 1961 سمول أحمر أنكورا', specs: 'Piston Closure • Fine Leather', priceSAR: 15200, shape: 'hobo', palette: ['#6E1D24','#240B0D'] },
+                    { name: 'Horsebit 1955 Mini', ar: 'قوتشي هورسبيت 1955 ميني', specs: 'GG Supreme & Leather Trim', priceSAR: 13400, shape: 'flap', palette: ['#604B35','#1E1710'] },
+                    { name: 'Bamboo 1947 Small', ar: 'بامبو 1947 بمقبض خيزران أيقوني', specs: 'Handcrafted Bamboo • 2026', priceSAR: 18900, shape: 'kelly', palette: ['#4A3928','#17120D'] }
+                ],
+                'Prada': [
+                    { name: 'Galleria Saffiano Small', ar: 'برادا غاليريا جلد سافيانو سمول', specs: 'Saffiano Leather • Triangle Logo', priceSAR: 17600, shape: 'birkin', palette: ['#2E2B28','#100F0E'] },
+                    { name: 'Cleo Brushed Leather', ar: 'برادا كليو كتف جلد مصقول', specs: 'Spazzolato Leather • 2026', priceSAR: 13200, shape: 'hobo', palette: ['#3C3935','#141312'] },
+                    { name: 'Re-Edition 2005 Re-Nylon', ar: 'ري إيديشن 2005 نايلون فاخر بسلسلة', specs: 'Re-Nylon & Saffiano Trim', priceSAR: 8400, shape: 'hobo', palette: ['#252525','#0D0D0D'] }
+                ],
+                'Saint Laurent': [
+                    { name: 'Le 5 à 7 Supple Small', ar: 'لو سانك آ سيت سابل سمول', specs: 'Grained Calfskin • Cassandre Hook', priceSAR: 11800, shape: 'hobo', palette: ['#3D2C20','#140F0B'] },
+                    { name: 'Loulou Small Matelassé', ar: 'لولو سمول مبطنة بشعار YSL', specs: 'Y-Quilted Calfskin • Bronze Chain', priceSAR: 12400, shape: 'flap', palette: ['#242220','#0E0E0E'] },
+                    { name: 'Sac de Jour Baby', ar: 'ساك دو جور بيبي جلد فاخر', specs: 'Structured Leather • Padlock', priceSAR: 13900, shape: 'birkin', palette: ['#4C3F35','#171310'] }
+                ],
+                'Bottega Veneta': [
+                    { name: 'Andiamo Small Intrecciato', ar: 'أنديامو سمول بجديلة إنتريتشاتو', specs: 'Knot Brass Hardware • Fondant', priceSAR: 17900, shape: 'tote', palette: ['#4A3326','#19110D'] },
+                    { name: 'Sardine Top Handle', ar: 'ساردين بمقبض نحاسي منحوت', specs: 'Intrecciato Lambskin • 2026', priceSAR: 18500, shape: 'hobo', palette: ['#654A2E','#1F170F'] },
+                    { name: 'Mini Jodie Intrecciato', ar: 'ميني جودي بعقدة بوتيغا الأيقونية', specs: 'Supple Lambskin • Gold Zip', priceSAR: 11600, shape: 'hobo', palette: ['#5A4D3F','#1D1914'] }
+                ],
+                'Celine': [
+                    { name: 'Classique Triomphe Calf', ar: 'كلاسيك تريومف جلد عجل لامع', specs: 'Gold Triomphe Clasp • 2026', priceSAR: 16800, shape: 'flap', palette: ['#2B2622','#0F0E0D'] },
+                    { name: '16 Small Natural Calf', ar: 'سيلين 16 سمول جلد طبيعي', specs: 'Turnlock Closure • Top Handle', priceSAR: 17400, shape: 'kelly', palette: ['#6B4C30','#231910'] },
+                    { name: 'Nino Medium Supple', ar: 'نينو ميديم بمقبض علوي ناعم', specs: 'Supple Calfskin • Triomphe', priceSAR: 13500, shape: 'kelly', palette: ['#554638','#1B1611'] }
+                ],
+                'Fendi': [
+                    { name: 'Peekaboo ISeeU Petite', ar: 'بيكابو آي سي يو بيتيت', specs: 'Selleria Stitching • Gold Twist', priceSAR: 19600, shape: 'kelly', palette: ['#6E5C49','#241E18'] },
+                    { name: 'Baguette Classic Nappa', ar: 'فندي باغيت كلاسيك جلد نابا', specs: 'Embossed FF • 2026 Edition', priceSAR: 14900, shape: 'flap', palette: ['#4F3A28','#1A130D'] },
+                    { name: 'First Small Soft Leather', ar: 'فندي فيرست سمول بقفل F المعدني', specs: 'Nappa Leather • Detachable Strap', priceSAR: 15400, shape: 'flap', palette: ['#3C332C','#14110F'] }
+                ],
+                'Loewe': [
+                    { name: 'Puzzle Small Classic Calf', ar: 'لويفي بازل سمول جلد طبيعي', specs: 'Geometric Panels • Gold Hardware', priceSAR: 15800, shape: 'lady', palette: ['#6C4B32','#221810'] },
+                    { name: 'Flamenco Clutch Medium', ar: 'فلامينكو كلاتش ناعم بسلسلة ذهبية', specs: 'Mellow Nappa • Donut Chain', priceSAR: 12600, shape: 'hobo', palette: ['#4E3E33','#1A1410'] },
+                    { name: 'Squeeze Small Lambskin', ar: 'سكويز سمول بمقبض مرن وسلسلة', specs: 'Soft Nappa • Anagram Pebble', priceSAR: 16900, shape: 'hobo', palette: ['#2E332B','#10120F'] }
+                ],
+                'Goyard': [
+                    { name: 'Saint Louis PM Tote', ar: 'سانت لويس بي إم مونوغرام غوياردين', specs: 'Goyardine Canvas • Pouch Included', priceSAR: 9800, shape: 'tote', palette: ['#2F3A32','#101511'] },
+                    { name: 'Anjou Mini Reversible', ar: 'أنجو ميني قابلة للقلب جلد وكانفس', specs: 'Chevroches Calfskin • 2026', priceSAR: 12900, shape: 'tote', palette: ['#634329','#21160E'] },
+                    { name: 'Saïgon Souple Mini', ar: 'سايغون سوبل ميني بتفاصيل الخشب', specs: 'Beechwood Trim • Iconic Trunk', priceSAR: 21500, shape: 'kelly', palette: ['#2C2A27','#0F0E0D'] }
+                ],
+                'Balenciaga': [
+                    { name: 'Hourglass Small Croc', ar: 'أورغلاس سمول بنقشة التمساح', specs: 'Curvilinear Base • Aged Gold B', priceSAR: 12400, shape: 'kelly', palette: ['#252322','#0D0C0C'] },
+                    { name: 'Rodeo Medium Smooth Calf', ar: 'روديو ميديم جلد ناعم 2026', specs: 'Turnlock • Relaxed Editorial Fit', priceSAR: 16800, shape: 'birkin', palette: ['#3A3531','#131110'] },
+                    { name: 'Le Cagole XS Shoulder', ar: 'لو كاغوول XS بتفاصيل معدنية', specs: 'Arena Lambskin • Heart Mirror', priceSAR: 10900, shape: 'hobo', palette: ['#332D2A','#110F0E'] }
+                ],
+                'Miu Miu': [
+                    { name: 'Wander Matelassé Hobo', ar: 'واندر ماتلاسيه هوبو الأيقونية', specs: 'Matelassé Nappa • Gold Logo', priceSAR: 10800, shape: 'hobo', palette: ['#6E4D3B','#241913'] },
+                    { name: 'Arcadie Matelassé Small', ar: 'أركادي ماتلاسيه بمقبض علوي', specs: 'Nappa Leather • 2026 Runway', priceSAR: 12900, shape: 'lady', palette: ['#5A4435','#1D1611'] },
+                    { name: 'Aventure Nappa Tote', ar: 'أفنتشور نابا توت بتفاصيل الحزام', specs: 'Vintage Nappa • Gold Hardware', priceSAR: 15200, shape: 'birkin', palette: ['#4A3122','#18100B'] }
+                ],
+                'Valentino': [
+                    { name: 'Locò Small VLogo', ar: 'لوكو سمول بشعار VLogo الذهبي', specs: 'Calfskin • Double Straps', priceSAR: 12800, shape: 'flap', palette: ['#3B2B25','#130E0C'] },
+                    { name: 'Rockstud23 Shoulder', ar: 'روكستاد 23 بتفاصيل مرصعة أنيقة', specs: 'Smooth Calfskin • Platinum Studs', priceSAR: 11900, shape: 'flap', palette: ['#655444','#201B16'] },
+                    { name: 'Vain Shoulder Calfskin', ar: 'فاين كتف جلد فاخر — مجموعة 2026', specs: 'Metallic VLogo • Avant les Débuts', priceSAR: 13600, shape: 'flap', palette: ['#5A262B','#1C0C0E'] }
+                ],
+                'Loro Piana': [
+                    { name: 'Extra Pocket L19 Calf', ar: 'إكسترا بوكيت L19 جلد عجل ناعم', specs: 'Signature Padlock • Quiet Luxury', priceSAR: 14800, shape: 'lady', palette: ['#735C44','#251E16'] },
+                    { name: 'Loom Bag L32 Grained', ar: 'لوم باغ L32 جلد محبب فاخر', specs: 'Brushed Metal Bar • 2026', priceSAR: 21900, shape: 'birkin', palette: ['#5A4A3A','#1D1813'] },
+                    { name: 'Bale Small Supple', ar: 'بيل سمول جلد إيطالي مرن', specs: 'Toggled Closure • Suede Lining', priceSAR: 13400, shape: 'tote', palette: ['#6A5A4B','#221D18'] }
+                ]
+            },
+            makeup: {
+                'Dior Beauty': [
+                    { name: 'Rouge Dior Velvet 999', ar: 'أحمر شفاه روج ديور مخملي 999', specs: 'Refillable Couture Case • 2026', priceSAR: 235, shape: 'lipstick', palette: ['#8C1D28','#2E090D'] },
+                    { name: 'Dior Addict Lip Glow Oil', ar: 'زيت شفاه ديور أديكت المغذي', specs: 'Cherry Oil • Radiant Mirror Shine', priceSAR: 210, shape: 'lipstick', palette: ['#7E2E42','#280F15'] },
+                    { name: 'Backstage Glow Face Palette', ar: 'باليت إضاءة ديور باكستيج الرباعي', specs: '001 Universal • Shimmer & Bronze', priceSAR: 265, shape: 'palette', palette: ['#6E553D','#221A12'] }
+                ],
+                'Chanel Beauty': [
+                    { name: 'Rouge Allure Velvet', ar: 'روج ألور فيلفت بملمس مخملي مطفي', specs: 'Click Gold Case • Luminous Matte', priceSAR: 245, shape: 'lipstick', palette: ['#7A1C2A','#26090D'] },
+                    { name: 'Les Beiges Bronzing Cream', ar: 'كريم برونزر لي بيج لإشراقة طبيعية', specs: 'Soleil Tan • Velvet Matte Finish', priceSAR: 285, shape: 'compact', palette: ['#6E4D34','#231911'] },
+                    { name: 'Les 4 Ombres Couture', ar: 'باليت ظلال العيون الرباعي الأيقوني', specs: 'Longwear Satin & Matte Shades', priceSAR: 330, shape: 'palette', palette: ['#45382F','#16120F'] }
+                ],
+                'Yves Saint Laurent Beauty': [
+                    { name: 'Rouge Pur Couture Satin', ar: 'روج بور كوتور ساتان الذهبي', specs: 'Pure Color • Ceramides Care', priceSAR: 235, shape: 'lipstick', palette: ['#8A2431','#2B0B0F'] },
+                    { name: 'Touche Éclat Glow-Pact', ar: 'كوشن توش إيكلا بعلبة جلد فاخرة', specs: 'Mesh Cushion • 24h Hydration', priceSAR: 365, shape: 'compact', palette: ['#6A5134','#211910'] },
+                    { name: 'YSL Loveshine Lip Oil Stick', ar: 'أحمر شفاه لاف شاين بلمعة زجاجية', specs: 'Wet Shine • Fig & 6 Oils', priceSAR: 225, shape: 'lipstick', palette: ['#7F3647','#281117'] }
+                ],
+                'Tom Ford Beauty': [
+                    { name: 'Eye Color Quad Honeymoon', ar: 'باليت ظلال العيون الرباعي هانيمون', specs: 'Wet/Dry Formula • Luxe Mahogany', priceSAR: 440, shape: 'palette', palette: ['#5A3229','#1D100D'] },
+                    { name: 'Lip Color Satin Matte', ar: 'أحمر شفاه توم فورد ساتان مات', specs: 'High-Pigment • Gold Frame', priceSAR: 295, shape: 'lipstick', palette: ['#7A232C','#260B0E'] },
+                    { name: 'Shade & Illuminate Soft', ar: 'فاونديشن شيد آند إلومينيت المضيء', specs: 'SPF 50 • Radiant Botanical Oils', priceSAR: 640, shape: 'serum', palette: ['#695036','#211911'] }
+                ],
+                'Charlotte Tilbury': [
+                    { name: 'Pillow Talk Luxury Palette', ar: 'باليت بيلو توك للعيون الأكثر مبيعاً', specs: '4 Rosy Nude Shades • Rose Gold', priceSAR: 280, shape: 'palette', palette: ['#754A4B','#261818'] },
+                    { name: 'Hollywood Flawless Filter', ar: 'هوليوود فلوليس فلتر لإشراقة فورية', specs: 'Glow Booster • 30ml', priceSAR: 255, shape: 'serum', palette: ['#7D6044','#291F16'] },
+                    { name: 'Airbrush Flawless Finish', ar: 'بودرة إيربراش المضغوطة الذهبية', specs: 'Micro-Powder • Pore Blurring', priceSAR: 250, shape: 'compact', palette: ['#7A603B','#271F13'] }
+                ],
+                'Gucci Beauty': [
+                    { name: 'Rouge à Lèvres Mat', ar: 'أحمر شفاه قوتشي الذهبي المطفي', specs: 'Velvet Gel Formula • Ribbed Gold', priceSAR: 230, shape: 'lipstick', palette: ['#852931','#2B0D10'] },
+                    { name: 'Poudre De Beauté Soleil', ar: 'برونزر قوتشي الفاخر بالعلبة الفيروزية', specs: 'Luminous Bronzing Powder', priceSAR: 325, shape: 'compact', palette: ['#5A4834','#1E1811'] },
+                    { name: 'Blush De Beauté Silky', ar: 'بلاشر قوتشي الحريري بعلبة نجمية', specs: 'Buildable Cheek & Eye Powder', priceSAR: 265, shape: 'compact', palette: ['#7E444E','#291619'] }
+                ],
+                'Giorgio Armani Beauty': [
+                    { name: 'Luminous Silk Foundation', ar: 'فاونديشن لومينوس سيلك الحريري', specs: 'Award-Winning Glow • 30ml', priceSAR: 345, shape: 'serum', palette: ['#6B543E','#221B14'] },
+                    { name: 'Lip Maestro Satin', ar: 'ليب مايسترو ساتان طويل الثبات', specs: 'Dual-Gel Technology • Luminous', priceSAR: 225, shape: 'lipstick', palette: ['#82212E','#2A0A0F'] },
+                    { name: 'Luminous Silk Cheek Tint', ar: 'بلاشر سائل لومينوس سيلك', specs: 'Watercolor Blush • 12ml', priceSAR: 205, shape: 'serum', palette: ['#7B3B46','#271316'] }
+                ],
+                'Guerlain': [
+                    { name: 'Rouge G Velvet & Jewel Case', ar: 'روج جي مع علبة مرآة مرصعة فاخرة', specs: 'Customizable Jewel Case • 2026', priceSAR: 340, shape: 'lipstick', palette: ['#7F222E','#290B0F'] },
+                    { name: 'Météorites Light Pearls', ar: 'لآلئ ميتيوريت المضيئة للوجه', specs: 'Correcting & Illuminating Pearls', priceSAR: 350, shape: 'compact', palette: ['#78634B','#262018'] },
+                    { name: 'Terracotta Le Teint', ar: 'فاونديشن تيراكوتا بلمسة طبيعية', specs: '95% Naturally Derived • 35ml', priceSAR: 315, shape: 'serum', palette: ['#6D5238','#231A12'] }
+                ],
+                'Hourglass': [
+                    { name: 'Ambient Lighting Edit 2026', ar: 'باليت أمبينت لايتنج الإصدار المحدود', specs: '6 Face Powders • Collector Tin', priceSAR: 465, shape: 'palette', palette: ['#6E573E','#231C14'] },
+                    { name: 'Vanish Airbrush Concealer', ar: 'كونسيلر فانيش إيربراش عالي التغطية', specs: 'Crease-Resistant • Weightless', priceSAR: 195, shape: 'lipstick', palette: ['#5E4936','#1E1711'] },
+                    { name: 'Phantom Volumizing Balm', ar: 'مرطب وملمع شفاه فانتوم الذهبي', specs: '3-in-1 Glossy Plumping Balm', priceSAR: 200, shape: 'lipstick', palette: ['#7A3B43','#271315'] }
+                ],
+                'La Mer': [
+                    { name: 'The Lip Volumizer Shine', ar: 'ملمع ومكثف الشفاه من لامير', specs: 'Miracle Broth™ • Sheer Glow', priceSAR: 425, shape: 'serum', palette: ['#5A6A5F','#1C221E'] },
+                    { name: 'The Soft Fluid Foundation', ar: 'فاونديشن سوفت فلويد المعالج', specs: 'SPF 20 • Velvet Radiance • 30ml', priceSAR: 740, shape: 'serum', palette: ['#6A5A46','#221D16'] },
+                    { name: 'The Luminous Lifting Cushion', ar: 'كوشن لامير المضيء مع عبوة إضافية', specs: 'Compact + Refill • Miracle Broth', priceSAR: 685, shape: 'compact', palette: ['#5D635B','#1E201D'] }
+                ],
+                'Givenchy Beauty': [
+                    { name: 'Prisme Libre Loose Powder', ar: 'بودرة بريزم ليبر الرباعية الأيقونية', specs: '4-Color Harmonizing • Matte Glow', priceSAR: 315, shape: 'compact', palette: ['#5C504A','#1E1A18'] },
+                    { name: 'Le Rouge Interdit Silk', ar: 'أحمر شفاه لو روج بعلبة جلد فاخرة', specs: 'Semi-Matte Silk • Genuine Leather', priceSAR: 230, shape: 'lipstick', palette: ['#82212E','#2A0A0F'] },
+                    { name: 'Rose Perfecto Lip Balm', ar: 'مرطب شفاه روز بيرفيكتو بالرخام الوردي', specs: '95% Natural Origin • Plumping', priceSAR: 215, shape: 'lipstick', palette: ['#7D4856','#28171C'] }
+                ],
+                'Hermès Beauty': [
+                    { name: 'Rouge Hermès Satin', ar: 'أحمر شفاه روج هيرمز بعلبة لاكر', specs: 'Refillable Metal Tube • Orange Box', priceSAR: 365, shape: 'lipstick', palette: ['#8C3222','#2E100B'] },
+                    { name: 'Rose Hermès Silky Blush', ar: 'بلاشر روز هيرمز الحريري المنقوش', specs: 'Refillable Compact • Made in Italy', priceSAR: 395, shape: 'compact', palette: ['#7F4B4E','#291819'] },
+                    { name: 'Plein Air Complexion Balm', ar: 'بالم إشراقة البشرة بلين إير', specs: 'SPF 30 • Natural Veil • 40ml', priceSAR: 440, shape: 'serum', palette: ['#6E563F','#231B14'] }
+                ],
+                'Valentino Beauty': [
+                    { name: 'Go-Clutch & Minirosso', ar: 'حقيبة بودرة جو كلاتش مع روج ميني', specs: 'Gold Chain • Refillable Couture', priceSAR: 960, shape: 'compact', palette: ['#8A2029','#2C0A0D'] },
+                    { name: 'Rosso Valentino Matte', ar: 'روسو فالنتينو بعلبة فاخرة قابلة للتعبئة', specs: 'Roma-Light Complex • Velvet', priceSAR: 235, shape: 'lipstick', palette: ['#7D1E2C','#280A0E'] },
+                    { name: 'Eye2Cheek Dual Blush', ar: 'بلاشر وظلال عيون آي تو تشيك', specs: 'Cream-to-Powder • Built-in Brush', priceSAR: 290, shape: 'compact', palette: ['#7A3A47','#271317'] }
+                ],
+                'Pat McGrath Labs': [
+                    { name: 'Mothership XI Palette', ar: 'باليت موذرشيب 11 سونليت سيدكشن', specs: '10 Couture Shades • Lacquer Case', priceSAR: 590, shape: 'palette', palette: ['#6D404B','#231418'] },
+                    { name: 'MatteTrance Lipstick', ar: 'أحمر شفاه مات ترانس بعلبة ذهبية', specs: 'Opulent Matte • Iconic Lip Clasp', priceSAR: 215, shape: 'lipstick', palette: ['#7F2230','#290B0F'] },
+                    { name: 'Skin Fetish Highlighter', ar: 'هايلايتر سكين فيتيش بنقشة الورود', specs: 'Ultra-Refined Gel-Powder Glow', priceSAR: 255, shape: 'compact', palette: ['#7C623D','#281F14'] }
+                ],
+                'Rare Beauty': [
+                    { name: 'Soft Pinch Liquid Blush', ar: 'بلاشر سوفت بينش السائل الأيقوني', specs: 'Weightless Longwear • Dewy/Matte', priceSAR: 145, shape: 'serum', palette: ['#854852','#2B171A'] },
+                    { name: 'Positive Light Highlighter', ar: 'هايلايتر بوزيتيف لايت الحريري', specs: 'Glass-Like Sheen • Silky Touch', priceSAR: 155, shape: 'compact', palette: ['#7A6244','#271F16'] },
+                    { name: 'Soft Pinch Luminous Blush', ar: 'بلاشر بودرة مضيء سوفت بينش', specs: 'Radiant Cheek Color • 2026', priceSAR: 160, shape: 'compact', palette: ['#824B54','#2A181B'] }
+                ],
+                'Fenty Beauty': [
+                    { name: 'Gloss Bomb Luminizer', ar: 'ملمع شفاه غلوس بومب فينتي', specs: 'Shea Butter • Explosive Shine', priceSAR: 135, shape: 'lipstick', palette: ['#7C4448','#281617'] },
+                    { name: "Pro Filt'r Soft Matte", ar: 'فاونديشن برو فيلتر سوفت مات', specs: 'Climate-Adaptive • 32ml', priceSAR: 205, shape: 'serum', palette: ['#6A533D','#221B14'] },
+                    { name: 'Diamond Bomb Veil', ar: 'إضاءة دايموند بومب الماسية للوجه', specs: '3D Glittering Veil • How Many Carats', priceSAR: 215, shape: 'compact', palette: ['#5A5A60','#1D1D1F'] }
+                ]
+            },
+            shoes: {
+                'Christian Louboutin': [
+                    { name: 'So Kate 100mm Patent Noir', ar: 'سو كيت 100 ملم لامع بالنعل الأحمر', specs: 'Patent Calf • Iconic Red Sole', priceSAR: 3950, shape: 'heel', palette: ['#3A181C','#120B0C'] },
+                    { name: 'Hot Chick 100mm Scalloped', ar: 'هوت تشيك 100 ملم بحواف متموجة', specs: 'Glossy Patent • Made in Italy', priceSAR: 4150, shape: 'heel', palette: ['#5A2228','#190C0D'] },
+                    { name: 'Kate 85mm Nude Patent', ar: 'كيت 85 ملم نيود كلاسيكي مريح', specs: '85mm Stiletto • Boutique Box', priceSAR: 3850, shape: 'heel', palette: ['#7A604E','#261E18'] }
+                ],
+                'Manolo Blahnik': [
+                    { name: 'Hangisi 90mm Satin Jewel', ar: 'هانغيسي 90 ملم ساتان ببكلة كريستال', specs: 'Silk Satin • Swarovski Buckle', priceSAR: 5450, shape: 'heel', palette: ['#283852','#0F141D'] },
+                    { name: 'Lurum 90mm Crystal Mule', ar: 'لوروم 90 ملم ميول مرصع بالكريستال', specs: 'Italian Satin • Evening 2026', priceSAR: 6100, shape: 'mule', palette: ['#5A4E3F','#1D1914'] },
+                    { name: 'Maysale 70mm Suede', ar: 'مايسيل 70 ملم شامواه ببكلة كلاسيكية', specs: 'Kid Suede • Kitten Heel', priceSAR: 4350, shape: 'mule', palette: ['#4A3D34','#181411'] }
+                ],
+                'Jimmy Choo': [
+                    { name: 'Saeda 100mm Crystal', ar: 'سايدا 100 ملم بسلسلة كاحل كريستال', specs: 'Satin & Crystal Chain • Italy', priceSAR: 4950, shape: 'heel', palette: ['#3D393A','#141213'] },
+                    { name: 'Aveline 100mm Bow Sandal', ar: 'أفيلين 100 ملم بفيونكة تور فاخرة', specs: 'Grosgrain Fascinator Bow', priceSAR: 4800, shape: 'heel', palette: ['#594D45','#1D1916'] },
+                    { name: 'Bing 100mm Patent Mule', ar: 'بينغ 100 ملم ميول بحزام كريستال', specs: 'Crystal Strap • Glossy Patent', priceSAR: 4750, shape: 'mule', palette: ['#2B2828','#0F0E0E'] }
+                ],
+                'Amina Muaddi': [
+                    { name: 'Begum 95mm Slingback', ar: 'بيغوم 95 ملم بكعب هرمي وبروش شمس', specs: 'PVC & Crystal Sunburst • Italy', priceSAR: 4850, shape: 'heel', palette: ['#52483E','#1A1714'] },
+                    { name: 'Lupita 95mm Glass Mule', ar: 'لوبيتا 95 ملم شفاف بكعب أمينة المميز', specs: 'Martini Heel • Editorial 2026', priceSAR: 3950, shape: 'mule', palette: ['#45403B','#161513'] },
+                    { name: 'Gilda 95mm Crystal Sandal', ar: 'غيلدا 95 ملم صندل سهرة مرصع', specs: 'Satin & Strass Straps', priceSAR: 5300, shape: 'heel', palette: ['#5C3C44','#1E1316'] }
+                ],
+                'Mach & Mach': [
+                    { name: 'Double Bow 110mm Satin', ar: 'دبل بو 110 ملم بفيونكة كريستال مزدوجة', specs: 'Silk Satin • Crystal Anklet', priceSAR: 5200, shape: 'heel', palette: ['#4A3B42','#181315'] },
+                    { name: 'Double Bow 65mm Kitten', ar: 'دبل بو 65 ملم كعب مريح للسهرة', specs: 'Glossy Satin • Italian Craft', priceSAR: 4950, shape: 'heel', palette: ['#605144','#1F1A16'] },
+                    { name: 'Crystal Heart Slingback', ar: 'سلينغ باك بقلب كريستالي فاخر', specs: '95mm Heel • 2026 Collection', priceSAR: 5100, shape: 'heel', palette: ['#3A2C30','#130E10'] }
+                ],
+                'Roger Vivier': [
+                    { name: 'Belle Vivier Trompette', ar: 'بيل فيفييه ترومبيت 70 ملم ببكلة ذهبية', specs: 'Patent Leather • Curved Heel', priceSAR: 4450, shape: 'heel', palette: ['#38322D','#13110F'] },
+                    { name: 'Flower Strass Buckle Pump', ar: 'فلاور ستراس ببكلة زهور كريستال', specs: 'Silk Satin • 65mm & 100mm', priceSAR: 8900, shape: 'heel', palette: ['#52473D','#1B1714'] },
+                    { name: 'I Love Vivier 85mm', ar: 'آي لاف فيفييه 85 ملم بقلب داخلي', specs: 'Suede & Patent • Iconic Heart', priceSAR: 4200, shape: 'heel', palette: ['#69262C','#220C0E'] }
+                ],
+                'Gianvito Rossi': [
+                    { name: 'Gianvito 105mm Patent', ar: 'جانفيتو 105 ملم كلاسيكي لامع', specs: 'Handcrafted in Italy • Timeless', priceSAR: 3650, shape: 'heel', palette: ['#2F2B28','#100F0E'] },
+                    { name: 'Ribbon 85mm Slingback', ar: 'ريبون 85 ملم سلينغ باك ببكلة معدنية', specs: 'Patent Leather • Signature Buckle', priceSAR: 4150, shape: 'heel', palette: ['#655040','#201A14'] },
+                    { name: 'Portofino 105mm Sandal', ar: 'بورتوفينو 105 ملم صندل كاحل أنيق', specs: 'Supple Nappa • Gold Buckle', priceSAR: 3900, shape: 'heel', palette: ['#584637','#1C1611'] }
+                ],
+                'Bottega Veneta': [
+                    { name: 'Stretch Mule 90mm', ar: 'ميول ستريتش 90 ملم بمقدمة مربعة', specs: 'Intrecciato Nappa • Rubber Inject', priceSAR: 4650, shape: 'mule', palette: ['#4A3326','#19110D'] },
+                    { name: 'Madame Intrecciato Loafer', ar: 'لوفر مدام بجديلة بوتيغا وحلية ذهبية', specs: 'Calfskin • 2026 Edition', priceSAR: 4900, shape: 'loafer', palette: ['#2D2824','#0F0E0C'] },
+                    { name: 'Canalazzo 90mm Slingback', ar: 'كانالاتزو 90 ملم جلد ناعم', specs: 'Architectural Heel • Italy', priceSAR: 5100, shape: 'heel', palette: ['#5B483A','#1E1713'] }
+                ],
+                'Prada': [
+                    { name: 'Slingback Brushed 65mm', ar: 'برادا سلينغ باك 65 ملم بمثلث الشعار', specs: 'Spazzolato Leather • Geometric Heel', priceSAR: 4850, shape: 'heel', palette: ['#2A2826','#0E0D0D'] },
+                    { name: 'Monolith Brushed Loafer', ar: 'لوفر مونوليث بنعل مرتفع عصري', specs: 'Enamel Triangle • Calfskin', priceSAR: 5100, shape: 'loafer', palette: ['#232221','#0C0C0C'] },
+                    { name: 'Triangle Kitten Heel 55mm', ar: 'كعب كيتن 55 ملم بشعار برادا', specs: 'Pointed Toe • 2026 Cruise', priceSAR: 4700, shape: 'heel', palette: ['#5C3236','#1E1012'] }
+                ],
+                'Miu Miu': [
+                    { name: 'Patent Slingback Buckle', ar: 'ميو ميو سلينغ باك بأحزمة وبكل معدنية', specs: 'Vernice Patent • 2026 Viral', priceSAR: 5250, shape: 'heel', palette: ['#5B252A','#1E0C0E'] },
+                    { name: 'Satin Ballerina Ribbon', ar: 'باليرينا ساتان بشريط ميو ميو', specs: 'Logo Elastic Strap • Soft Satin', priceSAR: 3950, shape: 'loafer', palette: ['#6E555A','#241C1D'] },
+                    { name: 'Penny Leather Loafer', ar: 'لوفر ميو ميو جلدي بشعار بارز', specs: 'Vintage Effect Leather', priceSAR: 4650, shape: 'loafer', palette: ['#4A3222','#18100B'] }
+                ],
+                'Chanel': [
+                    { name: 'Two-Tone Slingback 65mm', ar: 'شانيل سلينغ باك بيج وأسود الأيقوني', specs: 'Goatskin & Grosgrain • 65mm', priceSAR: 5400, shape: 'heel', palette: ['#75614C','#262019'] },
+                    { name: 'Classic Ballet Flat', ar: 'باليرينا شانيل الكلاسيكية بمقدمة سوداء', specs: 'Lambskin • Embroidered CC', priceSAR: 4650, shape: 'loafer', palette: ['#6E5C49','#241E18'] },
+                    { name: 'Mary Jane Grosgrain', ar: 'ماري جين بكعب مريح وحلية لؤلؤ', specs: 'Lambskin & Pearl • 2026', priceSAR: 5900, shape: 'heel', palette: ['#282624','#0E0D0C'] }
+                ],
+                'Dior': [
+                    { name: "J'Adior Slingback 65mm", ar: 'جاديور سلينغ باك بشريط مطرز', specs: 'Technical Fabric • Comma Heel', priceSAR: 4850, shape: 'heel', palette: ['#2B2927','#0E0E0D'] },
+                    { name: 'Dior Tribales Pearl Pump', ar: 'كعب ديور تريبال بلآلئ CD الأنيقة', specs: 'Patent Calfskin • 85mm', priceSAR: 5200, shape: 'heel', palette: ['#5F5246','#1F1B17'] },
+                    { name: 'Dway Embroidered Slide', ar: 'صندل دي واي مطرز بشعار Christian Dior', specs: 'Cotton Embroidery • Leather Sole', priceSAR: 3650, shape: 'mule', palette: ['#4A4038','#181512'] }
+                ],
+                'Hermès': [
+                    { name: 'Oran Sandal Gold Box', ar: 'صندل أوران جملي جلد بوكس كالف', specs: 'Iconic H Cut-out • Made in Italy', priceSAR: 3450, shape: 'mule', palette: ['#7B5230','#291B10'] },
+                    { name: 'Chypre Sandal Suede', ar: 'صندل شيبر مريح بشريط لاصق فاخر', specs: 'Anatomical Sole • Suede Goatskin', priceSAR: 4250, shape: 'mule', palette: ['#5A4B3C','#1E1914'] },
+                    { name: 'Oz Mule Kelly Buckle', ar: 'ميول أوز بقفل كيلي المعدني', specs: 'Goatskin • Gold/Palladium Clasp', priceSAR: 5600, shape: 'mule', palette: ['#2C2926','#0F0E0D'] }
+                ],
+                'Loro Piana': [
+                    { name: 'Summer Walk Suede Loafer', ar: 'سمر ووك شامواه إيطالي فائق النعومة', specs: 'Water-Repellent Suede • White Sole', priceSAR: 4550, shape: 'loafer', palette: ['#6E5C4A','#241E18'] },
+                    { name: 'Summer Charms Walk', ar: 'سمر تشارمز ووك بحليات LP الذهبية', specs: 'Signature Charms • Unlined Suede', priceSAR: 4950, shape: 'loafer', palette: ['#5E4D3E','#1F1914'] },
+                    { name: 'Rebecca Ballet Flat', ar: 'باليرينا ريبيكا ناعمة بلمسة راقية', specs: 'Supple Nappa • Lightweight', priceSAR: 4200, shape: 'loafer', palette: ['#4A3E35','#181411'] }
+                ],
+                'Gucci': [
+                    { name: 'Signoria Slingback Rosso', ar: 'سينوريا سلينغ باك بسلسلة Gucci', specs: 'Rosso Ancora Patent • 95mm', priceSAR: 4750, shape: 'heel', palette: ['#6E1D24','#240A0D'] },
+                    { name: 'Horsebit 1953 Loafer', ar: 'لوفر هورسبيت 1953 الكلاسيكي', specs: 'Supple Leather • Gold Horsebit', priceSAR: 4350, shape: 'loafer', palette: ['#292623','#0E0D0C'] },
+                    { name: 'Jordaan Leather Loafer', ar: 'لوفر جوردان بقصة أنيقة ومستطيلة', specs: 'Fine Calfskin • Italian Heritage', priceSAR: 4450, shape: 'loafer', palette: ['#4E3727','#1A120D'] }
+                ],
+                'Valentino': [
+                    { name: 'Rockstud Caged 100mm', ar: 'روكستاد 100 ملم الأيقوني بالمسامير الذهبية', specs: 'Calfskin • Platinum-Finish Studs', priceSAR: 4800, shape: 'heel', palette: ['#6A5646','#221C17'] },
+                    { name: 'Tan-Go 100mm Platform', ar: 'تانغو بلاتفورم لامع بإبزيم VLogo', specs: 'Patent Leather • Block Heel', priceSAR: 4950, shape: 'heel', palette: ['#2B2625','#0E0D0C'] },
+                    { name: 'VLogo Signature Slingback', ar: 'سلينغ باك بشعار VLogo الذهبي 80 ملم', specs: 'Glossy Calfskin • 2026', priceSAR: 4650, shape: 'heel', palette: ['#5C2C32','#1E0E10'] }
+                ]
+            },
+            watches: {
+                'Rolex': [
+                    { name: 'Datejust 36 Two-Tone', ar: 'ديت جست 36 ذهبي وستانلس سوار جوبيلي', specs: 'Rolesor • Fluted Bezel • 2026 Card', priceSAR: 56000, shape: 'watch-round', palette: ['#7F6738','#1C170E'] },
+                    { name: 'Lady-Datejust 28 Diamonds', ar: 'ليدي ديت جست 28 بميناء مرصع بالألماس', specs: 'Everose Gold • Jubilee Bracelet', priceSAR: 74500, shape: 'watch-round', palette: ['#7A5A46','#241A14'] },
+                    { name: 'Day-Date 36 President', ar: 'داي ديت 36 ذهب أصفر عيار 18', specs: '18k Yellow Gold • President Bracelet', priceSAR: 168000, shape: 'watch-round', palette: ['#8C7139','#261E0F'] }
+                ],
+                'Patek Philippe': [
+                    { name: 'Twenty~4 Automatic 36mm', ar: 'توينتي فور أوتوماتيك ذهب وردي وألماس', specs: 'Ref. 7300/1200R • Rose Gold', priceSAR: 215000, shape: 'watch-round', palette: ['#755342','#231914'] },
+                    { name: 'Nautilus 7118/1A Steel', ar: 'نوتيلوس 7118 ستانلس ستيل 35.2 ملم', specs: 'Self-Winding • Iconic Porthole', priceSAR: 245000, shape: 'watch-octagonal', palette: ['#3A4B5C','#13181E'] },
+                    { name: 'Aquanaut Luce 5267/200A', ar: 'أكوانوت لوس بإطار ألماس وسوار مطاطي', specs: '48 Diamonds • 38.8mm', priceSAR: 165000, shape: 'watch-octagonal', palette: ['#4A4844','#171615'] }
+                ],
+                'Audemars Piguet': [
+                    { name: 'Royal Oak 34mm Frosted', ar: 'رويال أوك 34 ملم ذهب مطروق فاخر', specs: '18k Rose Gold • Grande Tapisserie', priceSAR: 248000, shape: 'watch-octagonal', palette: ['#785745','#241A15'] },
+                    { name: 'Royal Oak 37mm Steel', ar: 'رويال أوك 37 ملم ستيل أوتوماتيك', specs: 'Calibre 5900 • Iconic Octagon', priceSAR: 192000, shape: 'watch-octagonal', palette: ['#3A4452','#13161B'] },
+                    { name: 'Royal Oak Mini 23mm', ar: 'رويال أوك ميني 23 ملم ذهب أصفر 2026', specs: 'Frosted Gold • High Jewelry Feel', priceSAR: 158000, shape: 'watch-octagonal', palette: ['#876D3A','#251E10'] }
+                ],
+                'Cartier': [
+                    { name: 'Panthère de Cartier Small', ar: 'بانتير دو كارتييه سمول ذهب أصفر', specs: '18k Yellow Gold • Iconic Link', priceSAR: 96500, shape: 'watch-tank', palette: ['#8A6F3A','#261E10'] },
+                    { name: 'Baignoire Bangle Gold', ar: 'بينوار بانجل سوار ذهب أصفر صلب', specs: 'Mini Model • 2026 Most Coveted', priceSAR: 58500, shape: 'watch-tank', palette: ['#826736','#241C0F'] },
+                    { name: 'Tank Louis Cartier Small', ar: 'تانك لويس كارتييه جلد تمساح فاخر', specs: '18k Rose Gold • Sapphire Crown', priceSAR: 49800, shape: 'watch-tank', palette: ['#6E4D36','#211710'] }
+                ],
+                'Van Cleef & Arpels': [
+                    { name: 'Sweet Alhambra Watch', ar: 'ساعة سويت ألامبرا بعرق اللؤلؤ والذهب', specs: 'Mother-of-Pearl • Rose Gold', priceSAR: 36500, shape: 'watch-round', palette: ['#7D6654','#251E19'] },
+                    { name: 'Alhambra Guilloché Gold', ar: 'ألامبرا ميديم بنقشة غيوشيه ذهب أصفر', specs: '18k Yellow Gold • Interchangeable', priceSAR: 44500, shape: 'watch-round', palette: ['#8C7139','#261F10'] },
+                    { name: 'Charms Gold 32mm', ar: 'تشارمز 32 ملم بتعليقة البرسيم المتحركة', specs: 'Diamond Bezel • Swiss Quartz', priceSAR: 98000, shape: 'watch-round', palette: ['#7C6245','#241C14'] }
+                ],
+                'Bvlgari': [
+                    { name: 'Serpenti Tubogas Spiral', ar: 'سيربنتي توبوغاس لفة واحدة ذهب وستيل', specs: '18k Rose Gold & Steel • 35mm', priceSAR: 44500, shape: 'watch-tank', palette: ['#785845','#231A15'] },
+                    { name: 'Serpenti Seduttori Gold', ar: 'سيربنتي سيدوتوري ذهب وردي وألماس', specs: 'Hexagonal Scale Bracelet • 33mm', priceSAR: 118000, shape: 'watch-tank', palette: ['#846247','#261C14'] },
+                    { name: 'Bvlgari Bvlgari Lady 33mm', ar: 'بولغاري ليدي 33 ملم بشعار محفور', specs: 'Mother-of-Pearl & Diamond Indexes', priceSAR: 32500, shape: 'watch-round', palette: ['#5A5048','#1C1916'] }
+                ],
+                'Omega': [
+                    { name: 'Constellation 29mm Sedna', ar: 'كونستليشن 29 ملم ذهب سيدنا وستيل', specs: 'Co-Axial Master Chronometer', priceSAR: 42500, shape: 'watch-round', palette: ['#755947','#231B16'] },
+                    { name: 'De Ville Trésor 36mm', ar: 'دو فيل تريزور 36 ملم بإطار ألماس', specs: 'Curved Diamond Paving • Moonshine', priceSAR: 38500, shape: 'watch-round', palette: ['#4A5463','#171A1F'] },
+                    { name: 'Aqua Terra Shades 34mm', ar: 'أكوا تيرا شيدز 34 ملم ميناء لؤلؤي', specs: '150m • Master Chronometer', priceSAR: 29500, shape: 'watch-round', palette: ['#5A665E','#1C201D'] }
+                ],
+                'Chopard': [
+                    { name: 'Happy Sport 33mm', ar: 'هابي سبورت 33 ملم بألماسات متحركة', specs: '5 Dancing Diamonds • Rose Gold/Steel', priceSAR: 48500, shape: 'watch-round', palette: ['#7B5C49','#241B16'] },
+                    { name: 'Happy Diamonds Icons 26mm', ar: 'هابي دايموندز أيكونز ذهب وردي', specs: '18k Ethical Rose Gold • 5 Diamonds', priceSAR: 69000, shape: 'watch-round', palette: ['#84654A','#261D15'] },
+                    { name: 'Alpine Eagle 36mm', ar: 'ألباين إيغل 36 ملم بإطار ألماس', specs: 'Lucent Steel • Iris-Inspired Dial', priceSAR: 72000, shape: 'watch-round', palette: ['#4A5666','#171B20'] }
+                ],
+                'Piaget': [
+                    { name: 'Limelight Gala 32mm', ar: 'لايملايت غالا 32 ملم ذهب وردي وألماس', specs: 'Asymmetric Lugs • Milanese Mesh', priceSAR: 158000, shape: 'watch-round', palette: ['#826149','#261C15'] },
+                    { name: 'Possession 29mm Bezel', ar: 'بوزيشن 29 ملم بإطار دوار مرصع', specs: 'Turning Diamond Bezel • Rose Gold', priceSAR: 74000, shape: 'watch-round', palette: ['#7A5A46','#241A14'] },
+                    { name: 'Polo Date 36mm', ar: 'بياجيه بولو ديت 36 ملم أوتوماتيك', specs: 'Cushion Dial • Diamond Set', priceSAR: 88000, shape: 'watch-octagonal', palette: ['#435264','#151A20'] }
+                ],
+                'Breguet': [
+                    { name: 'Reine de Naples 8918', ar: 'رين دو نابولي البيضاوية بالذهب الوردي', specs: '117 Diamonds • Mother-of-Pearl', priceSAR: 162000, shape: 'watch-tank', palette: ['#7E5E49','#251B15'] },
+                    { name: 'Classique 8068 Automatic', ar: 'كلاسيك 8068 بميناء عرق اللؤلؤ', specs: '64 Diamonds • Quick-Change Strap', priceSAR: 118000, shape: 'watch-round', palette: ['#5C5248','#1C1916'] },
+                    { name: 'Marine Dame 9518', ar: 'مارين دام 9518 بإطار ألماس وميناء أزرق', specs: 'Self-Winding • 33.8mm', priceSAR: 96000, shape: 'watch-round', palette: ['#354A62','#111820'] }
+                ],
+                'Jaeger-LeCoultre': [
+                    { name: 'Reverso Classic Duetto', ar: 'ريفيرسو كلاسيك دويتو بوجهين للنهار والليل', specs: 'Reversible Case • Diamond Set', priceSAR: 64500, shape: 'watch-tank', palette: ['#5D534A','#1D1A17'] },
+                    { name: 'Rendez-Vous Night & Day', ar: 'رانديفو نايت آند داي 34 ملم', specs: 'Automatic • 60 Brilliant Diamonds', priceSAR: 82000, shape: 'watch-round', palette: ['#7B5E4B','#241C16'] },
+                    { name: 'Reverso One Cordonnet', ar: 'ريفيرسو وان كوردونيه ذهب وردي', specs: 'Art Deco Elegance • Haute Horlogerie', priceSAR: 78500, shape: 'watch-tank', palette: ['#7C5D46','#241B14'] }
+                ],
+                'Vacheron Constantin': [
+                    { name: 'Overseas Self-Winding 34.5', ar: 'أوفرسيز 34.5 ملم بأحزمة قابلة للتبديل', specs: '3 Interchangeable Straps • Geneva', priceSAR: 118000, shape: 'watch-octagonal', palette: ['#364A61','#111820'] },
+                    { name: 'Égérie Moon Phase 37mm', ar: 'إيجيري مون فيز 37 ملم بطيات حريرية', specs: '58 Diamonds • Pink Gold', priceSAR: 146000, shape: 'watch-round', palette: ['#7D5E4C','#251C16'] },
+                    { name: 'Patrimony 36mm Gold', ar: 'باتريموني 36 ملم ذهب وردي كلاسيكي', specs: 'Ultra-Thin • Geneva Hallmark', priceSAR: 132000, shape: 'watch-round', palette: ['#806443','#251D13'] }
+                ],
+                'Richard Mille': [
+                    { name: 'RM 07-01 Automatic Gold', ar: 'آر إم 07-01 ذهب وردي بتصميم برميلي', specs: 'In-House Calibre CRMA2 • Collector', priceSAR: 920000, shape: 'watch-tank', palette: ['#7E5A44','#251A14'] },
+                    { name: 'RM 037 Automatic Gem-Set', ar: 'آر إم 037 مرصع بالألماس والذهب', specs: 'Skeletonized Automatic • Rare', priceSAR: 1150000, shape: 'watch-tank', palette: ['#4A4846','#171615'] },
+                    { name: 'RM 07-04 Automatic Sport', ar: 'آر إم 07-04 سبورت خفيفة الوزن للغاية', specs: 'Quartz TPT® • 36g Ultra-Light', priceSAR: 880000, shape: 'watch-tank', palette: ['#4A545E','#171A1D'] }
+                ],
+                'Tiffany & Co.': [
+                    { name: 'Tiffany Eternity 28mm', ar: 'تيفاني إيتيرنيتي 28 ملم بمؤشرات ألماس', specs: '12 Different Diamond Cuts • Gold', priceSAR: 112000, shape: 'watch-round', palette: ['#3E6E6C','#142423'] },
+                    { name: 'Atlas 2-Hand 29mm', ar: 'أطلس 29 ملم بأرقام رومانية بارزة', specs: '18k Rose Gold • Tiffany Blue Dial', priceSAR: 54000, shape: 'watch-round', palette: ['#487573','#172625'] },
+                    { name: 'Tiffany East West Mini', ar: 'إيست ويست ميني بميناء أفقي مميز', specs: 'Double-Wrap Calfskin Strap', priceSAR: 26500, shape: 'watch-tank', palette: ['#3F6766','#142121'] }
+                ],
+                'Hermès Watches': [
+                    { name: 'Heure H Small 25mm Gold', ar: 'ساعة أور إتش سمول بإطار H الذهبي', specs: 'Gold-Plated • Barenia Calf Strap', priceSAR: 16800, shape: 'watch-tank', palette: ['#7B5230','#271A0F'] },
+                    { name: 'Cape Cod Double Tour', ar: 'كيب كود بسوار جلدي مزدوج اللفة', specs: 'Double Tour Strap • Swiss Made', priceSAR: 18500, shape: 'watch-tank', palette: ['#6A4B34','#221810'] },
+                    { name: 'Nantucket Mini Diamonds', ar: 'نانتوكيت ميني مرصعة بالألماس', specs: 'Anchor Chain Design • 17x23mm', priceSAR: 28900, shape: 'watch-tank', palette: ['#4A4846','#171615'] }
+                ],
+                'Panerai': [
+                    { name: 'Luminor Due 38mm Goldtech', ar: 'لومينور ديو 38 ملم ذهب غولدتك', specs: 'Automatic P.900 • Ivory Sunburst', priceSAR: 84000, shape: 'watch-octagonal', palette: ['#7C5B44','#251B14'] },
+                    { name: 'Luminor Due Piccolo 38mm', ar: 'لومينور ديو بيكولو 38 ملم ستيل', specs: 'Quick-Release Alligator Strap', priceSAR: 32500, shape: 'watch-octagonal', palette: ['#3C4959','#13171C'] },
+                    { name: 'Luminor Due Luna 38mm', ar: 'لومينور ديو لونا بمؤشر أطوار القمر', specs: 'Mother-of-Pearl Moon • Automatic', priceSAR: 43500, shape: 'watch-octagonal', palette: ['#58524C','#1C1A18'] }
+                ]
+            },
+            perfumes: {
+                'Creed': [
+                    { name: 'Aventus For Her 75ml', ar: 'أفينتوس فور هير أو دو بارفيوم', specs: '75ml • Fruity Floral Amber', priceSAR: 1480, shape: 'perfume-curved', palette: ['#7A6845','#251F14'] },
+                    { name: 'Carmina Eau de Parfum', ar: 'كارمينا بالكرز الأسود والورد والعنبر', specs: '75ml • Warm Woody Floral', priceSAR: 1550, shape: 'perfume-curved', palette: ['#7D1E34','#270910'] },
+                    { name: 'Queen of Silk 75ml', ar: 'كوين أوف سيلك — إصدار فاخر 2026', specs: '75ml • Osmanthus & Oud', priceSAR: 1620, shape: 'perfume-curved', palette: ['#5A2E46','#1C0E16'] }
+                ],
+                'Roja Parfums': [
+                    { name: 'Elixir Pour Femme 100ml', ar: 'إلكسير بور فيم إيسنس دو بارفيوم', specs: '100ml • Rose, Raspberry & Vanilla', priceSAR: 1650, shape: 'perfume-square', palette: ['#822638','#290C11'] },
+                    { name: 'Aoud Parfum 100ml', ar: 'عود بارفيوم بغطاء مرصع بالكريستال', specs: '100ml • Pure Parfum • Iconic', priceSAR: 3450, shape: 'perfume-square', palette: ['#6E522C','#22190D'] },
+                    { name: 'Diaghilev Parfum 100ml', ar: 'دياغيليف بارفيوم من أندر إبداعات روجا', specs: '100ml • Chypre Masterpiece', priceSAR: 4350, shape: 'perfume-square', palette: ['#7A6234','#261E10'] }
+                ],
+                'Tom Ford': [
+                    { name: 'Lost Cherry 50ml', ar: 'لوست شيري برايف بليند بالكرز واللوز', specs: '50ml • Private Blend EDP', priceSAR: 1550, shape: 'perfume-tall', palette: ['#7E1B28','#27080C'] },
+                    { name: 'Oud Wood 100ml', ar: 'عود وود برايف بليند الكلاسيكي', specs: '100ml • Rare Oud & Sandalwood', priceSAR: 1790, shape: 'perfume-tall', palette: ['#45362B','#16110E'] },
+                    { name: 'Vanilla Sex 50ml', ar: 'فانيلا سيكس برايف بليند الفاخر', specs: '50ml • Vanilla Tincture & Sandalwood', priceSAR: 1580, shape: 'perfume-tall', palette: ['#7B6448','#261F16'] }
+                ],
+                'Maison Francis Kurkdjian': [
+                    { name: 'Baccarat Rouge 540 Extrait', ar: 'باكارات روج 540 إكستريت دو بارفيوم', specs: '70ml • Saffron, Almond & Ambergris', priceSAR: 1950, shape: 'perfume-square', palette: ['#8C1D24','#2E090C'] },
+                    { name: 'Oud Satin Mood Extrait', ar: 'عود ساتان مود إكستريت بالورد والعود', specs: '70ml • Damask Rose & Laotian Oud', priceSAR: 1890, shape: 'perfume-square', palette: ['#2C3654','#0E111B'] },
+                    { name: 'Gentle Fluidity Gold 70ml', ar: 'جنتل فلويديتي غولد بالفانيلا والعنبر', specs: '70ml • Eau de Parfum', priceSAR: 1120, shape: 'perfume-square', palette: ['#7B633A','#261E12'] }
+                ],
+                'Parfums de Marly': [
+                    { name: 'Delina Exclusif 75ml', ar: 'ديلينا إكسكلوسيف بالورد التركي والفانيلا', specs: '75ml • Pure Parfum Essence', priceSAR: 1480, shape: 'perfume-curved', palette: ['#85535C','#2B1A1D'] },
+                    { name: 'Valaya Eau de Parfum 75ml', ar: 'فالايا بنفحات المسك الأبيض والخوخ', specs: '75ml • Radiant Musky Floral', priceSAR: 1450, shape: 'perfume-curved', palette: ['#756D62','#25221E'] },
+                    { name: 'Oriana Eau de Parfum 75ml', ar: 'أوريانا بزهر البرتقال والمارشميلو', specs: '75ml • Gourmand Floral', priceSAR: 1420, shape: 'perfume-curved', palette: ['#803454','#29101B'] }
+                ],
+                'Xerjoff': [
+                    { name: 'Erba Pura 100ml', ar: 'إيربا بورا بعبوة مخملية فاخرة', specs: '100ml • Sicilian Citrus & Amber', priceSAR: 1180, shape: 'perfume-curved', palette: ['#35656E','#112023'] },
+                    { name: 'Naxos XJ 1861 100ml', ar: 'ناكسوس بالعسل واللافندر والتبغ', specs: '100ml • Italian Heritage', priceSAR: 1220, shape: 'perfume-curved', palette: ['#7B6034','#261E10'] },
+                    { name: 'La Capitale 50ml', ar: 'لا كابيتال بالفراولة والجلد والعنبر', specs: '50ml • Velvet Collection', priceSAR: 1150, shape: 'perfume-curved', palette: ['#7D222B','#280B0E'] }
+                ],
+                'Kilian Paris': [
+                    { name: "Love, Don't Be Shy 50ml", ar: 'لاف دونت بي شاي بزهر البرتقال والفانيلا', specs: '50ml • Refillable Iconic Flacon', priceSAR: 1190, shape: 'perfume-square', palette: ['#7A6856','#26201B'] },
+                    { name: "Angels' Share 50ml", ar: 'أنجلز شير بالقرفة والتونكا والبلوط', specs: '50ml • The Liquors Crystal Glass', priceSAR: 1150, shape: 'perfume-square', palette: ['#784B28','#25170C'] },
+                    { name: 'Good Girl Gone Bad 50ml', ar: 'غود غيرل غون باد بالياسمين ومسك الروم', specs: '50ml • Narcotics Collection', priceSAR: 1190, shape: 'perfume-square', palette: ['#7A6E5A','#26221C'] }
+                ],
+                'Dior Privée': [
+                    { name: 'Gris Dior 125ml', ar: 'غري ديور من مجموعة لا كوليكسيون بريفيه', specs: '125ml • Chypre Rose & Oakmoss', priceSAR: 1450, shape: 'perfume-tall', palette: ['#60575A','#1E1B1C'] },
+                    { name: 'Oud Ispahan 125ml', ar: 'عود أصفهان بالورد الدمشقي والعود', specs: '125ml • Oriental Floral Icon', priceSAR: 1450, shape: 'perfume-tall', palette: ['#6B4A34','#221710'] },
+                    { name: 'Ambre Nuit 125ml', ar: 'عنبر نوي بالعنبر والبرغموت والورد', specs: '125ml • La Collection Privée', priceSAR: 1450, shape: 'perfume-tall', palette: ['#785B38','#251C11'] }
+                ],
+                'Chanel Les Exclusifs': [
+                    { name: 'Coromandel 200ml', ar: 'كورومانديل بالباتشولي والعنبر واللبان', specs: '200ml • Les Exclusifs de Chanel', priceSAR: 2150, shape: 'perfume-tall', palette: ['#6B5133','#221910'] },
+                    { name: 'Comète Eau de Parfum 200ml', ar: 'كوميت بزهر الكرز والسوسن البودري', specs: '200ml • Boutique Exclusive', priceSAR: 2150, shape: 'perfume-tall', palette: ['#6F6358','#231F1B'] },
+                    { name: 'Sycomore 200ml', ar: 'سيكومور بنجيل الهند والأخشاب النبيلة', specs: '200ml • Woody Masterpiece', priceSAR: 2150, shape: 'perfume-tall', palette: ['#5A4D38','#1C1811'] }
+                ],
+                "Guerlain L'Art & La Matière": [
+                    { name: 'Spiritueuse Double Vanille', ar: 'سبيريتويز دبل فانيلا من بوتيك غيرلان', specs: '100ml • Smoky Amber Vanilla', priceSAR: 1750, shape: 'perfume-square', palette: ['#7B5A34','#261C10'] },
+                    { name: 'Angélique Noire 100ml', ar: 'أنجليك نوار بالفانيلا والأنجليكا الخضراء', specs: '100ml • Customizable Cap', priceSAR: 1750, shape: 'perfume-square', palette: ['#4C5942','#181C15'] },
+                    { name: 'Oud Nude 100ml', ar: 'عود نيود باللوز الأبيض والعود الناعم', specs: '100ml • Soft Woody Amber', priceSAR: 1750, shape: 'perfume-square', palette: ['#6E5643','#231B15'] }
+                ],
+                'Amouage': [
+                    { name: 'Guidance Eau de Parfum', ar: 'غيدنس بالكمثرى والبندق واللبان العماني', specs: '100ml • Quentin Bisch Signature', priceSAR: 1580, shape: 'perfume-curved', palette: ['#7D5858','#281C1C'] },
+                    { name: 'Guidance 46 Extrait', ar: 'غيدنس 46 إكستريت بتركيز استثنائي', specs: '100ml • 46% Perfume Oil', priceSAR: 2180, shape: 'perfume-curved', palette: ['#844F54','#2A191A'] },
+                    { name: 'Reflection Woman 100ml', ar: 'ريفليكشن وومان بالزهور البيضاء', specs: '100ml • Fresh Floral Luxury', priceSAR: 1450, shape: 'perfume-curved', palette: ['#5A665C','#1C201D'] }
+                ],
+                'Initio': [
+                    { name: 'Atomic Rose 90ml', ar: 'أتوميك روز بالورد البلغاري والفانيلا', specs: '90ml • Carnal Blends EDP', priceSAR: 1380, shape: 'perfume-square', palette: ['#6B2B45','#220E16'] },
+                    { name: 'Oud for Greatness 90ml', ar: 'عود فور غريتنس بالزعفران والعود الطبيعي', specs: '90ml • Black Gold Flacon', priceSAR: 1620, shape: 'perfume-square', palette: ['#3D3428','#14110D'] },
+                    { name: 'Musk Therapy 90ml', ar: 'ماسك ثيرابي بالمسك الأبيض وخشب الصندل', specs: '90ml • Hedonist Extrait', priceSAR: 1450, shape: 'perfume-square', palette: ['#736B60','#24211E'] }
+                ],
+                'Clive Christian': [
+                    { name: 'No. 1 Feminine 50ml', ar: 'كلايف كريستيان رقم 1 بغطاء التاج الذهبي', specs: '50ml • Original Collection • 20% Oil', priceSAR: 3250, shape: 'perfume-tall', palette: ['#876D3A','#2A2212'] },
+                    { name: 'Blonde Amber 50ml', ar: 'بلوند أمبر بالعنبر الدافئ والياسمين', specs: '50ml • Noble Collection • 25% Oil', priceSAR: 2350, shape: 'perfume-tall', palette: ['#78522E','#25190E'] },
+                    { name: 'Town & Country 50ml', ar: 'تاون آند كانتري بالميرمية والعنبر الرمادي', specs: '50ml • Crown Collection', priceSAR: 2250, shape: 'perfume-tall', palette: ['#7C222B','#270B0E'] }
+                ],
+                'Louis Vuitton Perfumes': [
+                    { name: 'Ombre Nomade 100ml', ar: 'أومبري نوماد بالعود والجلد والورد', specs: '100ml • Boutique Exclusive', priceSAR: 1750, shape: 'perfume-tall', palette: ['#4A3428','#17100D'] },
+                    { name: 'Attrape-Rêves 100ml', ar: 'أتراب ريف بالفاوانيا والكاكاو والليتشي', specs: '100ml • Jacques Cavallier', priceSAR: 1420, shape: 'perfume-tall', palette: ['#7A4C55','#27181B'] },
+                    { name: 'Symphony Extrait 100ml', ar: 'سيمفوني إكستريت بغطاء فرانك جيري المنحوت', specs: '100ml • Les Extraits Collection', priceSAR: 2550, shape: 'perfume-tall', palette: ['#6D5E4A','#221E17'] }
+                ],
+                'Sospiro': [
+                    { name: 'Vibrato Eau de Parfum', ar: 'فيبراتو بالزنجبيل والجريب فروت والمسك', specs: '100ml • Velvet Flacon', priceSAR: 1290, shape: 'perfume-curved', palette: ['#3A596E','#121C23'] },
+                    { name: 'Erba Pura Magica 100ml', ar: 'إيربا بورا ماجيكا بلمسة فاكهية دافئة', specs: '100ml • Italian Niche', priceSAR: 1320, shape: 'perfume-curved', palette: ['#3E635A','#131F1C'] },
+                    { name: 'Dolce Melodia 100ml', ar: 'دولتشي ميلوديا بالزعفران والياسمين والفانيلا', specs: '100ml • Velvet Orange Bottle', priceSAR: 1260, shape: 'perfume-curved', palette: ['#7E4D2D','#28180E'] }
+                ],
+                'Frederic Malle': [
+                    { name: 'Portrait of a Lady 100ml', ar: 'بورتريه أوف أ ليدي بـ 400 وردة تركية', specs: '100ml • Dominique Ropion Icon', priceSAR: 1680, shape: 'perfume-tall', palette: ['#6E1E2B','#23090E'] },
+                    { name: 'Promise 100ml', ar: 'بروميس من مجموعة Desert Gems', specs: '100ml • Rose, Apple & Cypriol', priceSAR: 1790, shape: 'perfume-tall', palette: ['#654B34','#201810'] },
+                    { name: 'Musc Ravageur 100ml', ar: 'ماسك رافاجور بالعنبر والفانيلا والمسك', specs: '100ml • Maurice Roucel', priceSAR: 1450, shape: 'perfume-tall', palette: ['#5C4634','#1D1610'] }
+                ]
+            }
+        };
+
+        /* جلب كتالوج البراند لعام 2026 مع حساب سعر الدولار تلقائياً */
+        function getBrandCatalog2026(deptKey, brandName) {
+            const deptCatalog = BRAND_CATALOGS_2026[deptKey] || {};
+            const list = deptCatalog[brandName];
+            if (list && list.length) {
+                return list.map((m, i) => ({
+                    ...m,
+                    id: `${deptKey}-${brandName.toLowerCase().replace(/[^a-z0-9]/g, '')}-${i + 1}`,
+                    priceUSD: m.priceUSD || Math.round(m.priceSAR / 3.75),
+                    image: m.image || getProductImagePath(deptKey, brandName, m.name)
+                }));
+            }
+            const basePrice = deptKey === 'watches' ? 48000 : deptKey === 'bags' ? 24000 : deptKey === 'shoes' ? 4200 : deptKey === 'perfumes' ? 1450 : 380;
+            const label = deptKey === 'bags' ? 'حقيبة' : deptKey === 'watches' ? 'ساعة' : deptKey === 'shoes' ? 'حذاء' : deptKey === 'perfumes' ? 'عطر' : 'مستحضر';
+            return [
+                { id: `${deptKey}-sig-1`, name: `${brandName} Signature 2026`, ar: `${label} ${brandName} الأيقونية — إصدار 2026`, specs: 'إصدار البوتيك الرسمي • متوفر بالطلب', priceSAR: basePrice, priceUSD: Math.round(basePrice / 3.75), shape: deptKey, palette: ['#4A3525','#141210'], image: getProductImagePath(deptKey, brandName, `${brandName} Signature 2026`) },
+                { id: `${deptKey}-sig-2`, name: `${brandName} Classic Edition`, ar: `${label} ${brandName} كلاسيك فاخر`, specs: 'كامل الملحقات والفاتورة الأصلية', priceSAR: Math.round(basePrice * 1.18), priceUSD: Math.round((basePrice * 1.18) / 3.75), shape: deptKey, palette: ['#262320','#0F0E0D'], image: getProductImagePath(deptKey, brandName, `${brandName} Classic Edition`) },
+                { id: `${deptKey}-sig-3`, name: `${brandName} Limited Ivory`, ar: `${label} ${brandName} إصدار خاص عاجي`, specs: 'نسخة محدودة 2026', priceSAR: Math.round(basePrice * 1.32), priceUSD: Math.round((basePrice * 1.32) / 3.75), shape: deptKey, palette: ['#5A4728','#1A1610'], image: getProductImagePath(deptKey, brandName, `${brandName} Limited Ivory`) }
+            ];
+        }
+
+        /* 4. رسومات Vector SVG المخصصة للأقسام الخمسة العمودية */
+        function generateDepartmentCardArtSVG(deptKey) {
+            if (deptKey === 'bags') {
+                return `<svg viewBox="0 0 220 220" class="w-44 h-44 mx-auto" aria-hidden="true">
+                    <defs>
+                        <radialGradient id="haloBags" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#C5A059" stop-opacity="0.22"/>
+                            <stop offset="70%" stop-color="#7B5230" stop-opacity="0.08"/>
+                            <stop offset="100%" stop-color="#0B0B0B" stop-opacity="0"/>
+                        </radialGradient>
+                        <linearGradient id="bagGrad" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#8A5C36"/>
+                            <stop offset="55%" stop-color="#5B3A1F"/>
+                            <stop offset="100%" stop-color="#2D1B0E"/>
+                        </linearGradient>
+                    </defs>
+                    <circle cx="110" cy="110" r="94" fill="url(#haloBags)"/>
+                    <ellipse cx="110" cy="190" rx="56" ry="5" fill="rgba(0,0,0,0.55)"/>
+                    <path d="M80 88 C80 46, 140 46, 140 88" fill="none" stroke="#A67449" stroke-width="5.5" stroke-linecap="round"/>
+                    <path d="M88 88 C88 57, 132 57, 132 88" fill="none" stroke="#5B3A1F" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M58 92 L162 92 L174 173 C175 180 169 186 162 186 L58 186 C51 186 45 180 46 173 Z" fill="url(#bagGrad)" stroke="#C5A059" stroke-opacity="0.55" stroke-width="1.4"/>
+                    <path d="M58 92 L162 92 L152 122 L68 122 Z" fill="#3D2413" opacity="0.72"/>
+                    <line x1="62" y1="118" x2="158" y2="118" stroke="#C5A059" stroke-opacity="0.45" stroke-width="1.2"/>
+                    <rect x="98" y="110" width="24" height="19" rx="2.5" fill="#C5A059"/>
+                    <rect x="102" y="114" width="16" height="11" rx="1" fill="#DEC284" opacity="0.45"/>
+                    <circle cx="110" cy="119.5" r="2.6" fill="#141414"/>
+                    <line x1="140" y1="92" x2="140" y2="145" stroke="#B68557" stroke-width="1.4"/>
+                    <path d="M134 145 L146 145 L149 164 L131 164 Z" fill="#6F4729" stroke="#C5A059" stroke-opacity="0.4" stroke-width="0.9"/>
+                </svg>`;
+            }
+            if (deptKey === 'makeup') {
+                return `<svg viewBox="0 0 220 220" class="w-44 h-44 mx-auto" aria-hidden="true">
+                    <defs>
+                        <radialGradient id="haloMakeup" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#A62B3F" stop-opacity="0.22"/>
+                            <stop offset="70%" stop-color="#C5A059" stop-opacity="0.06"/>
+                            <stop offset="100%" stop-color="#0B0B0B" stop-opacity="0"/>
+                        </radialGradient>
+                        <linearGradient id="lipGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#BA2F46"/>
+                            <stop offset="55%" stop-color="#851A2B"/>
+                            <stop offset="100%" stop-color="#4D0E18"/>
+                        </linearGradient>
+                        <linearGradient id="goldTube" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#9A7C42"/>
+                            <stop offset="45%" stop-color="#DEC284"/>
+                            <stop offset="100%" stop-color="#8A6C35"/>
+                        </linearGradient>
+                    </defs>
+                    <circle cx="110" cy="110" r="94" fill="url(#haloMakeup)"/>
+                    <ellipse cx="110" cy="190" rx="40" ry="4.5" fill="rgba(0,0,0,0.55)"/>
+                    <path d="M93 74 C93 62, 114 48, 127 52 L127 104 L93 104 Z" fill="url(#lipGrad)"/>
+                    <path d="M98 73 C103 63, 117 55, 124 56" fill="none" stroke="#E47A8B" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"/>
+                    <rect x="86" y="104" width="48" height="23" rx="2" fill="url(#goldTube)"/>
+                    <rect x="81" y="127" width="58" height="59" rx="3.5" fill="#171717" stroke="#C5A059" stroke-opacity="0.6" stroke-width="1.4"/>
+                    <line x1="81" y1="142" x2="139" y2="142" stroke="#C5A059" stroke-opacity="0.4" stroke-width="1"/>
+                    <line x1="110" y1="148" x2="110" y2="178" stroke="#C5A059" stroke-opacity="0.25" stroke-width="1"/>
+                </svg>`;
+            }
+            if (deptKey === 'shoes') {
+                return `<svg viewBox="0 0 220 220" class="w-44 h-44 mx-auto" aria-hidden="true">
+                    <defs>
+                        <radialGradient id="haloShoes" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#C5A059" stop-opacity="0.18"/>
+                            <stop offset="65%" stop-color="#B51E2B" stop-opacity="0.08"/>
+                            <stop offset="100%" stop-color="#0B0B0B" stop-opacity="0"/>
+                        </radialGradient>
+                        <linearGradient id="shoeGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#35302A"/>
+                            <stop offset="50%" stop-color="#1A1816"/>
+                            <stop offset="100%" stop-color="#0D0C0B"/>
+                        </linearGradient>
+                    </defs>
+                    <circle cx="110" cy="110" r="94" fill="url(#haloShoes)"/>
+                    <ellipse cx="114" cy="179" rx="70" ry="5.5" fill="rgba(0,0,0,0.55)"/>
+                    <!-- كعب سهرة كلاسيكي انسيابي بمقدمة مدببة ونعل أحمر فاخر -->
+                    <path d="M52 102 C48 111 50 124 55 135 L58 175 L64 175 L65 139 C76 135 94 149 118 162 C139 172 165 174 180 169 C187 166 188 160 180 155 C158 143 122 135 88 108 C76 98 59 93 52 102 Z" fill="url(#shoeGrad)" stroke="#C5A059" stroke-opacity="0.65" stroke-width="1.4"/>
+                    <path d="M68 103 C84 117 110 135 136 144" fill="none" stroke="#DEC284" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
+                    <path d="M65 142 C82 141 102 157 122 166 C142 175 165 176 179 171" fill="none" stroke="#C81D2B" stroke-width="3.4" stroke-linecap="round"/>
+                </svg>`;
+            }
+            if (deptKey === 'watches') {
+                return `<svg viewBox="0 0 220 220" class="w-44 h-44 mx-auto" aria-hidden="true">
+                    <defs>
+                        <radialGradient id="haloWatches" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#DEC284" stop-opacity="0.22"/>
+                            <stop offset="70%" stop-color="#C5A059" stop-opacity="0.06"/>
+                            <stop offset="100%" stop-color="#0B0B0B" stop-opacity="0"/>
+                        </radialGradient>
+                        <linearGradient id="watchBezel" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#DEC284"/>
+                            <stop offset="50%" stop-color="#C5A059"/>
+                            <stop offset="100%" stop-color="#8A6A32"/>
+                        </linearGradient>
+                    </defs>
+                    <circle cx="110" cy="110" r="94" fill="url(#haloWatches)"/>
+                    <rect x="91" y="30" width="38" height="42" rx="3" fill="#24211C" stroke="#C5A059" stroke-opacity="0.5"/>
+                    <line x1="103" y1="30" x2="103" y2="72" stroke="#C5A059" stroke-opacity="0.3"/>
+                    <line x1="117" y1="30" x2="117" y2="72" stroke="#C5A059" stroke-opacity="0.3"/>
+                    <rect x="91" y="148" width="38" height="42" rx="3" fill="#24211C" stroke="#C5A059" stroke-opacity="0.5"/>
+                    <line x1="103" y1="148" x2="103" y2="190" stroke="#C5A059" stroke-opacity="0.3"/>
+                    <line x1="117" y1="148" x2="117" y2="190" stroke="#C5A059" stroke-opacity="0.3"/>
+                    <rect x="151" y="104" width="6" height="12" rx="1.5" fill="#C5A059"/>
+                    <circle cx="110" cy="110" r="44" fill="#181614" stroke="url(#watchBezel)" stroke-width="3"/>
+                    <circle cx="110" cy="110" r="36" fill="#0E0D0C" stroke="#DEC284" stroke-opacity="0.4"/>
+                    <line x1="110" y1="78" x2="110" y2="83" stroke="#DEC284" stroke-width="1.6"/>
+                    <line x1="110" y1="137" x2="110" y2="142" stroke="#DEC284" stroke-width="1.6"/>
+                    <line x1="78" y1="110" x2="83" y2="110" stroke="#DEC284" stroke-width="1.6"/>
+                    <line x1="137" y1="110" x2="142" y2="110" stroke="#DEC284" stroke-width="1.6"/>
+                    <line x1="110" y1="110" x2="110" y2="85" stroke="#DEC284" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="110" y1="110" x2="128" y2="120" stroke="#C5A059" stroke-width="1.7" stroke-linecap="round"/>
+                    <circle cx="110" cy="110" r="3" fill="#DEC284"/>
+                </svg>`;
+            }
+            return `<svg viewBox="0 0 220 220" class="w-44 h-44 mx-auto" aria-hidden="true">
+                <defs>
+                    <radialGradient id="haloPerf" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#C5A059" stop-opacity="0.22"/>
+                        <stop offset="70%" stop-color="#8A6A32" stop-opacity="0.06"/>
+                        <stop offset="100%" stop-color="#0B0B0B" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="perfGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#4A381F"/>
+                        <stop offset="60%" stop-color="#281F12"/>
+                        <stop offset="100%" stop-color="#120F0B"/>
+                    </linearGradient>
+                </defs>
+                <circle cx="110" cy="110" r="94" fill="url(#haloPerf)"/>
+                <ellipse cx="110" cy="190" rx="48" ry="4.5" fill="rgba(0,0,0,0.55)"/>
+                <rect x="94" y="40" width="32" height="25" rx="2.5" fill="#C5A059"/>
+                <rect x="98" y="44" width="8" height="17" rx="1" fill="#DEC284" opacity="0.45"/>
+                <rect x="102" y="65" width="16" height="12" fill="#DEC284"/>
+                <rect x="64" y="77" width="92" height="108" rx="9" fill="url(#perfGrad)" stroke="#C5A059" stroke-opacity="0.65" stroke-width="1.5"/>
+                <rect x="70" y="83" width="80" height="96" rx="6" fill="none" stroke="#DEC284" stroke-opacity="0.2"/>
+                <rect x="82" y="106" width="56" height="44" rx="2" fill="#100F0D" stroke="#C5A059" stroke-opacity="0.55"/>
+                <text x="110" y="126" text-anchor="middle" fill="#DEC284" font-size="8.5" letter-spacing="2" font-family="Montserrat, sans-serif">ENTIQA</text>
+                <text x="110" y="139" text-anchor="middle" fill="#C5A059" font-size="6" letter-spacing="1.5" font-family="Montserrat, sans-serif">PARFUM</text>
+            </svg>`;
+        }
+
+        /* 5. شعارات مونوغرام/أحرف فاخرة مخصصة لكل دار من الـ 16 دار حقائب */
+        function getBagBrandOfficialLogoSVG(brand) {
+            const monograms = {
+                'Hermès': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="2" fill="none" stroke="#C5A059" stroke-opacity="0.5"/><text x="24" y="31" text-anchor="middle" fill="#DEC284" font-family="Georgia,serif" font-size="22" font-weight="500">H</text></svg>`,
+                'Chanel': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><circle cx="19" cy="24" r="10" fill="none" stroke="#DEC284" stroke-width="2.2" stroke-dasharray="48 16" stroke-dashoffset="8"/><circle cx="29" cy="24" r="10" fill="none" stroke="#C5A059" stroke-width="2.2" stroke-dasharray="48 16" stroke-dashoffset="-24"/></svg>`,
+                'Louis Vuitton': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><text x="19" y="31" text-anchor="middle" fill="#DEC284" font-family="Georgia,serif" font-size="20">L</text><text x="28" y="29" text-anchor="middle" fill="#C5A059" font-family="Georgia,serif" font-size="19">V</text></svg>`,
+                'Dior': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><ellipse cx="24" cy="24" rx="18" ry="13" fill="none" stroke="#C5A059" stroke-opacity="0.5"/><text x="24" y="29" text-anchor="middle" fill="#DEC284" font-family="Georgia,serif" font-size="15" letter-spacing="1">CD</text></svg>`,
+                'Gucci': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><text x="18" y="30" text-anchor="middle" fill="#DEC284" font-family="Georgia,serif" font-size="18">G</text><text x="30" y="30" text-anchor="middle" fill="#C5A059" font-family="Georgia,serif" font-size="18">G</text></svg>`,
+                'Prada': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><polygon points="8,11 40,11 24,39" fill="none" stroke="#DEC284" stroke-width="1.6"/><text x="24" y="22" text-anchor="middle" fill="#C5A059" font-family="Montserrat,sans-serif" font-size="6.5" letter-spacing="0.8">PRADA</text></svg>`,
+                'Saint Laurent': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><text x="24" y="19" text-anchor="middle" fill="#DEC284" font-family="Georgia,serif" font-size="13">Y</text><text x="24" y="29" text-anchor="middle" fill="#C5A059" font-family="Georgia,serif" font-size="13">S</text><text x="24" y="39" text-anchor="middle" fill="#DEC284" font-family="Georgia,serif" font-size="13">L</text></svg>`,
+                'Bottega Veneta': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><polygon points="24,6 42,24 24,42 6,24" fill="none" stroke="#C5A059" stroke-opacity="0.6" stroke-width="1.4"/><text x="24" y="28" text-anchor="middle" fill="#DEC284" font-family="Georgia,serif" font-size="13" letter-spacing="1">BV</text></svg>`,
+                'Celine': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><circle cx="24" cy="24" r="16" fill="none" stroke="#C5A059" stroke-opacity="0.5"/><text x="24" y="29" text-anchor="middle" fill="#DEC284" font-family="Georgia,serif" font-size="16" letter-spacing="1">C</text></svg>`,
+                'Fendi': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><rect x="8" y="8" width="32" height="32" fill="none" stroke="#C5A059" stroke-opacity="0.45"/><text x="19" y="30" text-anchor="middle" fill="#DEC284" font-family="Montserrat,sans-serif" font-size="16" font-weight="600">F</text><text x="29" y="30" text-anchor="middle" fill="#C5A059" font-family="Montserrat,sans-serif" font-size="16" font-weight="600" transform="rotate(180 29 24)">F</text></svg>`,
+                'Loewe': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><path d="M16 14 C22 14,22 22,16 22 M32 14 C26 14,26 22,32 22 M16 34 C22 34,22 26,16 26 M32 34 C26 34,26 26,32 26" fill="none" stroke="#DEC284" stroke-width="1.8" stroke-linecap="round"/><circle cx="24" cy="24" r="3" fill="none" stroke="#C5A059" stroke-width="1.3"/></svg>`,
+                'Goyard': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><path d="M12 16 L24 24 L36 16 M24 24 L24 38" fill="none" stroke="#DEC284" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="14" r="2" fill="#C5A059"/></svg>`,
+                'Balenciaga': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><text x="24" y="30" text-anchor="middle" fill="#DEC284" font-family="Montserrat,sans-serif" font-size="16" font-weight="600" letter-spacing="1">BB</text></svg>`,
+                'Miu Miu': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><text x="24" y="30" text-anchor="middle" fill="#DEC284" font-family="Georgia,serif" font-size="14" letter-spacing="1.5">MM</text></svg>`,
+                'Valentino': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><ellipse cx="24" cy="24" rx="17" ry="12" fill="none" stroke="#C5A059" stroke-width="1.5"/><text x="24" y="30" text-anchor="middle" fill="#DEC284" font-family="Georgia,serif" font-size="17">V</text></svg>`,
+                'Loro Piana': `<svg viewBox="0 0 48 48" class="w-8 h-8" aria-hidden="true"><path d="M12 12 H36 V26 C36 33 24 39 24 39 C24 39 12 33 12 26 Z" fill="none" stroke="#C5A059" stroke-opacity="0.6" stroke-width="1.4"/><text x="24" y="28" text-anchor="middle" fill="#DEC284" font-family="Georgia,serif" font-size="13" letter-spacing="1">LP</text></svg>`
+            };
+            if (monograms[brand]) return monograms[brand];
+            const initials = brand.split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase();
+            return `<span class="font-editorial text-sm tracking-[0.15em] text-champagneLight">${initials}</span>`;
+        }
+
+        /* 6. بطاقات Editorial Vector SVG مخصصة لكل براند وموديل (بدون أي صور عشوائية خارجية) */
+        function getProductSilhouetteSVG(deptKey, shape) {
+            const s = shape || deptKey;
+            if (s === 'birkin' || s === 'kelly' || s === 'lady' || s === 'tote' || s === 'bags') {
+                return `<svg viewBox="0 0 120 90" class="w-24 h-18 mx-auto opacity-95" aria-hidden="true">
+                    <path d="M44 32 C44 15, 76 15, 76 32" fill="none" stroke="#DEC284" stroke-width="2.4" stroke-linecap="round"/>
+                    <path d="${s === 'tote' ? 'M26 34 L94 34 L88 78 L32 78 Z' : 'M32 34 L88 34 L94 76 C94 79 91 81 88 81 L32 81 C29 81 26 79 26 76 Z'}" fill="rgba(11,11,11,0.42)" stroke="#C5A059" stroke-width="1.6"/>
+                    <line x1="34" y1="49" x2="86" y2="49" stroke="#C5A059" stroke-opacity="0.55" stroke-width="1"/>
+                    <rect x="54" y="45" width="12" height="9" rx="1.5" fill="#DEC284"/>
+                </svg>`;
+            }
+            if (s === 'flap' || s === 'hobo') {
+                return `<svg viewBox="0 0 120 90" class="w-24 h-18 mx-auto opacity-95" aria-hidden="true">
+                    <path d="M36 34 C36 14, 84 14, 84 34" fill="none" stroke="#DEC284" stroke-width="1.8" stroke-dasharray="3 2.5"/>
+                    <rect x="26" y="34" width="68" height="44" rx="${s === 'hobo' ? '16' : '4'}" fill="rgba(11,11,11,0.42)" stroke="#C5A059" stroke-width="1.6"/>
+                    <path d="M26 42 L60 58 L94 42" fill="none" stroke="#C5A059" stroke-opacity="0.65" stroke-width="1.2"/>
+                    <circle cx="60" cy="56" r="3.5" fill="#DEC284"/>
+                </svg>`;
+            }
+            if (s === 'watch-round' || s === 'watch-tank' || s === 'watch-octagonal' || s === 'watches') {
+                const face = s === 'watch-tank'
+                    ? `<rect x="44" y="25" width="32" height="40" rx="4" fill="rgba(11,11,11,0.55)" stroke="#DEC284" stroke-width="2"/>`
+                    : s === 'watch-octagonal'
+                    ? `<polygon points="50,25 70,25 80,35 80,55 70,65 50,65 40,55 40,35" fill="rgba(11,11,11,0.55)" stroke="#DEC284" stroke-width="2"/>`
+                    : `<circle cx="60" cy="45" r="21" fill="rgba(11,11,11,0.55)" stroke="#DEC284" stroke-width="2"/>`;
+                return `<svg viewBox="0 0 120 90" class="w-24 h-18 mx-auto opacity-95" aria-hidden="true">
+                    <rect x="51" y="7" width="18" height="19" rx="2" fill="rgba(197,160,89,0.2)" stroke="#C5A059" stroke-width="1.2"/>
+                    <rect x="51" y="64" width="18" height="19" rx="2" fill="rgba(197,160,89,0.2)" stroke="#C5A059" stroke-width="1.2"/>
+                    ${face}
+                    <line x1="60" y1="45" x2="60" y2="33" stroke="#DEC284" stroke-width="1.8" stroke-linecap="round"/>
+                    <line x1="60" y1="45" x2="69" y2="50" stroke="#C5A059" stroke-width="1.5" stroke-linecap="round"/>
+                    <circle cx="60" cy="45" r="2" fill="#DEC284"/>
+                </svg>`;
+            }
+            if (s === 'heel' || s === 'mule' || s === 'loafer' || s === 'shoes') {
+                if (s === 'loafer') {
+                    return `<svg viewBox="0 0 120 90" class="w-24 h-18 mx-auto opacity-95" aria-hidden="true">
+                        <path d="M22 52 C22 44 30 38 40 38 C46 46 62 46 72 42 C86 44 98 52 98 62 C98 67 92 70 84 70 L28 70 C24 70 22 66 22 62 Z" fill="rgba(11,11,11,0.48)" stroke="#DEC284" stroke-width="1.6"/>
+                        <path d="M52 45 H70" stroke="#C5A059" stroke-width="2.4" stroke-linecap="round"/>
+                    </svg>`;
+                }
+                return `<svg viewBox="0 0 120 90" class="w-24 h-18 mx-auto opacity-95" aria-hidden="true">
+                    <path d="M24 38 C22 44 24 52 28 58 L30 78 L34 78 L35 60 C42 57 54 66 68 72 C80 77 94 78 102 74 C106 72 106 68 100 65 C86 58 65 54 46 40 C39 34 29 32 24 38 Z" fill="rgba(11,11,11,0.5)" stroke="#DEC284" stroke-width="1.5"/>
+                    <path d="M35 62 C46 61 58 70 70 75 C82 79 94 79 101 76" fill="none" stroke="#C81D2B" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>`;
+            }
+            if (s === 'perfume-square' || s === 'perfume-tall' || s === 'perfume-curved' || s === 'perfumes') {
+                const body = s === 'perfume-tall'
+                    ? `<rect x="44" y="30" width="32" height="50" rx="5" fill="rgba(11,11,11,0.45)" stroke="#DEC284" stroke-width="1.6"/>`
+                    : s === 'perfume-curved'
+                    ? `<path d="M40 38 C40 30 80 30 80 38 L84 72 C84 78 78 80 60 80 C42 80 36 78 36 72 Z" fill="rgba(11,11,11,0.45)" stroke="#DEC284" stroke-width="1.6"/>`
+                    : `<rect x="36" y="32" width="48" height="48" rx="4" fill="rgba(11,11,11,0.45)" stroke="#DEC284" stroke-width="1.6"/>`;
+                return `<svg viewBox="0 0 120 90" class="w-24 h-18 mx-auto opacity-95" aria-hidden="true">
+                    <rect x="52" y="13" width="16" height="12" rx="1.5" fill="#C5A059"/>
+                    <rect x="56" y="25" width="8" height="6" fill="#DEC284"/>
+                    ${body}
+                    <rect x="48" y="46" width="24" height="18" rx="1" fill="none" stroke="#C5A059" stroke-opacity="0.7" stroke-width="1"/>
+                </svg>`;
+            }
+            /* الميك أب */
+            if (s === 'palette' || s === 'compact') {
+                return `<svg viewBox="0 0 120 90" class="w-24 h-18 mx-auto opacity-95" aria-hidden="true">
+                    <rect x="28" y="20" width="64" height="50" rx="${s === 'compact' ? '24' : '4'}" fill="rgba(11,11,11,0.48)" stroke="#DEC284" stroke-width="1.6"/>
+                    <circle cx="48" cy="45" r="9" fill="#C5A059" fill-opacity="0.28" stroke="#C5A059" stroke-width="1"/>
+                    <circle cx="72" cy="45" r="9" fill="#A62B3F" fill-opacity="0.35" stroke="#C5A059" stroke-width="1"/>
+                </svg>`;
+            }
+            return `<svg viewBox="0 0 120 90" class="w-24 h-18 mx-auto opacity-95" aria-hidden="true">
+                <path d="M52 24 C52 17 62 12 68 14 L68 38 L52 38 Z" fill="#A62B3F"/>
+                <rect x="49" y="38" width="22" height="12" fill="#DEC284"/>
+                <rect x="46" y="50" width="28" height="28" rx="2" fill="rgba(11,11,11,0.55)" stroke="#C5A059" stroke-width="1.5"/>
+            </svg>`;
+        }
+
+        function generateEditorialSVG(deptKey, brandName, shape, palette = ['#4A3728','#1A1410'], imagePath = '', modelName = '', eager = false) {
+            const altText = escapeHtml(modelName ? `${brandName} ${modelName}` : brandName);
+            const imgLayer = imagePath
+                ? `<img src="${escapeHtml(imagePath)}" alt="${altText}" loading="${eager ? 'eager' : 'lazy'}" decoding="async" onerror="this.onerror=null; this.remove();" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]">`
+                : '';
+            return `<div class="group relative w-full h-full flex flex-col items-center justify-center p-4 overflow-hidden select-none bg-matteBlack" style="background: radial-gradient(circle at 50% 30%, ${palette[0]} 0%, ${palette[1]} 85%);">
+                <div class="pointer-events-none absolute inset-2.5 border border-champagne/25"></div>
+                ${getProductSilhouetteSVG(deptKey, shape)}
+                <span class="font-editorial text-xs sm:text-sm tracking-[0.18em] text-pureWhite/95 uppercase text-center mt-1.5 px-2 leading-tight">${escapeHtml(brandName)}</span>
+                <div class="w-8 h-px bg-champagne/70 my-1.5"></div>
+                <span class="font-modern text-[8px] tracking-[0.24em] text-champagneLight/90 uppercase">EDITION • 2026</span>
+                ${imgLayer}
+                <div class="pointer-events-none absolute inset-0 ring-1 ring-inset ring-champagne/15"></div>
+            </div>`;
+        }
+
+        function escapeHtml(str) {
+            return String(str || '').replace(/[&<>"']/g, ch => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[ch]));
+        }
+
+        /* 7. تنسيق العملات والتحديث الفوري */
+        function formatPrice(sar, usd) {
+            return globalCurrency === 'SAR'
+                ? `${Number(sar || 0).toLocaleString('en-US')} ر.س`
+                : `$${Number(usd || 0).toLocaleString('en-US')}`;
+        }
+
+        function formatSecondaryPrice(sar, usd) {
+            return globalCurrency === 'SAR'
+                ? `$${Number(usd || 0).toLocaleString('en-US')}`
+                : `${Number(sar || 0).toLocaleString('en-US')} ر.س`;
+        }
+
+        function setGlobalCurrency(cur, silent = false) {
+            globalCurrency = cur === 'USD' ? 'USD' : 'SAR';
+            try { localStorage.setItem(CURRENCY_STORAGE_KEY, globalCurrency); } catch (e) {}
+
+            document.getElementById('btnSAR').className = globalCurrency === 'SAR'
+                ? 'px-2.5 sm:px-3 py-1.5 text-[11px] font-medium rounded-sm bg-champagne text-matteBlack transition-all'
+                : 'px-2.5 sm:px-3 py-1.5 text-[11px] font-light rounded-sm text-ivory/75 hover:text-ivory transition-all';
+            document.getElementById('btnUSD').className = globalCurrency === 'USD'
+                ? 'px-2.5 sm:px-3 py-1.5 text-[11px] font-medium rounded-sm bg-champagne text-matteBlack transition-all'
+                : 'px-2.5 sm:px-3 py-1.5 text-[11px] font-light rounded-sm text-ivory/75 hover:text-ivory transition-all';
+
+            renderNoufPicks();
+            if (!document.getElementById('viewModels').classList.contains('hidden')) renderModelsGrid();
+            renderCartDrawer();
+
+            if (activeQuickViewItem && !document.getElementById('quickViewModal').classList.contains('hidden')) {
+                document.getElementById('qvPrimaryPrice').textContent = formatPrice(activeQuickViewItem.priceSAR, activeQuickViewItem.priceUSD);
+                document.getElementById('qvSecondaryPrice').textContent = formatSecondaryPrice(activeQuickViewItem.priceSAR, activeQuickViewItem.priceUSD);
+            }
+            if (!silent) {
+                showToast(globalCurrency === 'SAR' ? 'تم التبديل إلى الريال السعودي (SAR)' : 'تم التبديل إلى الدولار الأمريكي (USD)');
+            }
+        }
+
+        /* 8. التنقل بين الصفحات */
+        function showView(name) {
+            ['viewHome','viewBrands','viewModels'].forEach(id => document.getElementById(id).classList.add('hidden'));
+            const targetId = name === 'brands' ? 'viewBrands' : name === 'models' ? 'viewModels' : 'viewHome';
+            const el = document.getElementById(targetId);
+            el.classList.remove('hidden');
+            el.classList.remove('view-animate');
+            void el.offsetWidth;
+            el.classList.add('view-animate');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function initDepartmentsView() {
+            const grid = document.getElementById('departmentsGrid');
+            grid.innerHTML = '';
+            Object.values(DEPARTMENTS_DATA).forEach(dept => {
+                const card = document.createElement('button');
+                card.type = 'button';
+                card.id = `dept-card-${dept.key}`;
+                card.onclick = () => openDepartment(dept.key);
+                card.className = 'dept-card group relative flex flex-col justify-between p-5 sm:p-6 min-h-[375px] w-full sm:w-[calc(50%-0.75rem)] md:w-[calc(33.333%-1rem)] xl:w-[calc(20%-1.2rem)] rounded-sm border border-ivory/15 bg-charcoal text-right overflow-hidden';
+                card.innerHTML = `
+                    <div class="flex items-center justify-between w-full gap-2">
+                        <span class="font-modern text-[9px] tracking-[0.24em] text-ivory/40 uppercase shrink-0">${dept.english}</span>
+                        <span class="text-[10px] text-champagneLight/80 whitespace-nowrap truncate">${dept.tagline}</span>
+                    </div>
+                    <div class="dept-svg-wrap flex-1 flex flex-col items-center justify-center py-3">
+                        ${generateDepartmentCardArtSVG(dept.key)}
+                    </div>
+                    <div class="pt-4 border-t border-ivory/10 w-full flex flex-col gap-2.5">
+                        <div class="flex items-center justify-between gap-2">
+                            <h2 class="text-xl sm:text-2xl font-light text-pureWhite leading-none whitespace-nowrap">${dept.arabic}</h2>
+                            <div class="w-7 h-0.5 bg-champagne shrink-0"></div>
+                        </div>
+                        <span class="text-[11px] text-champagneLight group-hover:-translate-x-1 transition-transform whitespace-nowrap">← تصفحي البراندات</span>
+                    </div>`;
+                grid.appendChild(card);
+            });
+        }
+
+        function renderDeptQuickTabs() {
+            const box = document.getElementById('deptQuickTabs');
+            box.innerHTML = '';
+            Object.values(DEPARTMENTS_DATA).forEach(dept => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.onclick = () => openDepartment(dept.key);
+                btn.className = dept.key === activeDeptKey
+                    ? 'px-4 py-2 rounded-sm bg-champagne text-matteBlack text-xs font-semibold shrink-0 transition-all'
+                    : 'px-4 py-2 rounded-sm border border-ivory/15 bg-charcoal text-ivory/75 hover:border-champagne/60 hover:text-pureWhite text-xs shrink-0 transition-all';
+                btn.textContent = `${dept.arabic} (${dept.brands.length})`;
+                box.appendChild(btn);
+            });
+        }
+
+        function openDepartment(deptKey) {
+            activeDeptKey = DEPARTMENTS_DATA[deptKey] ? deptKey : 'bags';
+            const dept = DEPARTMENTS_DATA[activeDeptKey];
+            document.getElementById('brandsViewTitle').textContent = `براندات قسم ${dept.arabic}`;
+            document.getElementById('brandsCountPill').textContent = `${dept.brands.length} MAISON`;
+            document.getElementById('brandsViewSubtitle').textContent = `اختاري الدار العالمية في قسم ${dept.arabic} لاستعراض موديلات 2026`;
+            document.getElementById('brandSearchInput').value = '';
+            renderDeptQuickTabs();
+            renderBrandsGrid();
+            showView('brands');
+        }
+
+        function renderBrandsGrid() {
+            const dept = DEPARTMENTS_DATA[activeDeptKey];
+            const query = (document.getElementById('brandSearchInput').value || '').trim().toLowerCase();
+            const grid = document.getElementById('brandsGrid');
+            grid.innerHTML = '';
+
+            const filtered = dept.brands.filter(b => {
+                if (!query) return true;
+                const alias = (ARABIC_BRAND_ALIASES[b] || '').toLowerCase();
+                return b.toLowerCase().includes(query) || alias.includes(query);
+            });
+
+            if (!filtered.length) {
+                grid.innerHTML = `<div class="col-span-full py-14 text-center border border-ivory/10 bg-charcoal/70 rounded-sm px-4">
+                    <p class="text-sm text-pureWhite mb-1">لم نجد براند مطابقاً لـ "${escapeHtml(query)}" في هذا القسم</p>
+                    <p class="text-xs text-ivory/55 mb-5">يمكنكِ مسح البحث أو إرسال صورة القطعة المطلوبة لنوف مباشرة</p>
+                    <div class="flex flex-wrap items-center justify-center gap-3">
+                        <button type="button" onclick="document.getElementById('brandSearchInput').value=''; renderBrandsGrid();" class="px-4 py-2 rounded-sm border border-ivory/20 hover:border-champagne text-xs text-ivory">عرض كل البراندات</button>
+                        <button type="button" onclick="openCustomUploadModal()" class="px-4 py-2 rounded-sm bg-champagne text-matteBlack text-xs font-semibold">طلب بصورة خاصة</button>
+                    </div>
+                </div>`;
+                return;
+            }
+
+            filtered.forEach(brand => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.onclick = () => openBrandModels(brand);
+                btn.className = 'brand-card group p-5 rounded-sm border border-ivory/12 bg-charcoal hover:bg-[#191714] flex flex-col items-center justify-center text-center min-h-[128px] gap-2.5';
+                btn.innerHTML = `
+                    ${activeDeptKey === 'bags' ? `<div class="w-12 h-12 rounded-full border border-champagne/35 bg-matteBlack flex items-center justify-center group-hover:border-champagne transition-colors">${getBagBrandOfficialLogoSVG(brand)}</div>` : ''}
+                    <span class="font-editorial text-sm sm:text-base text-pureWhite group-hover:text-champagneLight transition-colors">${escapeHtml(brand)}</span>
+                    <span class="font-modern text-[10px] tracking-[0.16em] text-champagneLight/75 uppercase">موديلات 2026 ←</span>`;
+                grid.appendChild(btn);
+            });
+        }
+
+        function openBrandModels(brandName) {
+            activeBrandName = brandName;
+            document.getElementById('modelsViewTitle').textContent = brandName;
+            document.getElementById('modelsViewSubtitle').textContent = `قسم ${DEPARTMENTS_DATA[activeDeptKey].arabic} • أحدث موديلات 2026 المتوفرة عبر البوتيك`;
+            const logoBox = document.getElementById('activeBrandLogoHeader');
+            if (activeDeptKey === 'bags') {
+                logoBox.innerHTML = getBagBrandOfficialLogoSVG(brandName);
+                logoBox.classList.remove('hidden');
+            } else {
+                logoBox.classList.add('hidden');
+            }
+            renderModelsGrid();
+            showView('models');
+        }
+
+        function renderModelsGrid() {
+            const models = getBrandCatalog2026(activeDeptKey, activeBrandName);
+            const grid = document.getElementById('modelsGrid');
+            grid.innerHTML = '';
+
+            models.forEach((item, idx) => {
+                const card = document.createElement('article');
+                card.className = 'model-card rounded-sm border border-ivory/12 bg-charcoal overflow-hidden flex flex-col justify-between';
+                card.innerHTML = `
+                    <div>
+                        <div data-qv-idx="${idx}" class="cursor-pointer aspect-[4/3] border-b border-ivory/10 overflow-hidden">
+                            ${generateEditorialSVG(activeDeptKey, activeBrandName, item.shape, item.palette, item.image, item.name)}
+                        </div>
+                        <div class="p-5">
+                            <span class="font-modern text-[10px] tracking-widest text-champagneLight uppercase">${escapeHtml(activeBrandName)}</span>
+                            <h3 data-qv-idx="${idx}" class="cursor-pointer font-editorial text-lg text-pureWhite mt-1 hover:text-champagneLight transition-colors">${escapeHtml(item.name)}</h3>
+                            <p class="text-xs text-ivory/70 mt-1">${escapeHtml(item.ar)}</p>
+                            <p class="text-[11px] text-ivory/45 mt-1">${escapeHtml(item.specs)}</p>
+                            <div class="flex items-baseline justify-between mt-3.5 pt-3 border-t border-ivory/10">
+                                <span class="font-modern text-sm font-medium text-champagneLight">${formatPrice(item.priceSAR, item.priceUSD)}</span>
+                                <span class="font-modern text-[11px] text-ivory/40">${formatSecondaryPrice(item.priceSAR, item.priceUSD)}</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 flex flex-col gap-2">
+                        <button type="button" data-qv-idx="${idx}" class="w-full py-2 rounded-sm border border-ivory/15 hover:border-champagne text-xs text-ivory/85 hover:text-champagneLight transition-all">عرض سريع وتفاصيل القطعة</button>
+                        <button type="button" data-add-idx="${idx}" class="w-full py-2.5 rounded-sm bg-champagne hover:bg-champagneLight text-matteBlack text-xs font-semibold transition-all">إضافة لقائمة انتقاء</button>
+                    </div>`;
+
+                card.querySelectorAll('[data-qv-idx]').forEach(el => {
+                    el.addEventListener('click', () => showQuickView({ ...item, deptKey: activeDeptKey, deptName: DEPARTMENTS_DATA[activeDeptKey].arabic, brandName: activeBrandName }));
+                });
+                card.querySelector('[data-add-idx]').addEventListener('click', () => addItemToCart({ ...item, deptKey: activeDeptKey, deptName: DEPARTMENTS_DATA[activeDeptKey].arabic, brandName: activeBrandName }));
+                grid.appendChild(card);
+            });
+        }
+
+        function renderNoufPicks() {
+            const grid = document.getElementById('noufPicksGrid');
+            grid.innerHTML = '';
+
+            NOUF_PICKS_2026.forEach((item, idx) => {
+                const card = document.createElement('article');
+                card.className = 'model-card rounded-sm border border-champagne/25 bg-charcoal overflow-hidden flex flex-col justify-between';
+                card.innerHTML = `
+                    <div>
+                        <div data-np-qv="${idx}" class="cursor-pointer relative aspect-[4/3.2] border-b border-ivory/10 overflow-hidden">
+                            ${generateEditorialSVG(item.deptKey, item.brandName, item.shape, item.palette, item.image, item.name, true)}
+                            <span class="absolute top-2.5 right-2.5 z-10 px-2.5 py-0.5 rounded-sm bg-champagne text-matteBlack text-[10px] font-semibold shadow-md">اختيار نوف</span>
+                        </div>
+                        <div class="p-4">
+                            <span class="font-modern text-[10px] tracking-wider text-champagneLight uppercase">${escapeHtml(item.brandName)}</span>
+                            <h3 data-np-qv="${idx}" class="cursor-pointer font-editorial text-base text-pureWhite mt-0.5 hover:text-champagneLight transition-colors">${escapeHtml(item.name)}</h3>
+                            <p class="text-[11px] text-ivory/65 mt-0.5">${escapeHtml(item.ar)}</p>
+                            <div class="flex items-baseline justify-between mt-3 pt-2.5 border-t border-ivory/10">
+                                <span class="font-modern text-sm font-medium text-champagneLight">${formatPrice(item.priceSAR, item.priceUSD)}</span>
+                                <span class="font-modern text-[10px] text-ivory/40">${formatSecondaryPrice(item.priceSAR, item.priceUSD)}</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-4 pb-4 flex flex-col gap-2">
+                        <button type="button" data-np-qv="${idx}" class="w-full py-1.5 rounded-sm border border-ivory/15 hover:border-champagne text-[11px] text-ivory/85 hover:text-champagneLight transition-all">عرض سريع</button>
+                        <button type="button" data-np-add="${idx}" class="w-full py-2 rounded-sm bg-champagne hover:bg-champagneLight text-matteBlack text-xs font-semibold transition-all">إضافة لقائمة انتقاء</button>
+                    </div>`;
+
+                card.querySelectorAll('[data-np-qv]').forEach(el => {
+                    el.addEventListener('click', () => showQuickView({ ...item, deptName: DEPARTMENTS_DATA[item.deptKey].arabic }));
+                });
+                card.querySelector('[data-np-add]').addEventListener('click', () => addItemToCart({ ...item, deptName: DEPARTMENTS_DATA[item.deptKey].arabic }));
+                grid.appendChild(card);
+            });
+        }
+
+        /* 9. سلة/قائمة انتقاء الخاصة مع الحفظ التلقائي في localStorage */
+        function createCartId(prefix = 'i') {
+            return `${prefix}-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
+        }
+
+        function saveCartToStorage() {
+            try {
+                localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cartItems));
+            } catch (e) {
+                /* إذا امتلأت مساحة التخزين بسبب صورة مرفوعة نحفظ القائمة بدون بيانات الصورة */
+                try {
+                    const compact = cartItems.map(({ previewImage, ...rest }) => rest);
+                    localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(compact));
+                } catch (_) {}
+            }
+        }
+
+        function loadCartFromStorage() {
+            try {
+                const raw = localStorage.getItem(CART_STORAGE_KEY);
+                const parsed = raw ? JSON.parse(raw) : [];
+                cartItems = Array.isArray(parsed) ? parsed : [];
+            } catch (e) {
+                cartItems = [];
+            }
+            try {
+                const savedCur = localStorage.getItem(CURRENCY_STORAGE_KEY);
+                if (savedCur === 'USD' || savedCur === 'SAR') globalCurrency = savedCur;
+            } catch (e) {}
+        }
+
+        function updateCartBadge() {
+            document.getElementById('cartCountBadge').textContent = cartItems.length;
+        }
+
+        function openCartDrawer() {
+            document.getElementById('cartOverlay').classList.remove('hidden');
+            document.getElementById('cartDrawer').classList.add('drawer-open');
+            renderCartDrawer();
+        }
+
+        function closeCartDrawer() {
+            document.getElementById('cartOverlay').classList.add('hidden');
+            document.getElementById('cartDrawer').classList.remove('drawer-open');
+        }
+
+        function renderCartDrawer() {
+            const box = document.getElementById('cartItemsContainer');
+            const submitBtn = document.getElementById('submitCartBtn');
+            const clearBtn = document.getElementById('clearCartBtn');
+            const secNote = document.getElementById('cartSecondaryNote');
+
+            if (!cartItems.length) {
+                box.innerHTML = `<div class="text-center py-14 px-4">
+                    <div class="w-12 h-12 mx-auto mb-3 rounded-full border border-champagne/30 bg-matteBlack flex items-center justify-center text-champagneLight/70">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z"/></svg>
+                    </div>
+                    <p class="text-xs text-ivory/70 mb-1">قائمة انتقاء فارغة حالياً</p>
+                    <p class="text-[11px] text-ivory/45">أضيفي القطع المفضلة من الأقسام أو ارفعي صورة طلب خاص</p>
+                </div>`;
+                document.getElementById('cartTotalDisplay').textContent = formatPrice(0, 0);
+                secNote.textContent = '';
+                submitBtn.disabled = true;
+                clearBtn.classList.add('hidden');
+                return;
+            }
+
+            submitBtn.disabled = false;
+            clearBtn.classList.remove('hidden');
+
+            let totalSAR = 0;
+            let totalUSD = 0;
+            let customCount = 0;
+
+            box.innerHTML = '';
+            cartItems.forEach(item => {
+                if (item.priceSAR) {
+                    totalSAR += item.priceSAR;
+                    totalUSD += item.priceUSD || Math.round(item.priceSAR / 3.75);
+                } else {
+                    customCount += 1;
+                }
+
+                const thumbSrc = item.previewImage || item.image || (item.deptKey && item.brandName && item.name ? getProductImagePath(item.deptKey, item.brandName, item.name) : '');
+                const initials = escapeHtml((item.brandName || 'EN').split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase());
+                const thumbHtml = `<div class="relative w-14 h-14 rounded-sm overflow-hidden border border-champagne/35 bg-charcoal shrink-0 flex items-center justify-center">
+                    <span class="font-editorial text-xs tracking-[0.14em] text-champagneLight/85">${initials}</span>
+                    ${thumbSrc ? `<img src="${escapeHtml(thumbSrc)}" alt="${escapeHtml(item.name)}" loading="lazy" decoding="async" onerror="this.onerror=null; this.remove();" class="absolute inset-0 w-full h-full object-cover">` : ''}
+                </div>`;
+
+                const row = document.createElement('div');
+                row.className = 'p-3.5 rounded-sm border border-ivory/10 bg-matteBlack flex items-start justify-between gap-3';
+                row.innerHTML = `
+                    <div class="flex items-start gap-3 min-w-0">
+                        ${thumbHtml}
+                        <div class="min-w-0">
+                            <span class="block font-modern text-[10px] tracking-wider text-champagneLight uppercase">${escapeHtml(item.brandName || 'طلب خاص')}</span>
+                            <p class="text-xs font-medium text-pureWhite break-words mt-0.5">${escapeHtml(item.name)}</p>
+                            ${item.specs ? `<p class="text-[11px] text-ivory/60 mt-0.5 break-words">${escapeHtml(item.specs)}</p>` : ''}
+                            <p class="font-modern text-xs text-champagneLight mt-1.5">${item.priceSAR ? formatPrice(item.priceSAR, item.priceUSD) : 'يُحدّد السعر بعد تأكيد نوف'}</p>
+                        </div>
+                    </div>
+                    <button type="button" class="text-[11px] text-ivory/45 hover:text-red-400 shrink-0 px-1.5 py-0.5 transition-colors">حذف</button>`;
+                row.querySelector('button').addEventListener('click', () => removeCartItem(item.cartId));
+                box.appendChild(row);
+            });
+
+            document.getElementById('cartTotalDisplay').textContent = formatPrice(totalSAR, totalUSD);
+            secNote.textContent = customCount > 0
+                ? `${formatSecondaryPrice(totalSAR, totalUSD)} • بالإضافة إلى ${customCount} طلب خاص قيد التسعير`
+                : `ما يعادل ${formatSecondaryPrice(totalSAR, totalUSD)}`;
+        }
+
+        function addItemToCart(item) {
+            cartItems.unshift({ ...item, cartId: createCartId('i') });
+            saveCartToStorage();
+            updateCartBadge();
+            showToast(`تمت إضافة ${item.name} لقائمة انتقاء`);
+            openCartDrawer();
+        }
+
+        function removeCartItem(cartId) {
+            cartItems = cartItems.filter(i => i.cartId !== cartId);
+            saveCartToStorage();
+            updateCartBadge();
+            renderCartDrawer();
+        }
+
+        function clearCart() {
+            cartItems = [];
+            saveCartToStorage();
+            updateCartBadge();
+            renderCartDrawer();
+            showToast('تم تفريغ قائمة انتقاء');
+        }
+
+        /* 10. نافذة العرض السريع وتفاصيل القطعة (Quick View) */
+        function getQuickViewOptions(deptKey) {
+            if (deptKey === 'bags') return {
+                delivery: 'المدة المتوقعة للتوفير: 5–10 أيام عمل من أوروبا',
+                sizes: ['Mini (19–20cm)','Small (25cm)','Medium (30cm)'],
+                colors: ['Noir / أسود','Gold / جملي','Etoupe / إيتوب','Craie / عاجي']
+            };
+            if (deptKey === 'watches') return {
+                delivery: 'المدة المتوقعة للتوفير: 7–14 يوم عمل من أوروبا وجنيف',
+                sizes: ['28mm','31mm','36mm','40mm'],
+                colors: ['Two-Tone Gold','Yellow Gold','Rose Gold','Steel']
+            };
+            if (deptKey === 'shoes') return {
+                delivery: 'المدة المتوقعة للتوفير: 4–8 أيام عمل من إيطاليا',
+                sizes: ['36','37','38','39','40','41'],
+                colors: ['Noir / أسود','Nude / نيود','Metallic Gold','Rosso / عنابي']
+            };
+            if (deptKey === 'perfumes') return {
+                delivery: 'المدة المتوقعة للتوفير: 3–6 أيام عمل من بوتيك باريس',
+                sizes: ['50ml','70ml / 75ml','100ml','200ml'],
+                colors: ['إصدار البوتيك الرسمي','مع تغليف هدية وبطاقة إهداء']
+            };
+            return {
+                delivery: 'المدة المتوقعة للتوفير: 3–6 أيام عمل من باريس',
+                sizes: ['Standard','Gift Set 2026'],
+                colors: ['Classic Rouge','Nude Velvet','Rosy Glow']
+            };
+        }
+
+        function showQuickView(item) {
+            activeQuickViewItem = item;
+            const opts = getQuickViewOptions(item.deptKey);
+            qvSelectedSize = opts.sizes[0];
+            qvSelectedColor = opts.colors[0];
+
+            const imgPath = item.image || getProductImagePath(item.deptKey, item.brandName, item.name);
+            document.getElementById('qvArtworkContainer').innerHTML = generateEditorialSVG(item.deptKey, item.brandName, item.shape, item.palette, imgPath, item.name, true);
+            document.getElementById('qvDeliveryTime').textContent = opts.delivery;
+            document.getElementById('qvBrandDeptBadge').textContent = `${item.brandName} • ${item.deptName} • 2026`;
+            document.getElementById('qvTitle').textContent = item.name;
+            document.getElementById('qvArabicName').textContent = item.ar;
+            document.getElementById('qvSpecsText').textContent = `${item.specs} — تصلك كاملة مع جميع ملحقات البوتيك الرسمية والفاتورة.`;
+            document.getElementById('qvPrimaryPrice').textContent = formatPrice(item.priceSAR, item.priceUSD);
+            document.getElementById('qvSecondaryPrice').textContent = formatSecondaryPrice(item.priceSAR, item.priceUSD);
+
+            renderChips('qvSizesContainer', opts.sizes, qvSelectedSize, val => { qvSelectedSize = val; });
+            renderChips('qvColorsContainer', opts.colors, qvSelectedColor, val => { qvSelectedColor = val; });
+
+            const m = document.getElementById('quickViewModal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+        }
+
+        function renderChips(containerId, list, initialVal, onSelect) {
+            const box = document.getElementById(containerId);
+            box.innerHTML = '';
+            list.forEach(val => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.textContent = val;
+                btn.className = val === initialVal
+                    ? 'px-3 py-1.5 rounded-sm text-xs border border-champagne bg-champagne text-matteBlack font-semibold transition-all'
+                    : 'px-3 py-1.5 rounded-sm text-xs border border-ivory/20 bg-matteBlack text-ivory/80 hover:border-champagne transition-all';
+                btn.addEventListener('click', () => {
+                    onSelect(val);
+                    Array.from(box.children).forEach(b => {
+                        b.className = b.textContent === val
+                            ? 'px-3 py-1.5 rounded-sm text-xs border border-champagne bg-champagne text-matteBlack font-semibold transition-all'
+                            : 'px-3 py-1.5 rounded-sm text-xs border border-ivory/20 bg-matteBlack text-ivory/80 hover:border-champagne transition-all';
+                    });
+                });
+                box.appendChild(btn);
+            });
+        }
+
+        function closeQuickViewModal() {
+            const m = document.getElementById('quickViewModal');
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+
+        function addQuickViewItemToCart() {
+            if (!activeQuickViewItem) return;
+            const item = {
+                ...activeQuickViewItem,
+                cartId: createCartId('qv'),
+                specs: `${qvSelectedSize} • ${qvSelectedColor}`
+            };
+            cartItems.unshift(item);
+            saveCartToStorage();
+            updateCartBadge();
+            closeQuickViewModal();
+            showToast(`تمت إضافة ${item.name} لقائمة انتقاء`);
+            openCartDrawer();
+        }
+
+        function orderQuickViewItemNow() {
+            if (!activeQuickViewItem) return;
+            const i = activeQuickViewItem;
+            const msg = [
+                'أهلاً انتقاء | ENTIQA، أرغب بطلب القطعة التالية:',
+                `• القسم: ${i.deptName}`,
+                `• البراند: ${i.brandName}`,
+                `• الموديل: ${i.name} (${i.ar})`,
+                `• المقاس / الإصدار: ${qvSelectedSize}`,
+                `• اللون / التنسيق: ${qvSelectedColor}`,
+                `• السعر التقديري: ${formatPrice(i.priceSAR, i.priceUSD)} (${formatSecondaryPrice(i.priceSAR, i.priceUSD)})`
+            ].join('\n');
+            closeQuickViewModal();
+            openOrderModal(`${i.brandName} • 2026`, i.name, msg);
+        }
+
+        /* 11. ميزة الطلب الخاص بصورة + ضغط المعاينة للحفظ الآمن */
+        function openCustomUploadModal(prefillBrand = '') {
+            document.getElementById('customFormError').classList.add('hidden');
+            if (prefillBrand) {
+                document.getElementById('customBrandInput').value = `${prefillBrand} `;
+            }
+            const m = document.getElementById('customUploadModal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+        }
+
+        function closeCustomUploadModal() {
+            const m = document.getElementById('customUploadModal');
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+
+        function resetCustomUploadForm() {
+            uploadedImageDataUrl = null;
+            document.getElementById('customImageInput').value = '';
+            document.getElementById('customBrandInput').value = '';
+            document.getElementById('customDetailsInput').value = '';
+            document.getElementById('customImagePreview').src = '';
+            document.getElementById('customImagePreview').classList.add('hidden');
+            document.getElementById('customUploadIcon').classList.remove('hidden');
+            document.getElementById('customUploadLabel').textContent = 'اضغطي هنا لاختيار صورة المنتج';
+            document.getElementById('customFormError').classList.add('hidden');
+        }
+
+        function handleCustomImageUpload(e) {
+            const file = e.target.files && e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = ev => {
+                const rawUrl = ev.target.result;
+                const img = document.getElementById('customImagePreview');
+                img.src = rawUrl;
+                img.classList.remove('hidden');
+                document.getElementById('customUploadIcon').classList.add('hidden');
+                document.getElementById('customUploadLabel').textContent = `تم إرفاق الصورة: ${file.name}`;
+                document.getElementById('customFormError').classList.add('hidden');
+
+                /* إنشاء نسخة مصغرة خفيفة لحفظها بأمان داخل localStorage */
+                const tempImg = new Image();
+                tempImg.onload = () => {
+                    const maxDim = 220;
+                    const ratio = Math.min(1, maxDim / Math.max(tempImg.width, tempImg.height));
+                    const canvas = document.createElement('canvas');
+                    canvas.width = Math.max(1, Math.round(tempImg.width * ratio));
+                    canvas.height = Math.max(1, Math.round(tempImg.height * ratio));
+                    const ctx = canvas.getContext('2d');
+                    if (ctx) {
+                        ctx.drawImage(tempImg, 0, 0, canvas.width, canvas.height);
+                        uploadedImageDataUrl = canvas.toDataURL('image/jpeg', 0.72);
+                    } else {
+                        uploadedImageDataUrl = rawUrl;
+                    }
+                };
+                tempImg.onerror = () => { uploadedImageDataUrl = rawUrl; };
+                tempImg.src = rawUrl;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function addCustomRequestToCart() {
+            const brand = document.getElementById('customBrandInput').value.trim();
+            const details = document.getElementById('customDetailsInput').value.trim();
+            const errEl = document.getElementById('customFormError');
+
+            if (!brand && !uploadedImageDataUrl) {
+                errEl.textContent = 'يرجى إرفاق صورة للمنتج أو كتابة اسم البراند والموديل أولاً.';
+                errEl.classList.remove('hidden');
+                return;
+            }
+
+            const hasPhoto = Boolean(uploadedImageDataUrl);
+            cartItems.unshift({
+                cartId: createCartId('c'),
+                brandName: 'طلب خاص',
+                name: brand || 'طلب خاص بصورة مرفقة',
+                specs: `${details || 'بانتظار مراجعة نوف'}${hasPhoto ? ' • (مرفق صورة)' : ''}`,
+                priceSAR: 0,
+                priceUSD: 0,
+                hasPhoto,
+                previewImage: uploadedImageDataUrl || null
+            });
+
+            saveCartToStorage();
+            updateCartBadge();
+            resetCustomUploadForm();
+            closeCustomUploadModal();
+            showToast('تمت إضافة طلبكِ الخاص إلى قائمة انتقاء');
+            openCartDrawer();
+        }
+
+        /* 12. نافذة مساعدة نوف + الربط الرسمي بالواتساب */
+        function openNoufModal() {
+            const m = document.getElementById('noufModal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+        }
+
+        function closeNoufModal() {
+            const m = document.getElementById('noufModal');
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+
+        function sendNoufQuickMessage(txt) {
+            closeNoufModal();
+            openOrderModal('مساعدة نوف الشخصية', 'استشارة بوتيك انتقاء', `أهلاً نوف في انتقاء | ENTIQA،\n${txt}.`);
+        }
+
+        function submitCartOrder() {
+            if (!cartItems.length) return;
+            let totalSAR = 0;
+            let totalUSD = 0;
+            let hasCustomPhoto = false;
+
+            const lines = cartItems.map((i, idx) => {
+                if (i.priceSAR) {
+                    totalSAR += i.priceSAR;
+                    totalUSD += i.priceUSD || Math.round(i.priceSAR / 3.75);
+                }
+                if (i.hasPhoto) hasCustomPhoto = true;
+                const priceText = i.priceSAR ? ` — ${formatPrice(i.priceSAR, i.priceUSD)}` : ' — (بانتظار التسعير)';
+                return `${idx + 1}. ${i.brandName} — ${i.name}${i.specs ? ` (${i.specs})` : ''}${priceText}`;
+            }).join('\n');
+
+            const summary = totalSAR > 0
+                ? `\n\nالإجمالي التقديري: ${formatPrice(totalSAR, totalUSD)} (${formatSecondaryPrice(totalSAR, totalUSD)})`
+                : '';
+            const photoReminder = hasCustomPhoto
+                ? '\nملاحظة: سأقوم بإرسال صور الطلب الخاص مباشرة في المحادثة.'
+                : '';
+
+            const msg = `أهلاً انتقاء | ENTIQA، أرغب بتأكيد قائمة انتقاء التالية:\n\n${lines}${summary}${photoReminder}`;
+            closeCartDrawer();
+            openOrderModal('قائمة انتقاء الخاصة', `طلب ${cartItems.length} ${cartItems.length === 1 ? 'قطعة' : 'قطع'}`, msg);
+        }
+
+        function openOrderModal(badge, title, msg) {
+            currentOrderMessage = msg;
+            document.getElementById('modalDeptBrandBadge').textContent = badge;
+            document.getElementById('modalOrderTitle').textContent = title;
+            document.getElementById('modalMessagePreview').textContent = msg;
+            document.getElementById('modalWhatsappLink').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+            const m = document.getElementById('orderModal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+        }
+
+        function closeOrderModal() {
+            const m = document.getElementById('orderModal');
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+
+        function copyOrderText() {
+            const fullText = `${currentOrderMessage}\n\nرقم واتساب انتقاء: ${WHATSAPP_LOCAL}`;
+            const onCopied = () => {
+                const btn = document.getElementById('copyOrderBtnText');
+                btn.textContent = 'تم النسخ ✓';
+                showToast('تم نسخ نص الطلب بنجاح');
+                setTimeout(() => { btn.textContent = 'نسخ نص الطلب'; }, 1800);
+            };
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(fullText).then(onCopied).catch(() => fallbackCopyText(fullText, onCopied));
+            } else {
+                fallbackCopyText(fullText, onCopied);
+            }
+        }
+
+        function fallbackCopyText(text, done) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+            done();
+        }
+
+        function showToast(msg) {
+            const el = document.getElementById('toastBanner');
+            el.textContent = msg;
+            el.classList.add('toast-visible');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => el.classList.remove('toast-visible'), 2400);
+        }
+
+        /* إغلاق النوافذ المفتوحة بزر Escape */
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape') {
+                closeQuickViewModal();
+                closeCustomUploadModal();
+                closeNoufModal();
+                closeOrderModal();
+                closeCartDrawer();
+            }
+        });
+
+        /* التهيئة عند تحميل الصفحة */
+        window.addEventListener('DOMContentLoaded', () => {
+            loadCartFromStorage();
+            setGlobalCurrency(globalCurrency, true);
+            updateCartBadge();
+            initDepartmentsView();
+            renderNoufPicks();
+        });
+    </script>
+</body>
+</html>
